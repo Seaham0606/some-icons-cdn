@@ -6555,6 +6555,32 @@
       }
     },
     {
+      "id": "bulk-check",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "bulk",
+        "check"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/bulk-check.svg",
+        "outline": "icon-assets/outline/interface/bulk-check.svg"
+      }
+    },
+    {
+      "id": "bulk-cross",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "bulk",
+        "cross"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/bulk-cross.svg",
+        "outline": "icon-assets/outline/interface/bulk-cross.svg"
+      }
+    },
+    {
       "id": "button-radio",
       "category": "interface",
       "tags": [
@@ -7468,6 +7494,150 @@
       "files": {
         "filled": "icon-assets/filled/interface/share.svg",
         "outline": "icon-assets/outline/interface/share.svg"
+      }
+    },
+    {
+      "id": "sidebar-both-close",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "both",
+        "close"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-both-close.svg",
+        "outline": "icon-assets/outline/interface/sidebar-both-close.svg"
+      }
+    },
+    {
+      "id": "sidebar-both-open",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "both",
+        "open"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-both-open.svg",
+        "outline": "icon-assets/outline/interface/sidebar-both-open.svg"
+      }
+    },
+    {
+      "id": "sidebar-left-close",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "left",
+        "close"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-left-close.svg",
+        "outline": "icon-assets/outline/interface/sidebar-left-close.svg"
+      }
+    },
+    {
+      "id": "sidebar-left-close-arrow",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "left",
+        "close",
+        "arrow"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-left-close-arrow.svg",
+        "outline": "icon-assets/outline/interface/sidebar-left-close-arrow.svg"
+      }
+    },
+    {
+      "id": "sidebar-left-open",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "left",
+        "open"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-left-open.svg",
+        "outline": "icon-assets/outline/interface/sidebar-left-open.svg"
+      }
+    },
+    {
+      "id": "sidebar-left-open-arrow",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "left",
+        "open",
+        "arrow"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-left-open-arrow.svg",
+        "outline": "icon-assets/outline/interface/sidebar-left-open-arrow.svg"
+      }
+    },
+    {
+      "id": "sidebar-right-close",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "right",
+        "close"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-right-close.svg",
+        "outline": "icon-assets/outline/interface/sidebar-right-close.svg"
+      }
+    },
+    {
+      "id": "sidebar-right-close-arrow",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "right",
+        "close",
+        "arrow"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-right-close-arrow.svg",
+        "outline": "icon-assets/outline/interface/sidebar-right-close-arrow.svg"
+      }
+    },
+    {
+      "id": "sidebar-right-open",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "right",
+        "open"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-right-open.svg",
+        "outline": "icon-assets/outline/interface/sidebar-right-open.svg"
+      }
+    },
+    {
+      "id": "sidebar-right-open-arrow",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "sidebar",
+        "right",
+        "open",
+        "arrow"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/interface/sidebar-right-open-arrow.svg",
+        "outline": "icon-assets/outline/interface/sidebar-right-open-arrow.svg"
       }
     },
     {
