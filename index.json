@@ -10214,6 +10214,18 @@
       }
     },
     {
+      "id": "calendar",
+      "category": "time",
+      "tags": [
+        "time",
+        "calendar"
+      ],
+      "files": {
+        "filled": "icon-assets/filled/time/calendar.svg",
+        "outline": "icon-assets/outline/time/calendar.svg"
+      }
+    },
+    {
       "id": "calendar-add",
       "category": "time",
       "tags": [
@@ -10604,18 +10616,6 @@
       "files": {
         "filled": "icon-assets/filled/time/stop-watch-pause.svg",
         "outline": "icon-assets/outline/time/stop-watch-pause.svg"
-      }
-    },
-    {
-      "id": "time-calendar-",
-      "category": "time",
-      "tags": [
-        "time",
-        "calendar"
-      ],
-      "files": {
-        "filled": "icon-assets/filled/time/time-calendar-.svg",
-        "outline": "icon-assets/outline/time/time-calendar-.svg"
       }
     },
     {
