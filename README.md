@@ -147,4 +147,4 @@ Designed and maintained by Sihan.
 
 Current progress:
 
-1603/2000 icons
+1726/2000 icons
