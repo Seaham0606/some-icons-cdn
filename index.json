@@ -6421,18 +6421,6 @@
       }
     },
     {
-      "id": "alt",
-      "category": "interface",
-      "tags": [
-        "interface",
-        "alt"
-      ],
-      "files": {
-        "filled": "icon-assets/filled/interface/alt.svg",
-        "outline": "icon-assets/filled/interface/alt.svg"
-      }
-    },
-    {
       "id": "anchor",
       "category": "interface",
       "tags": [
