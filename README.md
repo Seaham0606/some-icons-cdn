@@ -42,6 +42,10 @@ Each icon in `index.json` also has a 4-digit `num` (`0001`, `0002`, …) for qui
 reference. It names the icon across all its variants; the React package and file names keep
 the semantic names.
 
+The variable drawing is the source of truth. A new icon, including a variation of an
+existing one (say `phone-alt`), takes the next free number at the end of the list. Its
+number says nothing about which icon it is related to.
+
 To point at one file, add a suffix; the bare number is the variable drawing.
 
 | ID | File |
