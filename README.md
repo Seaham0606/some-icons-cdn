@@ -36,6 +36,18 @@ collection-icon-name-alt
 
 This naming convention avoids collisions and keeps the API stable for future exports.
 
+## Numeric IDs
+
+Each icon in `index.json` also has a 4-digit `num` (`0001`, `0002`, …) for quick internal
+reference. It names the icon across all its variants; the React package and file names keep
+the semantic names. `ids.json` records every number handed out, so numbers never shift or get
+reused. When you rename or move an icon, rename its key there to keep its number.
+
+## Variable Icons
+
+Stroke-only drawings go in `icon-assets/variable/<category>/<name>.svg`. Put the Icon Tool's
+`<name>.round.json` beside one to let the website change its roundness.
+
 ## Icon Design Guidelines
 
 - **Grid**: 16 × 16
