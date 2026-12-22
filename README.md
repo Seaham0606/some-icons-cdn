@@ -102,9 +102,9 @@ npm install @someicons/icons-react
 ```
 
 ```tsx
-import { WeatherCloud } from "@someicons/icons-react";
+import { Cloud } from "@someicons/icons-react";
 
-<WeatherCloud size={20} aria-hidden />
+<Cloud size={20} aria-hidden />
 ```
 
 Build scripts and full API (props, subpath imports, regenerating from SVGs) live in [`packages/icons-react/README.md`](packages/icons-react/README.md). From the repo root you can run `npm run build:react:all` to regenerate icons and build the package.

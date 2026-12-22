@@ -1,0 +1,44 @@
+name: Publish React package
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "icon-assets/**"
+      - "packages/icons-react/**"
+      - "scripts/generate-react-*"
+  workflow_dispatch: {}
+
+# id-token lets npm verify this workflow (trusted publishing), so no token is stored
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: publish-react
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+
+      - run: npm ci
+
+      - name: Check icon colours
+        run: npm run check:icons
+
+      - name: Build
+        run: npm run build:react:all
+
+      - name: Set the version
+        run: node scripts/set-react-version.mjs
+
+      - name: Publish
+        run: npm publish -w @someicons/icons-react

@@ -1,0 +1,52 @@
+name: Icons
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "icon-assets/**"
+      - "scripts/**"
+      - "package.json"
+      - "README.md"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# one run at a time, so two pushes never race to commit
+concurrency:
+  group: icons
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Check icon colours
+        run: npm run check:icons
+
+      - name: Generate index.json
+        run: npm run generate:index
+
+      - name: Update the icon count in the README
+        run: npm run update:readme-progress
+
+      - name: Commit if something changed
+        run: |
+          if git diff --quiet -- index.json README.md; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.json README.md
+          git commit -m "chore: update index.json and icon count"
+          git push
