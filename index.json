@@ -523,6 +523,32 @@
       }
     },
     {
+      "id": "arrow-left-in",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "left",
+        "in"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-left-in.svg",
+        "filled": "icon-assets/outline/arrow/arrow-left-in.svg"
+      }
+    },
+    {
+      "id": "arrow-left-out",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "left",
+        "out"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-left-out.svg",
+        "filled": "icon-assets/outline/arrow/arrow-left-out.svg"
+      }
+    },
+    {
       "id": "arrow-left-right",
       "category": "arrow",
       "tags": [
@@ -641,6 +667,33 @@
       }
     },
     {
+      "id": "arrow-redo-alt-4",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "redo",
+        "alt",
+        "4"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-redo-alt-4.svg",
+        "filled": "icon-assets/outline/arrow/arrow-redo-alt-4.svg"
+      }
+    },
+    {
+      "id": "arrow-redo-bottom",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "redo",
+        "bottom"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-redo-bottom.svg",
+        "filled": "icon-assets/outline/arrow/arrow-redo-bottom.svg"
+      }
+    },
+    {
       "id": "arrow-redo-large",
       "category": "arrow",
       "tags": [
@@ -651,6 +704,20 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-large.svg"
+      }
+    },
+    {
+      "id": "arrow-redo-large-bottom",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "redo",
+        "large",
+        "bottom"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-redo-large-bottom.svg",
+        "filled": "icon-assets/outline/arrow/arrow-redo-large-bottom.svg"
       }
     },
     {
@@ -676,6 +743,33 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-large.svg"
+      }
+    },
+    {
+      "id": "arrow-repeat-large-reverse",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "repeat",
+        "large",
+        "reverse"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-repeat-large-reverse.svg",
+        "filled": "icon-assets/outline/arrow/arrow-repeat-large-reverse.svg"
+      }
+    },
+    {
+      "id": "arrow-repeat-reverse",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "repeat",
+        "reverse"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-repeat-reverse.svg",
+        "filled": "icon-assets/outline/arrow/arrow-repeat-reverse.svg"
       }
     },
     {
@@ -1109,6 +1203,33 @@
       }
     },
     {
+      "id": "arrow-undo-alt-4",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "undo",
+        "alt",
+        "4"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-undo-alt-4.svg",
+        "filled": "icon-assets/outline/arrow/arrow-undo-alt-4.svg"
+      }
+    },
+    {
+      "id": "arrow-undo-bottom",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "undo",
+        "bottom"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-undo-bottom.svg",
+        "filled": "icon-assets/outline/arrow/arrow-undo-bottom.svg"
+      }
+    },
+    {
       "id": "arrow-undo-large",
       "category": "arrow",
       "tags": [
@@ -1119,6 +1240,20 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-large.svg"
+      }
+    },
+    {
+      "id": "arrow-undo-large-bottom",
+      "category": "arrow",
+      "tags": [
+        "arrow",
+        "undo",
+        "large",
+        "bottom"
+      ],
+      "files": {
+        "outline": "icon-assets/outline/arrow/arrow-undo-large-bottom.svg",
+        "filled": "icon-assets/outline/arrow/arrow-undo-large-bottom.svg"
       }
     },
     {
