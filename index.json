@@ -9,6 +9,7 @@
   "icons": [
     {
       "id": "arrow-diagonal-up-left-down-right",
+      "num": "0001",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -20,11 +21,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-left-down-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right.svg"
       }
     },
     {
       "id": "arrow-diagonal-up-left-down-right-alt",
+      "num": "0002",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -37,11 +40,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-diagonal-up-left-down-right-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-left-down-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-diagonal-up-left-down-right-alt.data.json"
       }
     },
     {
       "id": "arrow-diagonal-up-right-down-left",
+      "num": "0003",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -53,11 +59,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left.svg",
+        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-right-down-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left.svg"
       }
     },
     {
       "id": "arrow-diagonal-up-right-down-left-alt",
+      "num": "0004",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -70,11 +78,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-diagonal-up-right-down-left-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-right-down-left-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-diagonal-up-right-down-left-alt.data.json"
       }
     },
     {
       "id": "arrow-double-left-right",
+      "num": "0005",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -84,11 +95,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-double-left-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-double-left-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-double-left-right.svg"
       }
     },
     {
       "id": "arrow-double-up-down",
+      "num": "0006",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -98,11 +111,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-double-up-down.svg",
+        "variable": "icon-assets/variable/arrow/arrow-double-up-down.svg",
         "filled": "icon-assets/outline/arrow/arrow-double-up-down.svg"
       }
     },
     {
       "id": "arrow-down",
+      "num": "0007",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -110,11 +125,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down.svg",
         "filled": "icon-assets/outline/arrow/arrow-down.svg"
       }
     },
     {
       "id": "arrow-down-alt",
+      "num": "0008",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -123,11 +140,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-alt.data.json"
       }
     },
     {
       "id": "arrow-down-chevron",
+      "num": "0009",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -136,11 +156,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-chevron.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-chevron.svg"
       }
     },
     {
       "id": "arrow-down-chevron-alt",
+      "num": "0010",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -150,11 +172,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-chevron-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-chevron-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-chevron-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-chevron-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-chevron-alt.data.json"
       }
     },
     {
       "id": "arrow-down-chevron-double",
+      "num": "0011",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -164,11 +189,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-chevron-double.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-chevron-double.svg"
       }
     },
     {
       "id": "arrow-down-chevron-double-alt",
+      "num": "0012",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -179,11 +206,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-chevron-double-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-chevron-double-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-chevron-double-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-chevron-double-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-chevron-double-alt.data.json"
       }
     },
     {
       "id": "arrow-down-circle",
+      "num": "0013",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -192,11 +222,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-circle.svg"
       }
     },
     {
       "id": "arrow-down-circle-alt",
+      "num": "0014",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -206,11 +238,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-down-end",
+      "num": "0015",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -219,11 +254,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-end.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-end.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-end.svg"
       }
     },
     {
       "id": "arrow-down-in",
+      "num": "0016",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -232,11 +269,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-in.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-in.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-in.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-in.svg"
       }
     },
     {
       "id": "arrow-down-in-alt",
+      "num": "0017",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -246,11 +286,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-in-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-in-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-in-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-in-alt.svg"
       }
     },
     {
       "id": "arrow-down-left",
+      "num": "0018",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -259,11 +302,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-left.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-left.svg"
       }
     },
     {
       "id": "arrow-down-left-alt",
+      "num": "0019",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -273,11 +318,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-left-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-left-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-left-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-left-alt.data.json"
       }
     },
     {
       "id": "arrow-down-left-circle",
+      "num": "0020",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -287,11 +335,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-left-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-left-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-left-circle.svg"
       }
     },
     {
       "id": "arrow-down-left-circle-alt",
+      "num": "0021",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -302,11 +352,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-left-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-left-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-left-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-left-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-down-left-in",
+      "num": "0022",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -316,11 +369,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-left-in.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-left-in.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-left-in.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-left-in.svg"
       }
     },
     {
       "id": "arrow-down-right",
+      "num": "0023",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -329,11 +385,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-right.svg"
       }
     },
     {
       "id": "arrow-down-right-alt",
+      "num": "0024",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -343,11 +401,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-right-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-right-alt.data.json"
       }
     },
     {
       "id": "arrow-down-right-circle",
+      "num": "0025",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -357,11 +418,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-right-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-right-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-right-circle.svg"
       }
     },
     {
       "id": "arrow-down-right-circle-alt",
+      "num": "0026",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -372,11 +435,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-right-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-right-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-right-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-right-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-down-start",
+      "num": "0027",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -385,11 +451,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-start.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-start.svg"
       }
     },
     {
       "id": "arrow-down-triangle",
+      "num": "0028",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -398,11 +466,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-triangle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-down-triangle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-down-triangle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-down-triangle.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-triangle.data.json"
       }
     },
     {
       "id": "arrow-left",
+      "num": "0029",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -410,11 +481,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-left.svg"
       }
     },
     {
       "id": "arrow-left-alt",
+      "num": "0030",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -423,11 +496,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-alt.data.json"
       }
     },
     {
       "id": "arrow-left-chevron",
+      "num": "0031",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -436,11 +512,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-chevron.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-chevron.svg"
       }
     },
     {
       "id": "arrow-left-chevron-alt",
+      "num": "0032",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -450,11 +528,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-chevron-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-chevron-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-chevron-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-chevron-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-chevron-alt.data.json"
       }
     },
     {
       "id": "arrow-left-chevron-double",
+      "num": "0033",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -464,11 +545,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-chevron-double.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-chevron-double.svg"
       }
     },
     {
       "id": "arrow-left-chevron-double-alt",
+      "num": "0034",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -479,11 +562,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-chevron-double-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-chevron-double-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-chevron-double-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-chevron-double-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-chevron-double-alt.data.json"
       }
     },
     {
       "id": "arrow-left-circle",
+      "num": "0035",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -492,11 +578,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-circle.svg"
       }
     },
     {
       "id": "arrow-left-circle-alt",
+      "num": "0036",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -506,11 +594,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-left-end",
+      "num": "0037",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -519,11 +610,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-end.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-end.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-end.svg"
       }
     },
     {
       "id": "arrow-left-in",
+      "num": "0886",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -532,11 +625,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-in.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-in.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-in.data.json",
         "filled": "icon-assets/outline/arrow/arrow-left-in.svg"
       }
     },
     {
       "id": "arrow-left-out",
+      "num": "0887",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -545,11 +641,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-out.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-out.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-out.data.json",
         "filled": "icon-assets/outline/arrow/arrow-left-out.svg"
       }
     },
     {
       "id": "arrow-left-right",
+      "num": "0038",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -558,11 +657,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-right.svg"
       }
     },
     {
       "id": "arrow-left-right-alt",
+      "num": "0039",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -572,11 +673,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-right-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-right-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-right-alt.data.json"
       }
     },
     {
       "id": "arrow-left-start",
+      "num": "0040",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -585,11 +689,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-start.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-start.svg"
       }
     },
     {
       "id": "arrow-left-triangle",
+      "num": "0041",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -598,11 +704,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-triangle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-left-triangle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-left-triangle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-left-triangle.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-triangle.data.json"
       }
     },
     {
       "id": "arrow-recycle",
+      "num": "0042",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -610,11 +719,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-recycle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-recycle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-recycle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-recycle.svg",
+        "round": "icon-assets/variable/arrow/arrow-recycle.data.json"
       }
     },
     {
       "id": "arrow-redo",
+      "num": "0043",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -622,11 +734,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo.svg"
       }
     },
     {
       "id": "arrow-redo-alt",
+      "num": "0044",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -635,11 +749,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-redo-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-redo-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-redo-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-redo-alt.data.json"
       }
     },
     {
       "id": "arrow-redo-alt-2",
+      "num": "0045",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -649,11 +766,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-2.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-alt-2.svg",
+        "round": "icon-assets/variable/arrow/arrow-redo-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-redo-alt-2.svg"
       }
     },
     {
       "id": "arrow-redo-alt-3",
+      "num": "0046",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -663,11 +783,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-3.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-alt-3.svg",
+        "round": "icon-assets/variable/arrow/arrow-redo-alt-3.data.json",
         "filled": "icon-assets/outline/arrow/arrow-redo-alt-3.svg"
       }
     },
     {
       "id": "arrow-redo-alt-4",
+      "num": "0888",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -677,11 +800,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-4.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-alt-4.svg",
+        "round": "icon-assets/variable/arrow/arrow-redo-alt-4.data.json",
         "filled": "icon-assets/outline/arrow/arrow-redo-alt-4.svg"
       }
     },
     {
       "id": "arrow-redo-bottom",
+      "num": "0889",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -690,11 +816,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-bottom.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-bottom.svg"
       }
     },
     {
       "id": "arrow-redo-large",
+      "num": "0047",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -703,11 +831,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-large.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-large.svg"
       }
     },
     {
       "id": "arrow-redo-large-bottom",
+      "num": "0890",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -717,11 +847,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-large-bottom.svg",
+        "variable": "icon-assets/variable/arrow/arrow-redo-large-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-large-bottom.svg"
       }
     },
     {
       "id": "arrow-repeat",
+      "num": "0048",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -729,11 +861,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat.svg",
+        "variable": "icon-assets/variable/arrow/arrow-repeat.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat.svg"
       }
     },
     {
       "id": "arrow-repeat-large",
+      "num": "0049",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -742,11 +876,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-large.svg",
+        "variable": "icon-assets/variable/arrow/arrow-repeat-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-large.svg"
       }
     },
     {
       "id": "arrow-repeat-large-reverse",
+      "num": "0891",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -756,11 +892,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-large-reverse.svg",
+        "variable": "icon-assets/variable/arrow/arrow-repeat-large-reverse.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-large-reverse.svg"
       }
     },
     {
       "id": "arrow-repeat-reverse",
+      "num": "0892",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -769,11 +907,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-reverse.svg",
+        "variable": "icon-assets/variable/arrow/arrow-repeat-reverse.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-reverse.svg"
       }
     },
     {
       "id": "arrow-right",
+      "num": "0050",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -781,11 +921,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-right.svg"
       }
     },
     {
       "id": "arrow-right-alt",
+      "num": "0051",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -794,11 +936,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-right-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-right-alt.data.json"
       }
     },
     {
       "id": "arrow-right-chevron",
+      "num": "0052",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -807,11 +952,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-chevron.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-chevron.svg"
       }
     },
     {
       "id": "arrow-right-chevron-alt",
+      "num": "0053",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -821,11 +968,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-chevron-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-right-chevron-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-right-chevron-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-chevron-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-right-chevron-alt.data.json"
       }
     },
     {
       "id": "arrow-right-chevron-double",
+      "num": "0054",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -835,11 +985,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-chevron-double.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-chevron-double.svg"
       }
     },
     {
       "id": "arrow-right-chevron-double-alt",
+      "num": "0055",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -850,11 +1002,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-chevron-double-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-right-chevron-double-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-right-chevron-double-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-chevron-double-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-right-chevron-double-alt.data.json"
       }
     },
     {
       "id": "arrow-right-circle",
+      "num": "0056",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -863,11 +1018,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-right-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-right-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-circle.svg"
       }
     },
     {
       "id": "arrow-right-circle-alt",
+      "num": "0057",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -877,11 +1034,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-right-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-right-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-right-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-right-end",
+      "num": "0058",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -890,11 +1050,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-end.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-end.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-end.svg"
       }
     },
     {
       "id": "arrow-right-start",
+      "num": "0059",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -903,11 +1065,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-start.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-start.svg"
       }
     },
     {
       "id": "arrow-right-triangle",
+      "num": "0060",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -916,11 +1080,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-triangle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-right-triangle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-right-triangle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-right-triangle.svg",
+        "round": "icon-assets/variable/arrow/arrow-right-triangle.data.json"
       }
     },
     {
       "id": "arrow-turn-down-left",
+      "num": "0061",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -930,11 +1097,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-left.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-down-left.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-down-left.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-left.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-left.data.json"
       }
     },
     {
       "id": "arrow-turn-down-left-alt",
+      "num": "0062",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -945,11 +1115,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-left-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-left-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-left-alt.svg"
       }
     },
     {
       "id": "arrow-turn-down-left-alt-2",
+      "num": "0063",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -961,11 +1134,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left-alt-2.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-left-alt-2.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-left-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-left-alt-2.svg"
       }
     },
     {
       "id": "arrow-turn-down-left-circle",
+      "num": "0064",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -976,11 +1152,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-left-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-down-left-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-down-left-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-left-circle.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-left-circle.data.json"
       }
     },
     {
       "id": "arrow-turn-down-right",
+      "num": "0065",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -990,11 +1169,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-right.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-down-right.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-down-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-right.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-right.data.json"
       }
     },
     {
       "id": "arrow-turn-down-right-alt",
+      "num": "0066",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1005,11 +1187,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-right-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-right-alt.svg"
       }
     },
     {
       "id": "arrow-turn-down-right-alt-2",
+      "num": "0067",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1021,11 +1206,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right-alt-2.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-right-alt-2.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-right-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-right-alt-2.svg"
       }
     },
     {
       "id": "arrow-turn-down-right-circle",
+      "num": "0068",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1036,11 +1224,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-right-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-down-right-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-down-right-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-down-right-circle.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-down-right-circle.data.json"
       }
     },
     {
       "id": "arrow-turn-left",
+      "num": "0069",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1049,11 +1240,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-left.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-left.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-left.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-left.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-left.data.json"
       }
     },
     {
       "id": "arrow-turn-left-alt",
+      "num": "0070",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1063,11 +1257,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-left-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-left-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-left-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-left-alt.svg"
       }
     },
     {
       "id": "arrow-turn-left-circle",
+      "num": "0071",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1077,11 +1274,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-left-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-left-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-left-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-left-circle.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-left-circle.data.json"
       }
     },
     {
       "id": "arrow-turn-left-up",
+      "num": "0072",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1091,11 +1291,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-left-up.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-left-up.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-left-up.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-left-up.svg"
       }
     },
     {
       "id": "arrow-turn-right",
+      "num": "0073",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1104,11 +1307,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-right.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-right.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-right.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-right.data.json"
       }
     },
     {
       "id": "arrow-turn-right-alt",
+      "num": "0074",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1118,11 +1324,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-right-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-right-alt.svg"
       }
     },
     {
       "id": "arrow-turn-right-circle",
+      "num": "0075",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1132,11 +1341,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-right-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-turn-right-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-turn-right-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-right-circle.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-right-circle.data.json"
       }
     },
     {
       "id": "arrow-turn-right-up",
+      "num": "0076",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1146,11 +1358,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-right-up.svg",
+        "variable": "icon-assets/variable/arrow/arrow-turn-right-up.svg",
+        "round": "icon-assets/variable/arrow/arrow-turn-right-up.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-right-up.svg"
       }
     },
     {
       "id": "arrow-undo",
+      "num": "0077",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1158,11 +1373,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo.svg"
       }
     },
     {
       "id": "arrow-undo-alt",
+      "num": "0078",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1171,11 +1388,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-undo-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-undo-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-undo-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-undo-alt.data.json"
       }
     },
     {
       "id": "arrow-undo-alt-2",
+      "num": "0079",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1185,11 +1405,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-2.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-alt-2.svg",
+        "round": "icon-assets/variable/arrow/arrow-undo-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-undo-alt-2.svg"
       }
     },
     {
       "id": "arrow-undo-alt-3",
+      "num": "0080",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1199,11 +1422,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-3.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-alt-3.svg",
+        "round": "icon-assets/variable/arrow/arrow-undo-alt-3.data.json",
         "filled": "icon-assets/outline/arrow/arrow-undo-alt-3.svg"
       }
     },
     {
       "id": "arrow-undo-alt-4",
+      "num": "0893",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1213,11 +1439,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-4.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-alt-4.svg",
+        "round": "icon-assets/variable/arrow/arrow-undo-alt-4.data.json",
         "filled": "icon-assets/outline/arrow/arrow-undo-alt-4.svg"
       }
     },
     {
       "id": "arrow-undo-bottom",
+      "num": "0894",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1226,11 +1455,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-bottom.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-bottom.svg"
       }
     },
     {
       "id": "arrow-undo-large",
+      "num": "0081",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1239,11 +1470,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-large.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-large.svg"
       }
     },
     {
       "id": "arrow-undo-large-bottom",
+      "num": "0895",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1253,11 +1486,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-large-bottom.svg",
+        "variable": "icon-assets/variable/arrow/arrow-undo-large-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-large-bottom.svg"
       }
     },
     {
       "id": "arrow-up",
+      "num": "0082",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1265,11 +1500,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up.svg",
         "filled": "icon-assets/outline/arrow/arrow-up.svg"
       }
     },
     {
       "id": "arrow-up-alt",
+      "num": "0083",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1278,11 +1515,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-alt.data.json"
       }
     },
     {
       "id": "arrow-up-chevron",
+      "num": "0084",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1291,11 +1531,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-chevron.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-chevron.svg"
       }
     },
     {
       "id": "arrow-up-chevron-alt",
+      "num": "0085",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1305,11 +1547,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-chevron-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-chevron-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-chevron-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-chevron-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-chevron-alt.data.json"
       }
     },
     {
       "id": "arrow-up-chevron-double",
+      "num": "0086",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1319,11 +1564,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-chevron-double.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-chevron-double.svg"
       }
     },
     {
       "id": "arrow-up-chevron-double-alt",
+      "num": "0087",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1334,11 +1581,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-chevron-double-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-chevron-double-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-chevron-double-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-chevron-double-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-chevron-double-alt.data.json"
       }
     },
     {
       "id": "arrow-up-circle",
+      "num": "0088",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1347,11 +1597,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-circle.svg"
       }
     },
     {
       "id": "arrow-up-circle-alt",
+      "num": "0089",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1361,11 +1613,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-up-down",
+      "num": "0090",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1374,11 +1629,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-down.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-down.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-down.svg"
       }
     },
     {
       "id": "arrow-up-down-alt",
+      "num": "0091",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1388,11 +1645,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-down-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-down-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-down-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-down-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-down-alt.data.json"
       }
     },
     {
       "id": "arrow-up-end",
+      "num": "0092",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1401,11 +1661,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-end.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-end.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-end.svg"
       }
     },
     {
       "id": "arrow-up-left",
+      "num": "0093",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1414,11 +1676,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-left.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-left.svg"
       }
     },
     {
       "id": "arrow-up-left-alt",
+      "num": "0094",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1428,11 +1692,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-left-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-left-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-left-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-left-alt.data.json"
       }
     },
     {
       "id": "arrow-up-left-circle",
+      "num": "0095",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1442,11 +1709,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-left-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-left-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-left-circle.svg"
       }
     },
     {
       "id": "arrow-up-left-circle-alt",
+      "num": "0096",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1457,11 +1726,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-left-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-left-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-left-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-left-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-up-out",
+      "num": "0097",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1470,11 +1742,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-out.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-out.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-out.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-out.svg"
       }
     },
     {
       "id": "arrow-up-out-alt",
+      "num": "0098",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1484,11 +1759,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-out-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-out-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-out-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-out-alt.svg"
       }
     },
     {
       "id": "arrow-up-right",
+      "num": "0099",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1497,11 +1775,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-right.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-right.svg"
       }
     },
     {
       "id": "arrow-up-right-alt",
+      "num": "0100",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1511,11 +1791,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-right-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-right-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-right-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-right-alt.data.json"
       }
     },
     {
       "id": "arrow-up-right-circle",
+      "num": "0101",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1525,11 +1808,13 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-circle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-right-circle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-right-circle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-right-circle.svg"
       }
     },
     {
       "id": "arrow-up-right-circle-alt",
+      "num": "0102",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1540,11 +1825,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-circle-alt.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-right-circle-alt.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-right-circle-alt.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-right-circle-alt.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-right-circle-alt.data.json"
       }
     },
     {
       "id": "arrow-up-right-out",
+      "num": "0103",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1554,11 +1842,14 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-right-out.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-right-out.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-right-out.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-right-out.svg"
       }
     },
     {
       "id": "arrow-up-start",
+      "num": "0104",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1567,11 +1858,13 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-start.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-start.svg"
       }
     },
     {
       "id": "arrow-up-triangle",
+      "num": "0105",
       "category": "arrow",
       "tags": [
         "arrow",
@@ -1580,11 +1873,14 @@
       ],
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-triangle.svg",
-        "outline": "icon-assets/outline/arrow/arrow-up-triangle.svg"
+        "outline": "icon-assets/outline/arrow/arrow-up-triangle.svg",
+        "variable": "icon-assets/variable/arrow/arrow-up-triangle.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-triangle.data.json"
       }
     },
     {
       "id": "auction",
+      "num": "0106",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1597,6 +1893,7 @@
     },
     {
       "id": "cash-bill-stack",
+      "num": "0107",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1611,6 +1908,7 @@
     },
     {
       "id": "credit-card",
+      "num": "0108",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1624,6 +1922,7 @@
     },
     {
       "id": "credit-card-stack",
+      "num": "0109",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1638,6 +1937,7 @@
     },
     {
       "id": "currency-bitcoin",
+      "num": "0110",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1651,6 +1951,7 @@
     },
     {
       "id": "currency-dollar",
+      "num": "0111",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1664,6 +1965,7 @@
     },
     {
       "id": "currency-euro",
+      "num": "0112",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1677,6 +1979,7 @@
     },
     {
       "id": "currency-exchange-bitcoin",
+      "num": "0113",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1691,6 +1994,7 @@
     },
     {
       "id": "currency-exchange-dollar",
+      "num": "0114",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1705,6 +2009,7 @@
     },
     {
       "id": "currency-exchange-dollar-bitcoin",
+      "num": "0115",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1720,6 +2025,7 @@
     },
     {
       "id": "currency-exchange-dollar-euro",
+      "num": "0116",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1735,6 +2041,7 @@
     },
     {
       "id": "currency-exchange-dollar-pound",
+      "num": "0117",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1750,6 +2057,7 @@
     },
     {
       "id": "currency-exchange-dollar-rupee",
+      "num": "0118",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1765,6 +2073,7 @@
     },
     {
       "id": "currency-exchange-dollar-yuan-yen",
+      "num": "0119",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1781,6 +2090,7 @@
     },
     {
       "id": "currency-exchange-euro",
+      "num": "0120",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1795,6 +2105,7 @@
     },
     {
       "id": "currency-exchange-pound",
+      "num": "0121",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1809,6 +2120,7 @@
     },
     {
       "id": "currency-exchange-rupee",
+      "num": "0122",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1823,6 +2135,7 @@
     },
     {
       "id": "currency-exchange-yuan-yen",
+      "num": "0123",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1838,6 +2151,7 @@
     },
     {
       "id": "currency-pound",
+      "num": "0124",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1851,6 +2165,7 @@
     },
     {
       "id": "currency-rupee",
+      "num": "0125",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1864,6 +2179,7 @@
     },
     {
       "id": "currency-yen-yuan",
+      "num": "0126",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1878,6 +2194,7 @@
     },
     {
       "id": "diamond",
+      "num": "0127",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1890,6 +2207,7 @@
     },
     {
       "id": "discount-cash",
+      "num": "0128",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1903,6 +2221,7 @@
     },
     {
       "id": "discount-check",
+      "num": "0129",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1916,6 +2235,7 @@
     },
     {
       "id": "discount-sale",
+      "num": "0130",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1929,6 +2249,7 @@
     },
     {
       "id": "gift-cash",
+      "num": "0131",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1942,6 +2263,7 @@
     },
     {
       "id": "gift-xbox",
+      "num": "0132",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1955,6 +2277,7 @@
     },
     {
       "id": "glass-fragile",
+      "num": "0133",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1968,6 +2291,7 @@
     },
     {
       "id": "marketing-megaphone",
+      "num": "0134",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1981,6 +2305,7 @@
     },
     {
       "id": "piggy-bank-saving",
+      "num": "0135",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -1995,6 +2320,7 @@
     },
     {
       "id": "piggy-bank-saving-break",
+      "num": "0136",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2010,6 +2336,7 @@
     },
     {
       "id": "receipt-discount",
+      "num": "0137",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2023,6 +2350,7 @@
     },
     {
       "id": "receipt-discount-coupon",
+      "num": "0138",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2037,6 +2365,7 @@
     },
     {
       "id": "receipt-invoice",
+      "num": "0139",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2050,6 +2379,7 @@
     },
     {
       "id": "scan-bar-code",
+      "num": "0140",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2064,6 +2394,7 @@
     },
     {
       "id": "scan-credit-card",
+      "num": "0141",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2078,6 +2409,7 @@
     },
     {
       "id": "ship",
+      "num": "0142",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2090,6 +2422,7 @@
     },
     {
       "id": "shipment-box",
+      "num": "0143",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2103,6 +2436,7 @@
     },
     {
       "id": "shipment-box-3d",
+      "num": "0144",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2117,6 +2451,7 @@
     },
     {
       "id": "shipment-box-add",
+      "num": "0145",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2131,6 +2466,7 @@
     },
     {
       "id": "shipment-box-check",
+      "num": "0146",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2145,6 +2481,7 @@
     },
     {
       "id": "shipment-box-cross",
+      "num": "0147",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2159,6 +2496,7 @@
     },
     {
       "id": "shipment-box-forward",
+      "num": "0148",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2173,6 +2511,7 @@
     },
     {
       "id": "shipment-box-question",
+      "num": "0149",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2187,6 +2526,7 @@
     },
     {
       "id": "shipment-box-remove",
+      "num": "0150",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2201,6 +2541,7 @@
     },
     {
       "id": "shipment-box-return",
+      "num": "0151",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2215,6 +2556,7 @@
     },
     {
       "id": "shipment-box-return-1",
+      "num": "0152",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2230,6 +2572,7 @@
     },
     {
       "id": "shipment-box-search",
+      "num": "0153",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2244,6 +2587,7 @@
     },
     {
       "id": "shipment-box-tape",
+      "num": "0154",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2258,6 +2602,7 @@
     },
     {
       "id": "shipment-plane-global",
+      "num": "0155",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2272,6 +2617,7 @@
     },
     {
       "id": "shipment-truck",
+      "num": "0156",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2285,6 +2631,7 @@
     },
     {
       "id": "shipment-truck-check",
+      "num": "0157",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2299,6 +2646,7 @@
     },
     {
       "id": "shipment-truck-cross",
+      "num": "0158",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2313,6 +2661,7 @@
     },
     {
       "id": "shipment-truck-delayed",
+      "num": "0159",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2327,6 +2676,7 @@
     },
     {
       "id": "shipment-truck-fast",
+      "num": "0160",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2341,6 +2691,7 @@
     },
     {
       "id": "shipment-truck-return",
+      "num": "0161",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2355,6 +2706,7 @@
     },
     {
       "id": "shipment-truck-shipped",
+      "num": "0162",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2369,6 +2721,7 @@
     },
     {
       "id": "shop",
+      "num": "0163",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2381,6 +2734,7 @@
     },
     {
       "id": "shop-add",
+      "num": "0164",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2394,6 +2748,7 @@
     },
     {
       "id": "shop-alt",
+      "num": "0165",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2407,6 +2762,7 @@
     },
     {
       "id": "shop-check",
+      "num": "0166",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2420,6 +2776,7 @@
     },
     {
       "id": "shop-cross",
+      "num": "0167",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2433,6 +2790,7 @@
     },
     {
       "id": "shop-forward",
+      "num": "0168",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2446,6 +2804,7 @@
     },
     {
       "id": "shop-remove",
+      "num": "0169",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2459,6 +2818,7 @@
     },
     {
       "id": "shop-search",
+      "num": "0170",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2472,6 +2832,7 @@
     },
     {
       "id": "shopping-bag",
+      "num": "0171",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2485,6 +2846,7 @@
     },
     {
       "id": "shopping-bag-add",
+      "num": "0172",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2499,6 +2861,7 @@
     },
     {
       "id": "shopping-bag-alt",
+      "num": "0173",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2513,6 +2876,7 @@
     },
     {
       "id": "shopping-bag-check",
+      "num": "0174",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2527,6 +2891,7 @@
     },
     {
       "id": "shopping-bag-checkout",
+      "num": "0175",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2541,6 +2906,7 @@
     },
     {
       "id": "shopping-bag-cross",
+      "num": "0176",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2555,6 +2921,7 @@
     },
     {
       "id": "shopping-bag-remove",
+      "num": "0177",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2569,6 +2936,7 @@
     },
     {
       "id": "shopping-basket",
+      "num": "0178",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2582,6 +2950,7 @@
     },
     {
       "id": "shopping-basket-add",
+      "num": "0179",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2596,6 +2965,7 @@
     },
     {
       "id": "shopping-basket-check",
+      "num": "0180",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2610,6 +2980,7 @@
     },
     {
       "id": "shopping-basket-checkout",
+      "num": "0181",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2624,6 +2995,7 @@
     },
     {
       "id": "shopping-basket-cross",
+      "num": "0182",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2638,6 +3010,7 @@
     },
     {
       "id": "shopping-basket-remove",
+      "num": "0183",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2652,6 +3025,7 @@
     },
     {
       "id": "shopping-cart",
+      "num": "0184",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2665,6 +3039,7 @@
     },
     {
       "id": "shopping-cart-add",
+      "num": "0185",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2679,6 +3054,7 @@
     },
     {
       "id": "shopping-cart-check",
+      "num": "0186",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2693,6 +3069,7 @@
     },
     {
       "id": "shopping-cart-remove",
+      "num": "0187",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2707,6 +3084,7 @@
     },
     {
       "id": "tag-sale",
+      "num": "0188",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2720,6 +3098,7 @@
     },
     {
       "id": "tag-sale-stack",
+      "num": "0189",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2734,6 +3113,7 @@
     },
     {
       "id": "ticket-coupon-discount",
+      "num": "0190",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2748,6 +3128,7 @@
     },
     {
       "id": "ticket-coupon-voucher",
+      "num": "0191",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2762,6 +3143,7 @@
     },
     {
       "id": "wallet",
+      "num": "0192",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2774,6 +3156,7 @@
     },
     {
       "id": "wallet-alt",
+      "num": "0193",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2787,6 +3170,7 @@
     },
     {
       "id": "wallet-card",
+      "num": "0194",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2800,6 +3184,7 @@
     },
     {
       "id": "warehouse",
+      "num": "0195",
       "category": "commerce",
       "tags": [
         "commerce",
@@ -2812,6 +3197,7 @@
     },
     {
       "id": "bluetooth",
+      "num": "0196",
       "category": "communication",
       "tags": [
         "communication",
@@ -2824,6 +3210,7 @@
     },
     {
       "id": "book-contact",
+      "num": "0197",
       "category": "communication",
       "tags": [
         "communication",
@@ -2837,6 +3224,7 @@
     },
     {
       "id": "bubble-check",
+      "num": "0198",
       "category": "communication",
       "tags": [
         "communication",
@@ -2850,6 +3238,7 @@
     },
     {
       "id": "bubble-information",
+      "num": "0199",
       "category": "communication",
       "tags": [
         "communication",
@@ -2863,6 +3252,7 @@
     },
     {
       "id": "bubble-question",
+      "num": "0200",
       "category": "communication",
       "tags": [
         "communication",
@@ -2876,6 +3266,7 @@
     },
     {
       "id": "bubble-voicemail",
+      "num": "0201",
       "category": "communication",
       "tags": [
         "communication",
@@ -2889,6 +3280,7 @@
     },
     {
       "id": "bubble-warning",
+      "num": "0202",
       "category": "communication",
       "tags": [
         "communication",
@@ -2902,6 +3294,7 @@
     },
     {
       "id": "call-add",
+      "num": "0203",
       "category": "communication",
       "tags": [
         "communication",
@@ -2915,6 +3308,7 @@
     },
     {
       "id": "call-block",
+      "num": "0204",
       "category": "communication",
       "tags": [
         "communication",
@@ -2928,6 +3322,7 @@
     },
     {
       "id": "call-contact",
+      "num": "0205",
       "category": "communication",
       "tags": [
         "communication",
@@ -2941,6 +3336,7 @@
     },
     {
       "id": "call-hang-up",
+      "num": "0206",
       "category": "communication",
       "tags": [
         "communication",
@@ -2955,6 +3351,7 @@
     },
     {
       "id": "call-hang-up-alt",
+      "num": "0207",
       "category": "communication",
       "tags": [
         "communication",
@@ -2970,6 +3367,7 @@
     },
     {
       "id": "call-hang-up-alt-2",
+      "num": "0208",
       "category": "communication",
       "tags": [
         "communication",
@@ -2986,6 +3384,7 @@
     },
     {
       "id": "call-hang-up-alt-3",
+      "num": "0209",
       "category": "communication",
       "tags": [
         "communication",
@@ -3002,6 +3401,7 @@
     },
     {
       "id": "call-hold",
+      "num": "0210",
       "category": "communication",
       "tags": [
         "communication",
@@ -3015,6 +3415,7 @@
     },
     {
       "id": "call-incoming",
+      "num": "0211",
       "category": "communication",
       "tags": [
         "communication",
@@ -3028,6 +3429,7 @@
     },
     {
       "id": "call-incoming-alt",
+      "num": "0212",
       "category": "communication",
       "tags": [
         "communication",
@@ -3042,6 +3444,7 @@
     },
     {
       "id": "call-outgoing",
+      "num": "0213",
       "category": "communication",
       "tags": [
         "communication",
@@ -3055,6 +3458,7 @@
     },
     {
       "id": "call-outgoing-alt",
+      "num": "0214",
       "category": "communication",
       "tags": [
         "communication",
@@ -3069,6 +3473,7 @@
     },
     {
       "id": "call-phone",
+      "num": "0215",
       "category": "communication",
       "tags": [
         "communication",
@@ -3082,6 +3487,7 @@
     },
     {
       "id": "call-question",
+      "num": "0216",
       "category": "communication",
       "tags": [
         "communication",
@@ -3095,6 +3501,7 @@
     },
     {
       "id": "call-reject",
+      "num": "0217",
       "category": "communication",
       "tags": [
         "communication",
@@ -3108,6 +3515,7 @@
     },
     {
       "id": "call-return",
+      "num": "0218",
       "category": "communication",
       "tags": [
         "communication",
@@ -3121,6 +3529,7 @@
     },
     {
       "id": "call-video",
+      "num": "0219",
       "category": "communication",
       "tags": [
         "communication",
@@ -3134,6 +3543,7 @@
     },
     {
       "id": "call-voicemail",
+      "num": "0220",
       "category": "communication",
       "tags": [
         "communication",
@@ -3147,6 +3557,7 @@
     },
     {
       "id": "call-wifi",
+      "num": "0221",
       "category": "communication",
       "tags": [
         "communication",
@@ -3160,6 +3571,7 @@
     },
     {
       "id": "chat",
+      "num": "0222",
       "category": "communication",
       "tags": [
         "communication",
@@ -3172,6 +3584,7 @@
     },
     {
       "id": "chat-alt",
+      "num": "0223",
       "category": "communication",
       "tags": [
         "communication",
@@ -3185,6 +3598,7 @@
     },
     {
       "id": "contact-add",
+      "num": "0224",
       "category": "communication",
       "tags": [
         "communication",
@@ -3198,6 +3612,7 @@
     },
     {
       "id": "contact-block",
+      "num": "0225",
       "category": "communication",
       "tags": [
         "communication",
@@ -3211,6 +3626,7 @@
     },
     {
       "id": "contact-edit",
+      "num": "0226",
       "category": "communication",
       "tags": [
         "communication",
@@ -3224,6 +3640,7 @@
     },
     {
       "id": "contact-group",
+      "num": "0227",
       "category": "communication",
       "tags": [
         "communication",
@@ -3237,6 +3654,7 @@
     },
     {
       "id": "contact-like",
+      "num": "0228",
       "category": "communication",
       "tags": [
         "communication",
@@ -3250,6 +3668,7 @@
     },
     {
       "id": "contact-minus",
+      "num": "0229",
       "category": "communication",
       "tags": [
         "communication",
@@ -3263,6 +3682,7 @@
     },
     {
       "id": "contact-question",
+      "num": "0230",
       "category": "communication",
       "tags": [
         "communication",
@@ -3276,6 +3696,7 @@
     },
     {
       "id": "contact-remove",
+      "num": "0231",
       "category": "communication",
       "tags": [
         "communication",
@@ -3289,6 +3710,7 @@
     },
     {
       "id": "contact-search",
+      "num": "0232",
       "category": "communication",
       "tags": [
         "communication",
@@ -3302,6 +3724,7 @@
     },
     {
       "id": "contact-settings",
+      "num": "0233",
       "category": "communication",
       "tags": [
         "communication",
@@ -3315,6 +3738,7 @@
     },
     {
       "id": "email-envelope",
+      "num": "0234",
       "category": "communication",
       "tags": [
         "communication",
@@ -3328,6 +3752,7 @@
     },
     {
       "id": "email-envelope-alt",
+      "num": "0235",
       "category": "communication",
       "tags": [
         "communication",
@@ -3342,6 +3767,7 @@
     },
     {
       "id": "email-envelope-open",
+      "num": "0236",
       "category": "communication",
       "tags": [
         "communication",
@@ -3356,6 +3782,7 @@
     },
     {
       "id": "message",
+      "num": "0237",
       "category": "communication",
       "tags": [
         "communication",
@@ -3368,6 +3795,7 @@
     },
     {
       "id": "message-comment",
+      "num": "0238",
       "category": "communication",
       "tags": [
         "communication",
@@ -3381,6 +3809,7 @@
     },
     {
       "id": "message-comment-reply",
+      "num": "0239",
       "category": "communication",
       "tags": [
         "communication",
@@ -3395,6 +3824,7 @@
     },
     {
       "id": "nfc",
+      "num": "0240",
       "category": "communication",
       "tags": [
         "communication",
@@ -3407,6 +3837,7 @@
     },
     {
       "id": "notebook-contact",
+      "num": "0241",
       "category": "communication",
       "tags": [
         "communication",
@@ -3420,6 +3851,7 @@
     },
     {
       "id": "paper-airplane",
+      "num": "0242",
       "category": "communication",
       "tags": [
         "communication",
@@ -3433,6 +3865,7 @@
     },
     {
       "id": "radar-scan",
+      "num": "0243",
       "category": "communication",
       "tags": [
         "communication",
@@ -3446,6 +3879,7 @@
     },
     {
       "id": "radar-scan-alt",
+      "num": "0244",
       "category": "communication",
       "tags": [
         "communication",
@@ -3460,6 +3894,7 @@
     },
     {
       "id": "radar-scan-alt-2",
+      "num": "0245",
       "category": "communication",
       "tags": [
         "communication",
@@ -3475,6 +3910,7 @@
     },
     {
       "id": "radar-scan-alt-3",
+      "num": "0246",
       "category": "communication",
       "tags": [
         "communication",
@@ -3490,6 +3926,7 @@
     },
     {
       "id": "signal",
+      "num": "0247",
       "category": "communication",
       "tags": [
         "communication",
@@ -3502,6 +3939,7 @@
     },
     {
       "id": "signal-reception",
+      "num": "0248",
       "category": "communication",
       "tags": [
         "communication",
@@ -3515,6 +3953,7 @@
     },
     {
       "id": "signal-reception-alt",
+      "num": "0249",
       "category": "communication",
       "tags": [
         "communication",
@@ -3529,6 +3968,7 @@
     },
     {
       "id": "signal-tower",
+      "num": "0250",
       "category": "communication",
       "tags": [
         "communication",
@@ -3542,6 +3982,7 @@
     },
     {
       "id": "user-contact",
+      "num": "0251",
       "category": "communication",
       "tags": [
         "communication",
@@ -3555,6 +3996,7 @@
     },
     {
       "id": "voice-command",
+      "num": "0252",
       "category": "communication",
       "tags": [
         "communication",
@@ -3568,6 +4010,7 @@
     },
     {
       "id": "voicemail",
+      "num": "0253",
       "category": "communication",
       "tags": [
         "communication",
@@ -3580,6 +4023,7 @@
     },
     {
       "id": "wifi",
+      "num": "0254",
       "category": "communication",
       "tags": [
         "communication",
@@ -3592,6 +4036,7 @@
     },
     {
       "id": "wifi-alt",
+      "num": "0255",
       "category": "communication",
       "tags": [
         "communication",
@@ -3605,6 +4050,7 @@
     },
     {
       "id": "wifi-disabled",
+      "num": "0256",
       "category": "communication",
       "tags": [
         "communication",
@@ -3618,6 +4064,7 @@
     },
     {
       "id": "book",
+      "num": "0257",
       "category": "content",
       "tags": [
         "content",
@@ -3630,6 +4077,7 @@
     },
     {
       "id": "book-alt",
+      "num": "0258",
       "category": "content",
       "tags": [
         "content",
@@ -3643,6 +4091,7 @@
     },
     {
       "id": "book-alt-2",
+      "num": "0259",
       "category": "content",
       "tags": [
         "content",
@@ -3657,6 +4106,7 @@
     },
     {
       "id": "book-alt-3",
+      "num": "0260",
       "category": "content",
       "tags": [
         "content",
@@ -3671,6 +4121,7 @@
     },
     {
       "id": "book-dictionary",
+      "num": "0261",
       "category": "content",
       "tags": [
         "content",
@@ -3684,6 +4135,7 @@
     },
     {
       "id": "book-information",
+      "num": "0262",
       "category": "content",
       "tags": [
         "content",
@@ -3697,6 +4149,7 @@
     },
     {
       "id": "book-question",
+      "num": "0263",
       "category": "content",
       "tags": [
         "content",
@@ -3710,6 +4163,7 @@
     },
     {
       "id": "notebook",
+      "num": "0264",
       "category": "content",
       "tags": [
         "content",
@@ -3722,6 +4176,7 @@
     },
     {
       "id": "scroll",
+      "num": "0265",
       "category": "content",
       "tags": [
         "content",
@@ -3734,6 +4189,7 @@
     },
     {
       "id": "stack-2",
+      "num": "0266",
       "category": "content",
       "tags": [
         "content",
@@ -3747,6 +4203,7 @@
     },
     {
       "id": "stack-3",
+      "num": "0267",
       "category": "content",
       "tags": [
         "content",
@@ -3760,6 +4217,7 @@
     },
     {
       "id": "airplane",
+      "num": "0268",
       "category": "device",
       "tags": [
         "device",
@@ -3772,6 +4230,7 @@
     },
     {
       "id": "airpods",
+      "num": "0269",
       "category": "device",
       "tags": [
         "device",
@@ -3784,6 +4243,7 @@
     },
     {
       "id": "airpods-pro-case",
+      "num": "0270",
       "category": "device",
       "tags": [
         "device",
@@ -3798,6 +4258,7 @@
     },
     {
       "id": "battery",
+      "num": "0271",
       "category": "device",
       "tags": [
         "device",
@@ -3810,6 +4271,7 @@
     },
     {
       "id": "battery-charging",
+      "num": "0272",
       "category": "device",
       "tags": [
         "device",
@@ -3823,6 +4285,7 @@
     },
     {
       "id": "battery-charging-alt",
+      "num": "0273",
       "category": "device",
       "tags": [
         "device",
@@ -3837,6 +4300,7 @@
     },
     {
       "id": "battery-check",
+      "num": "0274",
       "category": "device",
       "tags": [
         "device",
@@ -3850,6 +4314,7 @@
     },
     {
       "id": "battery-dead",
+      "num": "0275",
       "category": "device",
       "tags": [
         "device",
@@ -3863,6 +4328,7 @@
     },
     {
       "id": "battery-level-0",
+      "num": "0276",
       "category": "device",
       "tags": [
         "device",
@@ -3877,6 +4343,7 @@
     },
     {
       "id": "battery-level-1",
+      "num": "0277",
       "category": "device",
       "tags": [
         "device",
@@ -3891,6 +4358,7 @@
     },
     {
       "id": "battery-level-2",
+      "num": "0278",
       "category": "device",
       "tags": [
         "device",
@@ -3905,6 +4373,7 @@
     },
     {
       "id": "battery-level-3",
+      "num": "0279",
       "category": "device",
       "tags": [
         "device",
@@ -3919,6 +4388,7 @@
     },
     {
       "id": "battery-level-4",
+      "num": "0280",
       "category": "device",
       "tags": [
         "device",
@@ -3933,6 +4403,7 @@
     },
     {
       "id": "battery-level-5",
+      "num": "0281",
       "category": "device",
       "tags": [
         "device",
@@ -3947,6 +4418,7 @@
     },
     {
       "id": "battery-question",
+      "num": "0282",
       "category": "device",
       "tags": [
         "device",
@@ -3960,6 +4432,7 @@
     },
     {
       "id": "battery-warning",
+      "num": "0283",
       "category": "device",
       "tags": [
         "device",
@@ -3973,6 +4446,7 @@
     },
     {
       "id": "calculator",
+      "num": "0284",
       "category": "device",
       "tags": [
         "device",
@@ -3985,6 +4459,7 @@
     },
     {
       "id": "calculator-alt",
+      "num": "0285",
       "category": "device",
       "tags": [
         "device",
@@ -3998,6 +4473,7 @@
     },
     {
       "id": "charging-wireless",
+      "num": "0286",
       "category": "device",
       "tags": [
         "device",
@@ -4011,6 +4487,7 @@
     },
     {
       "id": "chip-processor",
+      "num": "0287",
       "category": "device",
       "tags": [
         "device",
@@ -4024,6 +4501,7 @@
     },
     {
       "id": "clock-watch-smart",
+      "num": "0288",
       "category": "device",
       "tags": [
         "device",
@@ -4038,6 +4516,7 @@
     },
     {
       "id": "computer-imac",
+      "num": "0289",
       "category": "device",
       "tags": [
         "device",
@@ -4051,6 +4530,7 @@
     },
     {
       "id": "computer-laptop",
+      "num": "0290",
       "category": "device",
       "tags": [
         "device",
@@ -4064,6 +4544,7 @@
     },
     {
       "id": "computer-tower-pc",
+      "num": "0291",
       "category": "device",
       "tags": [
         "device",
@@ -4078,6 +4559,7 @@
     },
     {
       "id": "controller-gaming",
+      "num": "0292",
       "category": "device",
       "tags": [
         "device",
@@ -4091,6 +4573,7 @@
     },
     {
       "id": "controller-gaming-wired",
+      "num": "0293",
       "category": "device",
       "tags": [
         "device",
@@ -4105,6 +4588,7 @@
     },
     {
       "id": "controller-gaming-wireless",
+      "num": "0294",
       "category": "device",
       "tags": [
         "device",
@@ -4119,6 +4603,7 @@
     },
     {
       "id": "disc",
+      "num": "0295",
       "category": "device",
       "tags": [
         "device",
@@ -4131,6 +4616,7 @@
     },
     {
       "id": "floppy-disk",
+      "num": "0296",
       "category": "device",
       "tags": [
         "device",
@@ -4144,6 +4630,7 @@
     },
     {
       "id": "gaming-console",
+      "num": "0297",
       "category": "device",
       "tags": [
         "device",
@@ -4157,6 +4644,7 @@
     },
     {
       "id": "headphone",
+      "num": "0298",
       "category": "device",
       "tags": [
         "device",
@@ -4169,6 +4657,7 @@
     },
     {
       "id": "headphone-mic",
+      "num": "0299",
       "category": "device",
       "tags": [
         "device",
@@ -4182,6 +4671,7 @@
     },
     {
       "id": "keyboard",
+      "num": "0300",
       "category": "device",
       "tags": [
         "device",
@@ -4194,6 +4684,7 @@
     },
     {
       "id": "keyboard-wired",
+      "num": "0301",
       "category": "device",
       "tags": [
         "device",
@@ -4207,6 +4698,7 @@
     },
     {
       "id": "keyboard-wireless",
+      "num": "0302",
       "category": "device",
       "tags": [
         "device",
@@ -4220,6 +4712,7 @@
     },
     {
       "id": "laptop-phone",
+      "num": "0303",
       "category": "device",
       "tags": [
         "device",
@@ -4233,6 +4726,7 @@
     },
     {
       "id": "micro-sd-card",
+      "num": "0304",
       "category": "device",
       "tags": [
         "device",
@@ -4247,6 +4741,7 @@
     },
     {
       "id": "micro-sd-card-eject",
+      "num": "0305",
       "category": "device",
       "tags": [
         "device",
@@ -4262,6 +4757,7 @@
     },
     {
       "id": "micro-sd-card-insert",
+      "num": "0306",
       "category": "device",
       "tags": [
         "device",
@@ -4277,6 +4773,7 @@
     },
     {
       "id": "mouse",
+      "num": "0307",
       "category": "device",
       "tags": [
         "device",
@@ -4289,6 +4786,7 @@
     },
     {
       "id": "mouse-wired",
+      "num": "0308",
       "category": "device",
       "tags": [
         "device",
@@ -4302,6 +4800,7 @@
     },
     {
       "id": "mouse-wireless",
+      "num": "0309",
       "category": "device",
       "tags": [
         "device",
@@ -4315,6 +4814,7 @@
     },
     {
       "id": "phone",
+      "num": "0310",
       "category": "device",
       "tags": [
         "device",
@@ -4327,6 +4827,7 @@
     },
     {
       "id": "phone-check",
+      "num": "0311",
       "category": "device",
       "tags": [
         "device",
@@ -4340,6 +4841,7 @@
     },
     {
       "id": "phone-connect",
+      "num": "0312",
       "category": "device",
       "tags": [
         "device",
@@ -4353,6 +4855,7 @@
     },
     {
       "id": "phone-cross",
+      "num": "0313",
       "category": "device",
       "tags": [
         "device",
@@ -4366,6 +4869,7 @@
     },
     {
       "id": "phone-question",
+      "num": "0314",
       "category": "device",
       "tags": [
         "device",
@@ -4379,6 +4883,7 @@
     },
     {
       "id": "phone-rotate",
+      "num": "0315",
       "category": "device",
       "tags": [
         "device",
@@ -4392,6 +4897,7 @@
     },
     {
       "id": "phone-warning",
+      "num": "0316",
       "category": "device",
       "tags": [
         "device",
@@ -4405,6 +4911,7 @@
     },
     {
       "id": "phone-wifi",
+      "num": "0317",
       "category": "device",
       "tags": [
         "device",
@@ -4418,6 +4925,7 @@
     },
     {
       "id": "plug",
+      "num": "0318",
       "category": "device",
       "tags": [
         "device",
@@ -4430,6 +4938,7 @@
     },
     {
       "id": "power",
+      "num": "0319",
       "category": "device",
       "tags": [
         "device",
@@ -4442,6 +4951,7 @@
     },
     {
       "id": "printer",
+      "num": "0320",
       "category": "device",
       "tags": [
         "device",
@@ -4454,6 +4964,7 @@
     },
     {
       "id": "printer-3d",
+      "num": "0321",
       "category": "device",
       "tags": [
         "device",
@@ -4467,6 +4978,7 @@
     },
     {
       "id": "scanner",
+      "num": "0322",
       "category": "device",
       "tags": [
         "device",
@@ -4479,6 +4991,7 @@
     },
     {
       "id": "sd-card",
+      "num": "0323",
       "category": "device",
       "tags": [
         "device",
@@ -4492,6 +5005,7 @@
     },
     {
       "id": "sd-card-eject",
+      "num": "0324",
       "category": "device",
       "tags": [
         "device",
@@ -4506,6 +5020,7 @@
     },
     {
       "id": "sd-card-insert",
+      "num": "0325",
       "category": "device",
       "tags": [
         "device",
@@ -4520,6 +5035,7 @@
     },
     {
       "id": "settings-nobs",
+      "num": "0326",
       "category": "device",
       "tags": [
         "device",
@@ -4533,6 +5049,7 @@
     },
     {
       "id": "settings-slider",
+      "num": "0327",
       "category": "device",
       "tags": [
         "device",
@@ -4546,6 +5063,7 @@
     },
     {
       "id": "shredder",
+      "num": "0328",
       "category": "device",
       "tags": [
         "device",
@@ -4558,6 +5076,7 @@
     },
     {
       "id": "sim-card",
+      "num": "0329",
       "category": "device",
       "tags": [
         "device",
@@ -4571,6 +5090,7 @@
     },
     {
       "id": "speaker",
+      "num": "0330",
       "category": "device",
       "tags": [
         "device",
@@ -4583,6 +5103,7 @@
     },
     {
       "id": "tablet",
+      "num": "0331",
       "category": "device",
       "tags": [
         "device",
@@ -4595,6 +5116,7 @@
     },
     {
       "id": "tablet-phone",
+      "num": "0332",
       "category": "device",
       "tags": [
         "device",
@@ -4608,6 +5130,7 @@
     },
     {
       "id": "tv-screen",
+      "num": "0333",
       "category": "device",
       "tags": [
         "device",
@@ -4621,6 +5144,7 @@
     },
     {
       "id": "tv-screen-airplay-cast",
+      "num": "0334",
       "category": "device",
       "tags": [
         "device",
@@ -4636,6 +5160,7 @@
     },
     {
       "id": "tv-screen-play",
+      "num": "0335",
       "category": "device",
       "tags": [
         "device",
@@ -4650,6 +5175,7 @@
     },
     {
       "id": "usb",
+      "num": "0336",
       "category": "device",
       "tags": [
         "device",
@@ -4662,6 +5188,7 @@
     },
     {
       "id": "vr-goggles-headset",
+      "num": "0337",
       "category": "device",
       "tags": [
         "device",
@@ -4676,6 +5203,7 @@
     },
     {
       "id": "archive",
+      "num": "0338",
       "category": "file",
       "tags": [
         "file",
@@ -4688,6 +5216,7 @@
     },
     {
       "id": "cloud-add",
+      "num": "0339",
       "category": "file",
       "tags": [
         "file",
@@ -4701,6 +5230,7 @@
     },
     {
       "id": "cloud-admin",
+      "num": "0340",
       "category": "file",
       "tags": [
         "file",
@@ -4714,6 +5244,7 @@
     },
     {
       "id": "cloud-backup",
+      "num": "0341",
       "category": "file",
       "tags": [
         "file",
@@ -4727,6 +5258,7 @@
     },
     {
       "id": "cloud-check",
+      "num": "0342",
       "category": "file",
       "tags": [
         "file",
@@ -4740,6 +5272,7 @@
     },
     {
       "id": "cloud-connect",
+      "num": "0343",
       "category": "file",
       "tags": [
         "file",
@@ -4753,6 +5286,7 @@
     },
     {
       "id": "cloud-connecting",
+      "num": "0344",
       "category": "file",
       "tags": [
         "file",
@@ -4766,6 +5300,7 @@
     },
     {
       "id": "cloud-denied",
+      "num": "0345",
       "category": "file",
       "tags": [
         "file",
@@ -4779,6 +5314,7 @@
     },
     {
       "id": "cloud-disconnected",
+      "num": "0346",
       "category": "file",
       "tags": [
         "file",
@@ -4792,6 +5328,7 @@
     },
     {
       "id": "cloud-download",
+      "num": "0347",
       "category": "file",
       "tags": [
         "file",
@@ -4805,6 +5342,7 @@
     },
     {
       "id": "cloud-lock-protected",
+      "num": "0348",
       "category": "file",
       "tags": [
         "file",
@@ -4819,6 +5357,7 @@
     },
     {
       "id": "cloud-question",
+      "num": "0349",
       "category": "file",
       "tags": [
         "file",
@@ -4832,6 +5371,7 @@
     },
     {
       "id": "cloud-remove",
+      "num": "0350",
       "category": "file",
       "tags": [
         "file",
@@ -4845,6 +5385,7 @@
     },
     {
       "id": "cloud-storage",
+      "num": "0351",
       "category": "file",
       "tags": [
         "file",
@@ -4858,6 +5399,7 @@
     },
     {
       "id": "cloud-sync",
+      "num": "0352",
       "category": "file",
       "tags": [
         "file",
@@ -4871,6 +5413,7 @@
     },
     {
       "id": "cloud-upload",
+      "num": "0353",
       "category": "file",
       "tags": [
         "file",
@@ -4884,6 +5427,7 @@
     },
     {
       "id": "cloud-warning",
+      "num": "0354",
       "category": "file",
       "tags": [
         "file",
@@ -4897,6 +5441,7 @@
     },
     {
       "id": "drive-add",
+      "num": "0355",
       "category": "file",
       "tags": [
         "file",
@@ -4910,6 +5455,7 @@
     },
     {
       "id": "drive-backup",
+      "num": "0356",
       "category": "file",
       "tags": [
         "file",
@@ -4923,6 +5469,7 @@
     },
     {
       "id": "drive-check",
+      "num": "0357",
       "category": "file",
       "tags": [
         "file",
@@ -4936,6 +5483,7 @@
     },
     {
       "id": "drive-cloud",
+      "num": "0358",
       "category": "file",
       "tags": [
         "file",
@@ -4949,6 +5497,7 @@
     },
     {
       "id": "drive-denied",
+      "num": "0359",
       "category": "file",
       "tags": [
         "file",
@@ -4962,6 +5511,7 @@
     },
     {
       "id": "drive-eject",
+      "num": "0360",
       "category": "file",
       "tags": [
         "file",
@@ -4975,6 +5525,7 @@
     },
     {
       "id": "drive-find",
+      "num": "0361",
       "category": "file",
       "tags": [
         "file",
@@ -4988,6 +5539,7 @@
     },
     {
       "id": "drive-lock-protected",
+      "num": "0362",
       "category": "file",
       "tags": [
         "file",
@@ -5002,6 +5554,7 @@
     },
     {
       "id": "drive-network",
+      "num": "0363",
       "category": "file",
       "tags": [
         "file",
@@ -5015,6 +5568,7 @@
     },
     {
       "id": "drive-question",
+      "num": "0364",
       "category": "file",
       "tags": [
         "file",
@@ -5028,6 +5582,7 @@
     },
     {
       "id": "drive-recovery",
+      "num": "0365",
       "category": "file",
       "tags": [
         "file",
@@ -5041,6 +5596,7 @@
     },
     {
       "id": "drive-remote",
+      "num": "0366",
       "category": "file",
       "tags": [
         "file",
@@ -5054,6 +5610,7 @@
     },
     {
       "id": "drive-remove",
+      "num": "0367",
       "category": "file",
       "tags": [
         "file",
@@ -5067,6 +5624,7 @@
     },
     {
       "id": "drive-shared",
+      "num": "0368",
       "category": "file",
       "tags": [
         "file",
@@ -5080,6 +5638,7 @@
     },
     {
       "id": "drive-stacked",
+      "num": "0369",
       "category": "file",
       "tags": [
         "file",
@@ -5093,6 +5652,7 @@
     },
     {
       "id": "drive-stacked-network",
+      "num": "0370",
       "category": "file",
       "tags": [
         "file",
@@ -5107,6 +5667,7 @@
     },
     {
       "id": "drive-storage",
+      "num": "0371",
       "category": "file",
       "tags": [
         "file",
@@ -5120,6 +5681,7 @@
     },
     {
       "id": "drive-transfer",
+      "num": "0372",
       "category": "file",
       "tags": [
         "file",
@@ -5133,6 +5695,7 @@
     },
     {
       "id": "drive-warning",
+      "num": "0373",
       "category": "file",
       "tags": [
         "file",
@@ -5146,6 +5709,7 @@
     },
     {
       "id": "file",
+      "num": "0374",
       "category": "file",
       "tags": [
         "file"
@@ -5157,6 +5721,7 @@
     },
     {
       "id": "file-add",
+      "num": "0375",
       "category": "file",
       "tags": [
         "file",
@@ -5169,6 +5734,7 @@
     },
     {
       "id": "file-admin",
+      "num": "0376",
       "category": "file",
       "tags": [
         "file",
@@ -5181,6 +5747,7 @@
     },
     {
       "id": "file-attachment",
+      "num": "0377",
       "category": "file",
       "tags": [
         "file",
@@ -5193,6 +5760,7 @@
     },
     {
       "id": "file-check",
+      "num": "0378",
       "category": "file",
       "tags": [
         "file",
@@ -5205,6 +5773,7 @@
     },
     {
       "id": "file-cloud",
+      "num": "0379",
       "category": "file",
       "tags": [
         "file",
@@ -5217,6 +5786,7 @@
     },
     {
       "id": "file-code",
+      "num": "0380",
       "category": "file",
       "tags": [
         "file",
@@ -5229,6 +5799,7 @@
     },
     {
       "id": "file-corrupted",
+      "num": "0381",
       "category": "file",
       "tags": [
         "file",
@@ -5241,6 +5812,7 @@
     },
     {
       "id": "file-denied",
+      "num": "0382",
       "category": "file",
       "tags": [
         "file",
@@ -5253,6 +5825,7 @@
     },
     {
       "id": "file-document",
+      "num": "0383",
       "category": "file",
       "tags": [
         "file",
@@ -5265,6 +5838,7 @@
     },
     {
       "id": "file-group-share",
+      "num": "0384",
       "category": "file",
       "tags": [
         "file",
@@ -5278,6 +5852,7 @@
     },
     {
       "id": "file-image",
+      "num": "0385",
       "category": "file",
       "tags": [
         "file",
@@ -5290,6 +5865,7 @@
     },
     {
       "id": "file-lock-protected",
+      "num": "0386",
       "category": "file",
       "tags": [
         "file",
@@ -5303,6 +5879,7 @@
     },
     {
       "id": "file-question",
+      "num": "0387",
       "category": "file",
       "tags": [
         "file",
@@ -5315,6 +5892,7 @@
     },
     {
       "id": "file-remove",
+      "num": "0388",
       "category": "file",
       "tags": [
         "file",
@@ -5327,6 +5905,7 @@
     },
     {
       "id": "file-video-media",
+      "num": "0389",
       "category": "file",
       "tags": [
         "file",
@@ -5340,6 +5919,7 @@
     },
     {
       "id": "file-warning",
+      "num": "0390",
       "category": "file",
       "tags": [
         "file",
@@ -5352,6 +5932,7 @@
     },
     {
       "id": "folder",
+      "num": "0391",
       "category": "file",
       "tags": [
         "file",
@@ -5364,6 +5945,7 @@
     },
     {
       "id": "folder-add",
+      "num": "0392",
       "category": "file",
       "tags": [
         "file",
@@ -5377,6 +5959,7 @@
     },
     {
       "id": "folder-admin",
+      "num": "0393",
       "category": "file",
       "tags": [
         "file",
@@ -5390,6 +5973,7 @@
     },
     {
       "id": "folder-alt",
+      "num": "0394",
       "category": "file",
       "tags": [
         "file",
@@ -5403,6 +5987,7 @@
     },
     {
       "id": "folder-check",
+      "num": "0395",
       "category": "file",
       "tags": [
         "file",
@@ -5416,6 +6001,7 @@
     },
     {
       "id": "folder-cloud",
+      "num": "0396",
       "category": "file",
       "tags": [
         "file",
@@ -5429,6 +6015,7 @@
     },
     {
       "id": "folder-compressed",
+      "num": "0397",
       "category": "file",
       "tags": [
         "file",
@@ -5442,6 +6029,7 @@
     },
     {
       "id": "folder-denied",
+      "num": "0398",
       "category": "file",
       "tags": [
         "file",
@@ -5455,6 +6043,7 @@
     },
     {
       "id": "folder-download",
+      "num": "0399",
       "category": "file",
       "tags": [
         "file",
@@ -5468,6 +6057,7 @@
     },
     {
       "id": "folder-group-share",
+      "num": "0400",
       "category": "file",
       "tags": [
         "file",
@@ -5482,6 +6072,7 @@
     },
     {
       "id": "folder-home",
+      "num": "0401",
       "category": "file",
       "tags": [
         "file",
@@ -5495,6 +6086,7 @@
     },
     {
       "id": "folder-lock-protected",
+      "num": "0402",
       "category": "file",
       "tags": [
         "file",
@@ -5509,6 +6101,7 @@
     },
     {
       "id": "folder-open",
+      "num": "0403",
       "category": "file",
       "tags": [
         "file",
@@ -5522,6 +6115,7 @@
     },
     {
       "id": "folder-question",
+      "num": "0404",
       "category": "file",
       "tags": [
         "file",
@@ -5535,6 +6129,7 @@
     },
     {
       "id": "folder-remove",
+      "num": "0405",
       "category": "file",
       "tags": [
         "file",
@@ -5548,6 +6143,7 @@
     },
     {
       "id": "folder-shared",
+      "num": "0406",
       "category": "file",
       "tags": [
         "file",
@@ -5561,6 +6157,7 @@
     },
     {
       "id": "folder-sync",
+      "num": "0407",
       "category": "file",
       "tags": [
         "file",
@@ -5574,6 +6171,7 @@
     },
     {
       "id": "folder-warning",
+      "num": "0408",
       "category": "file",
       "tags": [
         "file",
@@ -5587,6 +6185,7 @@
     },
     {
       "id": "network-cloud",
+      "num": "0409",
       "category": "file",
       "tags": [
         "file",
@@ -5600,6 +6199,7 @@
     },
     {
       "id": "network-drive",
+      "num": "0410",
       "category": "file",
       "tags": [
         "file",
@@ -5613,6 +6213,7 @@
     },
     {
       "id": "network-folder",
+      "num": "0411",
       "category": "file",
       "tags": [
         "file",
@@ -5626,6 +6227,7 @@
     },
     {
       "id": "network-internet",
+      "num": "0412",
       "category": "file",
       "tags": [
         "file",
@@ -5639,6 +6241,7 @@
     },
     {
       "id": "sync-cloud",
+      "num": "0413",
       "category": "file",
       "tags": [
         "file",
@@ -5652,6 +6255,7 @@
     },
     {
       "id": "sync-drive",
+      "num": "0414",
       "category": "file",
       "tags": [
         "file",
@@ -5665,6 +6269,7 @@
     },
     {
       "id": "sync-folder",
+      "num": "0415",
       "category": "file",
       "tags": [
         "file",
@@ -5678,6 +6283,7 @@
     },
     {
       "id": "sync-internet",
+      "num": "0416",
       "category": "file",
       "tags": [
         "file",
@@ -5691,6 +6297,7 @@
     },
     {
       "id": "tray-open",
+      "num": "0417",
       "category": "file",
       "tags": [
         "file",
@@ -5704,6 +6311,7 @@
     },
     {
       "id": "align-center",
+      "num": "0418",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5717,6 +6325,7 @@
     },
     {
       "id": "align-justify",
+      "num": "0419",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5730,6 +6339,7 @@
     },
     {
       "id": "align-justify-all",
+      "num": "0420",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5744,6 +6354,7 @@
     },
     {
       "id": "align-left",
+      "num": "0421",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5757,6 +6368,7 @@
     },
     {
       "id": "align-right",
+      "num": "0422",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5770,6 +6382,7 @@
     },
     {
       "id": "backspace",
+      "num": "0423",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5782,6 +6395,7 @@
     },
     {
       "id": "brush",
+      "num": "0424",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5794,6 +6408,7 @@
     },
     {
       "id": "clipboard-check",
+      "num": "0425",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5807,6 +6422,7 @@
     },
     {
       "id": "clipboard-paste",
+      "num": "0426",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5820,6 +6436,7 @@
     },
     {
       "id": "clipboard-warning",
+      "num": "0427",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5833,6 +6450,7 @@
     },
     {
       "id": "copy",
+      "num": "0428",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5845,6 +6463,7 @@
     },
     {
       "id": "corner",
+      "num": "0429",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5857,6 +6476,7 @@
     },
     {
       "id": "crayon",
+      "num": "0430",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5869,6 +6489,7 @@
     },
     {
       "id": "edit",
+      "num": "0431",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5881,6 +6502,7 @@
     },
     {
       "id": "eraser",
+      "num": "0432",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5893,6 +6515,7 @@
     },
     {
       "id": "eyedropper",
+      "num": "0433",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5905,6 +6528,7 @@
     },
     {
       "id": "indent-left-decrease",
+      "num": "0434",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5919,6 +6543,7 @@
     },
     {
       "id": "indent-left-increase",
+      "num": "0435",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5933,6 +6558,7 @@
     },
     {
       "id": "indent-right-decrease",
+      "num": "0436",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5947,6 +6573,7 @@
     },
     {
       "id": "indent-right-increase",
+      "num": "0437",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5961,6 +6588,7 @@
     },
     {
       "id": "magic-wand",
+      "num": "0438",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5974,6 +6602,7 @@
     },
     {
       "id": "paint-brush",
+      "num": "0439",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -5987,6 +6616,7 @@
     },
     {
       "id": "paint-roller",
+      "num": "0440",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6000,6 +6630,7 @@
     },
     {
       "id": "pen",
+      "num": "0441",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6012,6 +6643,7 @@
     },
     {
       "id": "pen-alt",
+      "num": "0442",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6025,6 +6657,7 @@
     },
     {
       "id": "pencil",
+      "num": "0443",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6037,6 +6670,7 @@
     },
     {
       "id": "pencil-alt",
+      "num": "0444",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6050,6 +6684,7 @@
     },
     {
       "id": "pencil-edit",
+      "num": "0445",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6063,6 +6698,7 @@
     },
     {
       "id": "quotation-quote",
+      "num": "0446",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6076,6 +6712,7 @@
     },
     {
       "id": "quotation-quote-alt",
+      "num": "0447",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6090,6 +6727,7 @@
     },
     {
       "id": "ruler",
+      "num": "0448",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6102,6 +6740,7 @@
     },
     {
       "id": "ruler-alt",
+      "num": "0449",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6115,6 +6754,7 @@
     },
     {
       "id": "scissors",
+      "num": "0450",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6127,6 +6767,7 @@
     },
     {
       "id": "swatch",
+      "num": "0451",
       "category": "formatting",
       "tags": [
         "formatting",
@@ -6139,6 +6780,7 @@
     },
     {
       "id": "move-2-finger-down",
+      "num": "0452",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6154,6 +6796,7 @@
     },
     {
       "id": "move-2-finger-left",
+      "num": "0453",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6169,6 +6812,7 @@
     },
     {
       "id": "move-2-finger-right",
+      "num": "0454",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6184,6 +6828,7 @@
     },
     {
       "id": "move-2-finger-up",
+      "num": "0455",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6199,6 +6844,7 @@
     },
     {
       "id": "move-3-finger-down",
+      "num": "0456",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6214,6 +6860,7 @@
     },
     {
       "id": "move-3-finger-left",
+      "num": "0457",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6229,6 +6876,7 @@
     },
     {
       "id": "move-3-finger-right",
+      "num": "0458",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6244,6 +6892,7 @@
     },
     {
       "id": "move-3-finger-up",
+      "num": "0459",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6259,6 +6908,7 @@
     },
     {
       "id": "move-horizontal",
+      "num": "0460",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6272,6 +6922,7 @@
     },
     {
       "id": "move-vertical",
+      "num": "0461",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6285,6 +6936,7 @@
     },
     {
       "id": "pinch-zoom-in",
+      "num": "0462",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6299,6 +6951,7 @@
     },
     {
       "id": "pinch-zoom-out",
+      "num": "0463",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6313,6 +6966,7 @@
     },
     {
       "id": "point-1-finger",
+      "num": "0464",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6327,6 +6981,7 @@
     },
     {
       "id": "point-1-finger-alt",
+      "num": "0465",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6342,6 +6997,7 @@
     },
     {
       "id": "point-2-finger",
+      "num": "0466",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6356,6 +7012,7 @@
     },
     {
       "id": "point-3-finger",
+      "num": "0467",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6370,6 +7027,7 @@
     },
     {
       "id": "point-4-finger",
+      "num": "0468",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6384,6 +7042,7 @@
     },
     {
       "id": "point-4-finger-alt",
+      "num": "0469",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6399,6 +7058,7 @@
     },
     {
       "id": "rotate-clockwise",
+      "num": "0470",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6412,6 +7072,7 @@
     },
     {
       "id": "rotate-counterclockwise",
+      "num": "0471",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6425,6 +7086,7 @@
     },
     {
       "id": "scroll-horizontal",
+      "num": "0472",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6438,6 +7100,7 @@
     },
     {
       "id": "scroll-vertical",
+      "num": "0473",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6451,6 +7114,7 @@
     },
     {
       "id": "swipe-left",
+      "num": "0474",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6464,6 +7128,7 @@
     },
     {
       "id": "swipe-left-alt",
+      "num": "0475",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6478,6 +7143,7 @@
     },
     {
       "id": "swipe-right",
+      "num": "0476",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6491,6 +7157,7 @@
     },
     {
       "id": "swipe-right-alt",
+      "num": "0477",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6505,6 +7172,7 @@
     },
     {
       "id": "tap",
+      "num": "0478",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6517,6 +7185,7 @@
     },
     {
       "id": "tap-alt",
+      "num": "0479",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6530,6 +7199,7 @@
     },
     {
       "id": "tap-hold",
+      "num": "0480",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6543,6 +7213,7 @@
     },
     {
       "id": "tap-hold-alt",
+      "num": "0481",
       "category": "gesture",
       "tags": [
         "gesture",
@@ -6557,6 +7228,7 @@
     },
     {
       "id": "anchor",
+      "num": "0482",
       "category": "interface",
       "tags": [
         "interface",
@@ -6569,6 +7241,7 @@
     },
     {
       "id": "attachment",
+      "num": "0483",
       "category": "interface",
       "tags": [
         "interface",
@@ -6581,6 +7254,7 @@
     },
     {
       "id": "bacteria",
+      "num": "0484",
       "category": "interface",
       "tags": [
         "interface",
@@ -6593,6 +7267,7 @@
     },
     {
       "id": "bandage",
+      "num": "0485",
       "category": "interface",
       "tags": [
         "interface",
@@ -6605,6 +7280,7 @@
     },
     {
       "id": "binoculars",
+      "num": "0486",
       "category": "interface",
       "tags": [
         "interface",
@@ -6617,6 +7293,7 @@
     },
     {
       "id": "biscuit",
+      "num": "0487",
       "category": "interface",
       "tags": [
         "interface",
@@ -6629,6 +7306,7 @@
     },
     {
       "id": "briefcase",
+      "num": "0488",
       "category": "interface",
       "tags": [
         "interface",
@@ -6641,6 +7319,7 @@
     },
     {
       "id": "brightness-decrease",
+      "num": "0489",
       "category": "interface",
       "tags": [
         "interface",
@@ -6654,6 +7333,7 @@
     },
     {
       "id": "brightness-increase",
+      "num": "0490",
       "category": "interface",
       "tags": [
         "interface",
@@ -6667,6 +7347,7 @@
     },
     {
       "id": "bug",
+      "num": "0491",
       "category": "interface",
       "tags": [
         "interface",
@@ -6679,6 +7360,7 @@
     },
     {
       "id": "bulk-check",
+      "num": "0492",
       "category": "interface",
       "tags": [
         "interface",
@@ -6692,6 +7374,7 @@
     },
     {
       "id": "bulk-cross",
+      "num": "0493",
       "category": "interface",
       "tags": [
         "interface",
@@ -6705,6 +7388,7 @@
     },
     {
       "id": "button-radio",
+      "num": "0494",
       "category": "interface",
       "tags": [
         "interface",
@@ -6718,6 +7402,7 @@
     },
     {
       "id": "button-radio-selected",
+      "num": "0495",
       "category": "interface",
       "tags": [
         "interface",
@@ -6732,6 +7417,7 @@
     },
     {
       "id": "calculation",
+      "num": "0496",
       "category": "interface",
       "tags": [
         "interface",
@@ -6744,6 +7430,7 @@
     },
     {
       "id": "chain-link",
+      "num": "0497",
       "category": "interface",
       "tags": [
         "interface",
@@ -6757,6 +7444,7 @@
     },
     {
       "id": "chain-link-alt",
+      "num": "0498",
       "category": "interface",
       "tags": [
         "interface",
@@ -6771,6 +7459,7 @@
     },
     {
       "id": "chain-link-broken",
+      "num": "0499",
       "category": "interface",
       "tags": [
         "interface",
@@ -6785,6 +7474,7 @@
     },
     {
       "id": "chain-link-broken-alt",
+      "num": "0500",
       "category": "interface",
       "tags": [
         "interface",
@@ -6800,6 +7490,7 @@
     },
     {
       "id": "checkbox-checked",
+      "num": "0501",
       "category": "interface",
       "tags": [
         "interface",
@@ -6813,6 +7504,7 @@
     },
     {
       "id": "checkbox-indeterminate",
+      "num": "0502",
       "category": "interface",
       "tags": [
         "interface",
@@ -6826,6 +7518,7 @@
     },
     {
       "id": "checkbox-unchecked",
+      "num": "0503",
       "category": "interface",
       "tags": [
         "interface",
@@ -6839,6 +7532,7 @@
     },
     {
       "id": "collapse",
+      "num": "0504",
       "category": "interface",
       "tags": [
         "interface",
@@ -6851,6 +7545,7 @@
     },
     {
       "id": "color-wheel",
+      "num": "0505",
       "category": "interface",
       "tags": [
         "interface",
@@ -6864,6 +7559,7 @@
     },
     {
       "id": "command",
+      "num": "0506",
       "category": "interface",
       "tags": [
         "interface",
@@ -6876,6 +7572,7 @@
     },
     {
       "id": "compass-tool",
+      "num": "0507",
       "category": "interface",
       "tags": [
         "interface",
@@ -6889,6 +7586,7 @@
     },
     {
       "id": "cone",
+      "num": "0508",
       "category": "interface",
       "tags": [
         "interface",
@@ -6901,6 +7599,7 @@
     },
     {
       "id": "cursor",
+      "num": "0509",
       "category": "interface",
       "tags": [
         "interface",
@@ -6913,6 +7612,7 @@
     },
     {
       "id": "cursor-click",
+      "num": "0510",
       "category": "interface",
       "tags": [
         "interface",
@@ -6926,6 +7626,7 @@
     },
     {
       "id": "cursor-click-alt",
+      "num": "0511",
       "category": "interface",
       "tags": [
         "interface",
@@ -6940,6 +7641,7 @@
     },
     {
       "id": "door",
+      "num": "0512",
       "category": "interface",
       "tags": [
         "interface",
@@ -6952,6 +7654,7 @@
     },
     {
       "id": "ear",
+      "num": "0513",
       "category": "interface",
       "tags": [
         "interface",
@@ -6964,6 +7667,7 @@
     },
     {
       "id": "education",
+      "num": "0514",
       "category": "interface",
       "tags": [
         "interface",
@@ -6976,6 +7680,7 @@
     },
     {
       "id": "ellipsis-horizontal",
+      "num": "0515",
       "category": "interface",
       "tags": [
         "interface",
@@ -6989,6 +7694,7 @@
     },
     {
       "id": "ellipsis-vertical",
+      "num": "0516",
       "category": "interface",
       "tags": [
         "interface",
@@ -7002,6 +7708,7 @@
     },
     {
       "id": "exclamation-mark",
+      "num": "0517",
       "category": "interface",
       "tags": [
         "interface",
@@ -7015,6 +7722,7 @@
     },
     {
       "id": "exclamation-mark-double",
+      "num": "0518",
       "category": "interface",
       "tags": [
         "interface",
@@ -7029,6 +7737,7 @@
     },
     {
       "id": "exclamation-tripple",
+      "num": "0519",
       "category": "interface",
       "tags": [
         "interface",
@@ -7042,6 +7751,7 @@
     },
     {
       "id": "expand",
+      "num": "0520",
       "category": "interface",
       "tags": [
         "interface",
@@ -7054,6 +7764,7 @@
     },
     {
       "id": "eye-close",
+      "num": "0521",
       "category": "interface",
       "tags": [
         "interface",
@@ -7067,6 +7778,7 @@
     },
     {
       "id": "eye-hide",
+      "num": "0522",
       "category": "interface",
       "tags": [
         "interface",
@@ -7080,6 +7792,7 @@
     },
     {
       "id": "eye-hide-alt",
+      "num": "0523",
       "category": "interface",
       "tags": [
         "interface",
@@ -7094,6 +7807,7 @@
     },
     {
       "id": "eye-show",
+      "num": "0524",
       "category": "interface",
       "tags": [
         "interface",
@@ -7107,6 +7821,7 @@
     },
     {
       "id": "eye-show-alt",
+      "num": "0525",
       "category": "interface",
       "tags": [
         "interface",
@@ -7121,6 +7836,7 @@
     },
     {
       "id": "feather",
+      "num": "0526",
       "category": "interface",
       "tags": [
         "interface",
@@ -7133,6 +7849,7 @@
     },
     {
       "id": "filter-funnel",
+      "num": "0527",
       "category": "interface",
       "tags": [
         "interface",
@@ -7146,6 +7863,7 @@
     },
     {
       "id": "flag",
+      "num": "0528",
       "category": "interface",
       "tags": [
         "interface",
@@ -7158,6 +7876,7 @@
     },
     {
       "id": "flag-alt",
+      "num": "0529",
       "category": "interface",
       "tags": [
         "interface",
@@ -7171,6 +7890,7 @@
     },
     {
       "id": "flower",
+      "num": "0530",
       "category": "interface",
       "tags": [
         "interface",
@@ -7183,6 +7903,7 @@
     },
     {
       "id": "glass",
+      "num": "0531",
       "category": "interface",
       "tags": [
         "interface",
@@ -7195,6 +7916,7 @@
     },
     {
       "id": "glass-alt",
+      "num": "0532",
       "category": "interface",
       "tags": [
         "interface",
@@ -7208,6 +7930,7 @@
     },
     {
       "id": "globe",
+      "num": "0533",
       "category": "interface",
       "tags": [
         "interface",
@@ -7220,6 +7943,7 @@
     },
     {
       "id": "globe-alt",
+      "num": "0534",
       "category": "interface",
       "tags": [
         "interface",
@@ -7233,6 +7957,7 @@
     },
     {
       "id": "grid",
+      "num": "0535",
       "category": "interface",
       "tags": [
         "interface",
@@ -7245,6 +7970,7 @@
     },
     {
       "id": "heartbeat-monitor",
+      "num": "0536",
       "category": "interface",
       "tags": [
         "interface",
@@ -7258,6 +7984,7 @@
     },
     {
       "id": "home",
+      "num": "0537",
       "category": "interface",
       "tags": [
         "interface",
@@ -7270,6 +7997,7 @@
     },
     {
       "id": "identification-card",
+      "num": "0538",
       "category": "interface",
       "tags": [
         "interface",
@@ -7283,6 +8011,7 @@
     },
     {
       "id": "key",
+      "num": "0539",
       "category": "interface",
       "tags": [
         "interface",
@@ -7295,6 +8024,7 @@
     },
     {
       "id": "keychain",
+      "num": "0540",
       "category": "interface",
       "tags": [
         "interface",
@@ -7307,6 +8037,7 @@
     },
     {
       "id": "legal",
+      "num": "0541",
       "category": "interface",
       "tags": [
         "interface",
@@ -7319,6 +8050,7 @@
     },
     {
       "id": "lifebuoy",
+      "num": "0542",
       "category": "interface",
       "tags": [
         "interface",
@@ -7331,6 +8063,7 @@
     },
     {
       "id": "light-bulb",
+      "num": "0543",
       "category": "interface",
       "tags": [
         "interface",
@@ -7344,6 +8077,7 @@
     },
     {
       "id": "light-bulb-alt",
+      "num": "0544",
       "category": "interface",
       "tags": [
         "interface",
@@ -7358,6 +8092,7 @@
     },
     {
       "id": "light-bulb-alt-2",
+      "num": "0545",
       "category": "interface",
       "tags": [
         "interface",
@@ -7373,6 +8108,7 @@
     },
     {
       "id": "light-bulb-smart",
+      "num": "0546",
       "category": "interface",
       "tags": [
         "interface",
@@ -7387,6 +8123,7 @@
     },
     {
       "id": "list",
+      "num": "0547",
       "category": "interface",
       "tags": [
         "interface",
@@ -7399,6 +8136,7 @@
     },
     {
       "id": "loading",
+      "num": "0548",
       "category": "interface",
       "tags": [
         "interface",
@@ -7411,6 +8149,7 @@
     },
     {
       "id": "lock",
+      "num": "0549",
       "category": "interface",
       "tags": [
         "interface",
@@ -7423,6 +8162,7 @@
     },
     {
       "id": "lock-disabled",
+      "num": "0550",
       "category": "interface",
       "tags": [
         "interface",
@@ -7436,6 +8176,7 @@
     },
     {
       "id": "lock-unlock",
+      "num": "0551",
       "category": "interface",
       "tags": [
         "interface",
@@ -7449,6 +8190,7 @@
     },
     {
       "id": "menu-hamburger",
+      "num": "0552",
       "category": "interface",
       "tags": [
         "interface",
@@ -7462,6 +8204,7 @@
     },
     {
       "id": "mountain",
+      "num": "0553",
       "category": "interface",
       "tags": [
         "interface",
@@ -7474,6 +8217,7 @@
     },
     {
       "id": "pill",
+      "num": "0554",
       "category": "interface",
       "tags": [
         "interface",
@@ -7486,6 +8230,7 @@
     },
     {
       "id": "pin",
+      "num": "0555",
       "category": "interface",
       "tags": [
         "interface",
@@ -7498,6 +8243,7 @@
     },
     {
       "id": "puzzle",
+      "num": "0556",
       "category": "interface",
       "tags": [
         "interface",
@@ -7510,6 +8256,7 @@
     },
     {
       "id": "recording",
+      "num": "0557",
       "category": "interface",
       "tags": [
         "interface",
@@ -7522,6 +8269,7 @@
     },
     {
       "id": "robot",
+      "num": "0558",
       "category": "interface",
       "tags": [
         "interface",
@@ -7534,6 +8282,7 @@
     },
     {
       "id": "scale",
+      "num": "0559",
       "category": "interface",
       "tags": [
         "interface",
@@ -7546,6 +8295,7 @@
     },
     {
       "id": "scan",
+      "num": "0560",
       "category": "interface",
       "tags": [
         "interface",
@@ -7558,6 +8308,7 @@
     },
     {
       "id": "search",
+      "num": "0561",
       "category": "interface",
       "tags": [
         "interface",
@@ -7570,6 +8321,7 @@
     },
     {
       "id": "settings-gear",
+      "num": "0562",
       "category": "interface",
       "tags": [
         "interface",
@@ -7583,6 +8335,7 @@
     },
     {
       "id": "settings-nut",
+      "num": "0563",
       "category": "interface",
       "tags": [
         "interface",
@@ -7596,6 +8349,7 @@
     },
     {
       "id": "settings-wrench",
+      "num": "0564",
       "category": "interface",
       "tags": [
         "interface",
@@ -7609,6 +8363,7 @@
     },
     {
       "id": "share",
+      "num": "0565",
       "category": "interface",
       "tags": [
         "interface",
@@ -7621,6 +8376,7 @@
     },
     {
       "id": "sidebar-both-close",
+      "num": "0566",
       "category": "interface",
       "tags": [
         "interface",
@@ -7635,6 +8391,7 @@
     },
     {
       "id": "sidebar-both-open",
+      "num": "0567",
       "category": "interface",
       "tags": [
         "interface",
@@ -7649,6 +8406,7 @@
     },
     {
       "id": "sidebar-left-close",
+      "num": "0568",
       "category": "interface",
       "tags": [
         "interface",
@@ -7663,6 +8421,7 @@
     },
     {
       "id": "sidebar-left-close-arrow",
+      "num": "0569",
       "category": "interface",
       "tags": [
         "interface",
@@ -7678,6 +8437,7 @@
     },
     {
       "id": "sidebar-left-open",
+      "num": "0570",
       "category": "interface",
       "tags": [
         "interface",
@@ -7692,6 +8452,7 @@
     },
     {
       "id": "sidebar-left-open-arrow",
+      "num": "0571",
       "category": "interface",
       "tags": [
         "interface",
@@ -7707,6 +8468,7 @@
     },
     {
       "id": "sidebar-right-close",
+      "num": "0572",
       "category": "interface",
       "tags": [
         "interface",
@@ -7721,6 +8483,7 @@
     },
     {
       "id": "sidebar-right-close-arrow",
+      "num": "0573",
       "category": "interface",
       "tags": [
         "interface",
@@ -7736,6 +8499,7 @@
     },
     {
       "id": "sidebar-right-open",
+      "num": "0574",
       "category": "interface",
       "tags": [
         "interface",
@@ -7750,6 +8514,7 @@
     },
     {
       "id": "sidebar-right-open-arrow",
+      "num": "0575",
       "category": "interface",
       "tags": [
         "interface",
@@ -7765,6 +8530,7 @@
     },
     {
       "id": "speedometer-fast",
+      "num": "0576",
       "category": "interface",
       "tags": [
         "interface",
@@ -7778,6 +8544,7 @@
     },
     {
       "id": "speedometer-medium",
+      "num": "0577",
       "category": "interface",
       "tags": [
         "interface",
@@ -7791,6 +8558,7 @@
     },
     {
       "id": "speedometer-slow",
+      "num": "0578",
       "category": "interface",
       "tags": [
         "interface",
@@ -7804,6 +8572,7 @@
     },
     {
       "id": "sticker-round",
+      "num": "0579",
       "category": "interface",
       "tags": [
         "interface",
@@ -7817,6 +8586,7 @@
     },
     {
       "id": "sticker-square",
+      "num": "0580",
       "category": "interface",
       "tags": [
         "interface",
@@ -7830,6 +8600,7 @@
     },
     {
       "id": "target",
+      "num": "0581",
       "category": "interface",
       "tags": [
         "interface",
@@ -7842,6 +8613,7 @@
     },
     {
       "id": "target-alt",
+      "num": "0582",
       "category": "interface",
       "tags": [
         "interface",
@@ -7855,6 +8627,7 @@
     },
     {
       "id": "thumb-down",
+      "num": "0583",
       "category": "interface",
       "tags": [
         "interface",
@@ -7868,6 +8641,7 @@
     },
     {
       "id": "thumb-up",
+      "num": "0584",
       "category": "interface",
       "tags": [
         "interface",
@@ -7881,6 +8655,7 @@
     },
     {
       "id": "toggle-switch-off",
+      "num": "0585",
       "category": "interface",
       "tags": [
         "interface",
@@ -7895,6 +8670,7 @@
     },
     {
       "id": "toggle-switch-on",
+      "num": "0586",
       "category": "interface",
       "tags": [
         "interface",
@@ -7909,6 +8685,7 @@
     },
     {
       "id": "toolbox",
+      "num": "0587",
       "category": "interface",
       "tags": [
         "interface",
@@ -7921,6 +8698,7 @@
     },
     {
       "id": "trash",
+      "num": "0588",
       "category": "interface",
       "tags": [
         "interface",
@@ -7933,6 +8711,7 @@
     },
     {
       "id": "trash-alt",
+      "num": "0589",
       "category": "interface",
       "tags": [
         "interface",
@@ -7946,6 +8725,7 @@
     },
     {
       "id": "vector",
+      "num": "0590",
       "category": "interface",
       "tags": [
         "interface",
@@ -7958,6 +8738,7 @@
     },
     {
       "id": "virus",
+      "num": "0591",
       "category": "interface",
       "tags": [
         "interface",
@@ -7970,6 +8751,7 @@
     },
     {
       "id": "zoom-in",
+      "num": "0592",
       "category": "interface",
       "tags": [
         "interface",
@@ -7983,6 +8765,7 @@
     },
     {
       "id": "zoom-out",
+      "num": "0593",
       "category": "interface",
       "tags": [
         "interface",
@@ -7996,6 +8779,7 @@
     },
     {
       "id": "compass",
+      "num": "0594",
       "category": "map",
       "tags": [
         "map",
@@ -8008,6 +8792,7 @@
     },
     {
       "id": "location-pin",
+      "num": "0595",
       "category": "map",
       "tags": [
         "map",
@@ -8021,6 +8806,7 @@
     },
     {
       "id": "location-pin-add",
+      "num": "0596",
       "category": "map",
       "tags": [
         "map",
@@ -8035,6 +8821,7 @@
     },
     {
       "id": "location-pin-check",
+      "num": "0597",
       "category": "map",
       "tags": [
         "map",
@@ -8049,6 +8836,7 @@
     },
     {
       "id": "location-pin-delete",
+      "num": "0598",
       "category": "map",
       "tags": [
         "map",
@@ -8063,6 +8851,7 @@
     },
     {
       "id": "location-pin-map",
+      "num": "0599",
       "category": "map",
       "tags": [
         "map",
@@ -8076,6 +8865,7 @@
     },
     {
       "id": "location-pin-map-alt",
+      "num": "0600",
       "category": "map",
       "tags": [
         "map",
@@ -8090,6 +8880,7 @@
     },
     {
       "id": "location-pin-minus",
+      "num": "0601",
       "category": "map",
       "tags": [
         "map",
@@ -8104,6 +8895,7 @@
     },
     {
       "id": "location-pin-question",
+      "num": "0602",
       "category": "map",
       "tags": [
         "map",
@@ -8118,6 +8910,7 @@
     },
     {
       "id": "map",
+      "num": "0603",
       "category": "map",
       "tags": [
         "map"
@@ -8129,6 +8922,7 @@
     },
     {
       "id": "map-alt",
+      "num": "0604",
       "category": "map",
       "tags": [
         "map",
@@ -8141,6 +8935,7 @@
     },
     {
       "id": "pin-alt",
+      "num": "0605",
       "category": "map",
       "tags": [
         "map",
@@ -8154,6 +8949,7 @@
     },
     {
       "id": "route",
+      "num": "0606",
       "category": "map",
       "tags": [
         "map",
@@ -8166,6 +8962,7 @@
     },
     {
       "id": "traffic-light",
+      "num": "0607",
       "category": "map",
       "tags": [
         "map",
@@ -8179,6 +8976,7 @@
     },
     {
       "id": "wayfinding",
+      "num": "0608",
       "category": "map",
       "tags": [
         "map",
@@ -8191,6 +8989,7 @@
     },
     {
       "id": "bell",
+      "num": "0609",
       "category": "media",
       "tags": [
         "media",
@@ -8203,6 +9002,7 @@
     },
     {
       "id": "bell-disabled",
+      "num": "0610",
       "category": "media",
       "tags": [
         "media",
@@ -8216,6 +9016,7 @@
     },
     {
       "id": "camera",
+      "num": "0611",
       "category": "media",
       "tags": [
         "media",
@@ -8228,6 +9029,7 @@
     },
     {
       "id": "eject",
+      "num": "0612",
       "category": "media",
       "tags": [
         "media",
@@ -8240,6 +9042,7 @@
     },
     {
       "id": "eject-circle",
+      "num": "0613",
       "category": "media",
       "tags": [
         "media",
@@ -8253,6 +9056,7 @@
     },
     {
       "id": "fast-forward",
+      "num": "0614",
       "category": "media",
       "tags": [
         "media",
@@ -8266,6 +9070,7 @@
     },
     {
       "id": "fast-forward-01-second",
+      "num": "0615",
       "category": "media",
       "tags": [
         "media",
@@ -8281,6 +9086,7 @@
     },
     {
       "id": "fast-forward-05-second",
+      "num": "0616",
       "category": "media",
       "tags": [
         "media",
@@ -8296,6 +9102,7 @@
     },
     {
       "id": "fast-forward-10-second",
+      "num": "0617",
       "category": "media",
       "tags": [
         "media",
@@ -8311,6 +9118,7 @@
     },
     {
       "id": "fast-forward-15-second",
+      "num": "0618",
       "category": "media",
       "tags": [
         "media",
@@ -8326,6 +9134,7 @@
     },
     {
       "id": "fast-forward-30-second",
+      "num": "0619",
       "category": "media",
       "tags": [
         "media",
@@ -8341,6 +9150,7 @@
     },
     {
       "id": "fast-forward-circle",
+      "num": "0620",
       "category": "media",
       "tags": [
         "media",
@@ -8355,6 +9165,7 @@
     },
     {
       "id": "fullscreen",
+      "num": "0621",
       "category": "media",
       "tags": [
         "media",
@@ -8367,6 +9178,7 @@
     },
     {
       "id": "fullscreen-enter",
+      "num": "0622",
       "category": "media",
       "tags": [
         "media",
@@ -8380,6 +9192,7 @@
     },
     {
       "id": "fullscreen-exit",
+      "num": "0623",
       "category": "media",
       "tags": [
         "media",
@@ -8393,6 +9206,7 @@
     },
     {
       "id": "image-album-gallery",
+      "num": "0624",
       "category": "media",
       "tags": [
         "media",
@@ -8407,6 +9221,7 @@
     },
     {
       "id": "image-landscape",
+      "num": "0625",
       "category": "media",
       "tags": [
         "media",
@@ -8420,6 +9235,7 @@
     },
     {
       "id": "image-portriat",
+      "num": "0626",
       "category": "media",
       "tags": [
         "media",
@@ -8433,6 +9249,7 @@
     },
     {
       "id": "image-stack",
+      "num": "0627",
       "category": "media",
       "tags": [
         "media",
@@ -8446,6 +9263,7 @@
     },
     {
       "id": "microphone",
+      "num": "0628",
       "category": "media",
       "tags": [
         "media",
@@ -8458,6 +9276,7 @@
     },
     {
       "id": "microphone-disabled",
+      "num": "0629",
       "category": "media",
       "tags": [
         "media",
@@ -8471,6 +9290,7 @@
     },
     {
       "id": "music-album",
+      "num": "0630",
       "category": "media",
       "tags": [
         "media",
@@ -8484,6 +9304,7 @@
     },
     {
       "id": "music-note",
+      "num": "0631",
       "category": "media",
       "tags": [
         "media",
@@ -8497,6 +9318,7 @@
     },
     {
       "id": "music-playlist",
+      "num": "0632",
       "category": "media",
       "tags": [
         "media",
@@ -8510,6 +9332,7 @@
     },
     {
       "id": "music-vinyl",
+      "num": "0633",
       "category": "media",
       "tags": [
         "media",
@@ -8523,6 +9346,7 @@
     },
     {
       "id": "pause",
+      "num": "0634",
       "category": "media",
       "tags": [
         "media",
@@ -8535,6 +9359,7 @@
     },
     {
       "id": "pause-circle",
+      "num": "0635",
       "category": "media",
       "tags": [
         "media",
@@ -8548,6 +9373,7 @@
     },
     {
       "id": "picture-in-picture",
+      "num": "0636",
       "category": "media",
       "tags": [
         "media",
@@ -8561,6 +9387,7 @@
     },
     {
       "id": "play",
+      "num": "0637",
       "category": "media",
       "tags": [
         "media",
@@ -8573,6 +9400,7 @@
     },
     {
       "id": "play-circle",
+      "num": "0638",
       "category": "media",
       "tags": [
         "media",
@@ -8586,6 +9414,7 @@
     },
     {
       "id": "player-repeat",
+      "num": "0639",
       "category": "media",
       "tags": [
         "media",
@@ -8599,6 +9428,7 @@
     },
     {
       "id": "player-repeat-1",
+      "num": "0640",
       "category": "media",
       "tags": [
         "media",
@@ -8613,6 +9443,7 @@
     },
     {
       "id": "player-repeat-alt",
+      "num": "0641",
       "category": "media",
       "tags": [
         "media",
@@ -8627,6 +9458,7 @@
     },
     {
       "id": "player-shuffle",
+      "num": "0642",
       "category": "media",
       "tags": [
         "media",
@@ -8640,6 +9472,7 @@
     },
     {
       "id": "radio",
+      "num": "0643",
       "category": "media",
       "tags": [
         "media",
@@ -8652,6 +9485,7 @@
     },
     {
       "id": "rewind",
+      "num": "0644",
       "category": "media",
       "tags": [
         "media",
@@ -8664,6 +9498,7 @@
     },
     {
       "id": "rewind-01-second",
+      "num": "0645",
       "category": "media",
       "tags": [
         "media",
@@ -8678,6 +9513,7 @@
     },
     {
       "id": "rewind-05-second",
+      "num": "0646",
       "category": "media",
       "tags": [
         "media",
@@ -8692,6 +9528,7 @@
     },
     {
       "id": "rewind-10-second",
+      "num": "0647",
       "category": "media",
       "tags": [
         "media",
@@ -8706,6 +9543,7 @@
     },
     {
       "id": "rewind-15-second",
+      "num": "0648",
       "category": "media",
       "tags": [
         "media",
@@ -8720,6 +9558,7 @@
     },
     {
       "id": "rewind-50-second",
+      "num": "0649",
       "category": "media",
       "tags": [
         "media",
@@ -8734,6 +9573,7 @@
     },
     {
       "id": "rewind-circle",
+      "num": "0650",
       "category": "media",
       "tags": [
         "media",
@@ -8747,6 +9587,7 @@
     },
     {
       "id": "rotation-lock",
+      "num": "0651",
       "category": "media",
       "tags": [
         "media",
@@ -8760,6 +9601,7 @@
     },
     {
       "id": "share-screen-stream",
+      "num": "0652",
       "category": "media",
       "tags": [
         "media",
@@ -8774,6 +9616,7 @@
     },
     {
       "id": "skip-next",
+      "num": "0653",
       "category": "media",
       "tags": [
         "media",
@@ -8787,6 +9630,7 @@
     },
     {
       "id": "skip-next-circle",
+      "num": "0654",
       "category": "media",
       "tags": [
         "media",
@@ -8801,6 +9645,7 @@
     },
     {
       "id": "skip-previous",
+      "num": "0655",
       "category": "media",
       "tags": [
         "media",
@@ -8814,6 +9659,7 @@
     },
     {
       "id": "skip-previous-circle",
+      "num": "0656",
       "category": "media",
       "tags": [
         "media",
@@ -8828,6 +9674,7 @@
     },
     {
       "id": "skip-to-first",
+      "num": "0657",
       "category": "media",
       "tags": [
         "media",
@@ -8842,6 +9689,7 @@
     },
     {
       "id": "skip-to-first-circle",
+      "num": "0658",
       "category": "media",
       "tags": [
         "media",
@@ -8857,6 +9705,7 @@
     },
     {
       "id": "skip-to-last",
+      "num": "0659",
       "category": "media",
       "tags": [
         "media",
@@ -8871,6 +9720,7 @@
     },
     {
       "id": "skip-to-last-circle",
+      "num": "0660",
       "category": "media",
       "tags": [
         "media",
@@ -8886,6 +9736,7 @@
     },
     {
       "id": "sound-wave",
+      "num": "0661",
       "category": "media",
       "tags": [
         "media",
@@ -8899,6 +9750,7 @@
     },
     {
       "id": "speaker-buzz",
+      "num": "0662",
       "category": "media",
       "tags": [
         "media",
@@ -8912,6 +9764,7 @@
     },
     {
       "id": "speaker-decrease",
+      "num": "0663",
       "category": "media",
       "tags": [
         "media",
@@ -8925,6 +9778,7 @@
     },
     {
       "id": "speaker-increase",
+      "num": "0664",
       "category": "media",
       "tags": [
         "media",
@@ -8938,6 +9792,7 @@
     },
     {
       "id": "speaker-mute",
+      "num": "0665",
       "category": "media",
       "tags": [
         "media",
@@ -8951,6 +9806,7 @@
     },
     {
       "id": "stop",
+      "num": "0666",
       "category": "media",
       "tags": [
         "media",
@@ -8963,6 +9819,7 @@
     },
     {
       "id": "stop-circle",
+      "num": "0667",
       "category": "media",
       "tags": [
         "media",
@@ -8976,6 +9833,7 @@
     },
     {
       "id": "video",
+      "num": "0668",
       "category": "media",
       "tags": [
         "media",
@@ -8988,6 +9846,7 @@
     },
     {
       "id": "video-alt",
+      "num": "0669",
       "category": "media",
       "tags": [
         "media",
@@ -9001,6 +9860,7 @@
     },
     {
       "id": "video-camera",
+      "num": "0670",
       "category": "media",
       "tags": [
         "media",
@@ -9014,6 +9874,7 @@
     },
     {
       "id": "video-camera-alt",
+      "num": "0671",
       "category": "media",
       "tags": [
         "media",
@@ -9028,6 +9889,7 @@
     },
     {
       "id": "video-disabled",
+      "num": "0672",
       "category": "media",
       "tags": [
         "media",
@@ -9041,6 +9903,7 @@
     },
     {
       "id": "video-reel",
+      "num": "0673",
       "category": "media",
       "tags": [
         "media",
@@ -9054,6 +9917,7 @@
     },
     {
       "id": "atom",
+      "num": "0674",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9066,6 +9930,7 @@
     },
     {
       "id": "badge",
+      "num": "0675",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9078,6 +9943,7 @@
     },
     {
       "id": "bone",
+      "num": "0676",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9090,6 +9956,7 @@
     },
     {
       "id": "bookmark",
+      "num": "0677",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9102,6 +9969,7 @@
     },
     {
       "id": "charts-bar",
+      "num": "0678",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9115,6 +9983,7 @@
     },
     {
       "id": "charts-line",
+      "num": "0679",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9128,6 +9997,7 @@
     },
     {
       "id": "charts-pie",
+      "num": "0680",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9141,6 +10011,7 @@
     },
     {
       "id": "charts-venn",
+      "num": "0681",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9154,6 +10025,7 @@
     },
     {
       "id": "check-circle",
+      "num": "0682",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9167,6 +10039,7 @@
     },
     {
       "id": "check-mark",
+      "num": "0683",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9180,6 +10053,7 @@
     },
     {
       "id": "check-multiple",
+      "num": "0684",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9193,6 +10067,7 @@
     },
     {
       "id": "circuit-line",
+      "num": "0685",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9206,6 +10081,7 @@
     },
     {
       "id": "copyright",
+      "num": "0686",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9218,6 +10094,7 @@
     },
     {
       "id": "cross-octagon",
+      "num": "0687",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9231,6 +10108,7 @@
     },
     {
       "id": "crossbones-poison",
+      "num": "0688",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9244,6 +10122,7 @@
     },
     {
       "id": "crown",
+      "num": "0689",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9256,6 +10135,7 @@
     },
     {
       "id": "crown-alt",
+      "num": "0690",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9269,6 +10149,7 @@
     },
     {
       "id": "data-stack",
+      "num": "0691",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9282,6 +10163,7 @@
     },
     {
       "id": "divide",
+      "num": "0692",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9294,6 +10176,7 @@
     },
     {
       "id": "divide-circle",
+      "num": "0693",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9307,6 +10190,7 @@
     },
     {
       "id": "equal",
+      "num": "0694",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9319,6 +10203,7 @@
     },
     {
       "id": "equal-circle",
+      "num": "0695",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9332,6 +10217,7 @@
     },
     {
       "id": "fire",
+      "num": "0696",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9344,6 +10230,7 @@
     },
     {
       "id": "greater",
+      "num": "0697",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9356,6 +10243,7 @@
     },
     {
       "id": "greater-circle",
+      "num": "0698",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9369,6 +10257,7 @@
     },
     {
       "id": "hashtag-circle",
+      "num": "0699",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9382,6 +10271,7 @@
     },
     {
       "id": "heart",
+      "num": "0700",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9394,6 +10284,7 @@
     },
     {
       "id": "heart-break",
+      "num": "0701",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9407,6 +10298,7 @@
     },
     {
       "id": "infinity",
+      "num": "0702",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9419,6 +10311,7 @@
     },
     {
       "id": "information-circle",
+      "num": "0703",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9432,6 +10325,7 @@
     },
     {
       "id": "leaf",
+      "num": "0704",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9444,6 +10338,7 @@
     },
     {
       "id": "less",
+      "num": "0705",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9456,6 +10351,7 @@
     },
     {
       "id": "less-circle",
+      "num": "0706",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9469,6 +10365,7 @@
     },
     {
       "id": "metal",
+      "num": "0707",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9481,6 +10378,7 @@
     },
     {
       "id": "minus",
+      "num": "0708",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9493,6 +10391,7 @@
     },
     {
       "id": "minus-circle",
+      "num": "0709",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9506,6 +10405,7 @@
     },
     {
       "id": "multiply",
+      "num": "0710",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9518,6 +10418,7 @@
     },
     {
       "id": "multiply-circle",
+      "num": "0711",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9531,6 +10432,7 @@
     },
     {
       "id": "percentage",
+      "num": "0712",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9543,6 +10445,7 @@
     },
     {
       "id": "percentage-circle",
+      "num": "0713",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9556,6 +10459,7 @@
     },
     {
       "id": "pi",
+      "num": "0714",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9568,6 +10472,7 @@
     },
     {
       "id": "pi-circle",
+      "num": "0715",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9581,6 +10486,7 @@
     },
     {
       "id": "plus",
+      "num": "0716",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9593,6 +10499,7 @@
     },
     {
       "id": "plus-circle",
+      "num": "0717",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9606,6 +10513,7 @@
     },
     {
       "id": "plus-minus",
+      "num": "0718",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9619,6 +10527,7 @@
     },
     {
       "id": "plus-minus-circle",
+      "num": "0719",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9633,6 +10542,7 @@
     },
     {
       "id": "question-circle",
+      "num": "0720",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9646,6 +10556,7 @@
     },
     {
       "id": "question-mark",
+      "num": "0721",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9659,6 +10570,7 @@
     },
     {
       "id": "radioactive-nuclear",
+      "num": "0722",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9672,6 +10584,7 @@
     },
     {
       "id": "registered",
+      "num": "0723",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9684,6 +10597,7 @@
     },
     {
       "id": "root-circle",
+      "num": "0724",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9697,6 +10611,7 @@
     },
     {
       "id": "screen",
+      "num": "0725",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9709,6 +10624,7 @@
     },
     {
       "id": "shape-3d-cube",
+      "num": "0726",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9723,6 +10639,7 @@
     },
     {
       "id": "shape-3d-cube-alt",
+      "num": "0727",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9738,6 +10655,7 @@
     },
     {
       "id": "shape-3d-cylinder",
+      "num": "0728",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9752,6 +10670,7 @@
     },
     {
       "id": "shape-3d-tetrahendron",
+      "num": "0729",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9766,6 +10685,7 @@
     },
     {
       "id": "shape-circle",
+      "num": "0730",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9779,6 +10699,7 @@
     },
     {
       "id": "shape-club",
+      "num": "0731",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9792,6 +10713,7 @@
     },
     {
       "id": "shape-diamond",
+      "num": "0732",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9805,6 +10727,7 @@
     },
     {
       "id": "shape-heart",
+      "num": "0733",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9818,6 +10741,7 @@
     },
     {
       "id": "shape-hexagon",
+      "num": "0734",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9831,6 +10755,7 @@
     },
     {
       "id": "shape-octagon",
+      "num": "0735",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9844,6 +10769,7 @@
     },
     {
       "id": "shape-oval",
+      "num": "0736",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9857,6 +10783,7 @@
     },
     {
       "id": "shape-parallelogram",
+      "num": "0737",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9870,6 +10797,7 @@
     },
     {
       "id": "shape-pentagon",
+      "num": "0738",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9883,6 +10811,7 @@
     },
     {
       "id": "shape-rhombus",
+      "num": "0739",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9896,6 +10825,7 @@
     },
     {
       "id": "shape-rounded-rectangle",
+      "num": "0740",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9910,6 +10840,7 @@
     },
     {
       "id": "shape-spade",
+      "num": "0741",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9923,6 +10854,7 @@
     },
     {
       "id": "shape-square",
+      "num": "0742",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9936,6 +10868,7 @@
     },
     {
       "id": "shape-squircle",
+      "num": "0743",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9949,6 +10882,7 @@
     },
     {
       "id": "shape-star",
+      "num": "0744",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9962,6 +10896,7 @@
     },
     {
       "id": "shape-star-alt",
+      "num": "0745",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9976,6 +10911,7 @@
     },
     {
       "id": "shape-star-alt-2",
+      "num": "0746",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -9991,6 +10927,7 @@
     },
     {
       "id": "shape-trapezoid",
+      "num": "0747",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10004,6 +10941,7 @@
     },
     {
       "id": "shape-triangle",
+      "num": "0748",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10017,6 +10955,7 @@
     },
     {
       "id": "shield",
+      "num": "0749",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10029,6 +10968,7 @@
     },
     {
       "id": "shield-check",
+      "num": "0750",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10042,6 +10982,7 @@
     },
     {
       "id": "shield-cross",
+      "num": "0751",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10055,6 +10996,7 @@
     },
     {
       "id": "shield-info",
+      "num": "0752",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10068,6 +11010,7 @@
     },
     {
       "id": "shield-question",
+      "num": "0753",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10081,6 +11024,7 @@
     },
     {
       "id": "shield-warning",
+      "num": "0754",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10094,6 +11038,7 @@
     },
     {
       "id": "shutter",
+      "num": "0755",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10106,6 +11051,7 @@
     },
     {
       "id": "sigma",
+      "num": "0756",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10118,6 +11064,7 @@
     },
     {
       "id": "skull-poison",
+      "num": "0757",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10131,6 +11078,7 @@
     },
     {
       "id": "star",
+      "num": "0758",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10143,6 +11091,7 @@
     },
     {
       "id": "stop-diagonal",
+      "num": "0759",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10156,6 +11105,7 @@
     },
     {
       "id": "stop-symbol",
+      "num": "0760",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10168,6 +11118,7 @@
     },
     {
       "id": "table",
+      "num": "0761",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10180,6 +11131,7 @@
     },
     {
       "id": "trophy",
+      "num": "0762",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10192,6 +11144,7 @@
     },
     {
       "id": "warning",
+      "num": "0763",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10204,6 +11157,7 @@
     },
     {
       "id": "warning-alt",
+      "num": "0764",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10217,6 +11171,7 @@
     },
     {
       "id": "warning-circle",
+      "num": "0765",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10230,6 +11185,7 @@
     },
     {
       "id": "warning-electricity",
+      "num": "0766",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10243,6 +11199,7 @@
     },
     {
       "id": "warning-octagon",
+      "num": "0767",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10256,6 +11213,7 @@
     },
     {
       "id": "water-drop",
+      "num": "0768",
       "category": "symbol",
       "tags": [
         "symbol",
@@ -10269,6 +11227,7 @@
     },
     {
       "id": "alarm-clock",
+      "num": "0769",
       "category": "time",
       "tags": [
         "time",
@@ -10282,6 +11241,7 @@
     },
     {
       "id": "alarm-clock-add",
+      "num": "0770",
       "category": "time",
       "tags": [
         "time",
@@ -10296,6 +11256,7 @@
     },
     {
       "id": "alarm-clock-alt",
+      "num": "0771",
       "category": "time",
       "tags": [
         "time",
@@ -10310,6 +11271,7 @@
     },
     {
       "id": "alarm-clock-done",
+      "num": "0772",
       "category": "time",
       "tags": [
         "time",
@@ -10324,6 +11286,7 @@
     },
     {
       "id": "alarm-clock-remove",
+      "num": "0773",
       "category": "time",
       "tags": [
         "time",
@@ -10338,6 +11301,7 @@
     },
     {
       "id": "calendar",
+      "num": "0774",
       "category": "time",
       "tags": [
         "time",
@@ -10350,6 +11314,7 @@
     },
     {
       "id": "calendar-add",
+      "num": "0775",
       "category": "time",
       "tags": [
         "time",
@@ -10363,6 +11328,7 @@
     },
     {
       "id": "calendar-alt",
+      "num": "0776",
       "category": "time",
       "tags": [
         "time",
@@ -10376,6 +11342,7 @@
     },
     {
       "id": "calendar-check",
+      "num": "0777",
       "category": "time",
       "tags": [
         "time",
@@ -10389,6 +11356,7 @@
     },
     {
       "id": "calendar-cross",
+      "num": "0778",
       "category": "time",
       "tags": [
         "time",
@@ -10402,6 +11370,7 @@
     },
     {
       "id": "calendar-date",
+      "num": "0779",
       "category": "time",
       "tags": [
         "time",
@@ -10415,6 +11384,7 @@
     },
     {
       "id": "calendar-date-time",
+      "num": "0780",
       "category": "time",
       "tags": [
         "time",
@@ -10428,6 +11398,7 @@
     },
     {
       "id": "calendar-grid",
+      "num": "0781",
       "category": "time",
       "tags": [
         "time",
@@ -10441,6 +11412,7 @@
     },
     {
       "id": "calendar-information",
+      "num": "0782",
       "category": "time",
       "tags": [
         "time",
@@ -10454,6 +11426,7 @@
     },
     {
       "id": "calendar-question",
+      "num": "0783",
       "category": "time",
       "tags": [
         "time",
@@ -10467,6 +11440,7 @@
     },
     {
       "id": "calendar-remove",
+      "num": "0784",
       "category": "time",
       "tags": [
         "time",
@@ -10480,6 +11454,7 @@
     },
     {
       "id": "calendar-search",
+      "num": "0785",
       "category": "time",
       "tags": [
         "time",
@@ -10493,6 +11468,7 @@
     },
     {
       "id": "calendar-warning",
+      "num": "0786",
       "category": "time",
       "tags": [
         "time",
@@ -10506,6 +11482,7 @@
     },
     {
       "id": "clock-01",
+      "num": "0787",
       "category": "time",
       "tags": [
         "time",
@@ -10519,6 +11496,7 @@
     },
     {
       "id": "clock-02",
+      "num": "0788",
       "category": "time",
       "tags": [
         "time",
@@ -10532,6 +11510,7 @@
     },
     {
       "id": "clock-03",
+      "num": "0789",
       "category": "time",
       "tags": [
         "time",
@@ -10545,6 +11524,7 @@
     },
     {
       "id": "clock-04",
+      "num": "0790",
       "category": "time",
       "tags": [
         "time",
@@ -10558,6 +11538,7 @@
     },
     {
       "id": "clock-05",
+      "num": "0791",
       "category": "time",
       "tags": [
         "time",
@@ -10571,6 +11552,7 @@
     },
     {
       "id": "clock-06",
+      "num": "0792",
       "category": "time",
       "tags": [
         "time",
@@ -10584,6 +11566,7 @@
     },
     {
       "id": "clock-07",
+      "num": "0793",
       "category": "time",
       "tags": [
         "time",
@@ -10597,6 +11580,7 @@
     },
     {
       "id": "clock-08",
+      "num": "0794",
       "category": "time",
       "tags": [
         "time",
@@ -10610,6 +11594,7 @@
     },
     {
       "id": "clock-09",
+      "num": "0795",
       "category": "time",
       "tags": [
         "time",
@@ -10623,6 +11608,7 @@
     },
     {
       "id": "clock-10",
+      "num": "0796",
       "category": "time",
       "tags": [
         "time",
@@ -10636,6 +11622,7 @@
     },
     {
       "id": "clock-11",
+      "num": "0797",
       "category": "time",
       "tags": [
         "time",
@@ -10649,6 +11636,7 @@
     },
     {
       "id": "clock-12",
+      "num": "0798",
       "category": "time",
       "tags": [
         "time",
@@ -10662,6 +11650,7 @@
     },
     {
       "id": "hourglass",
+      "num": "0799",
       "category": "time",
       "tags": [
         "time",
@@ -10674,6 +11663,7 @@
     },
     {
       "id": "stop-watch",
+      "num": "0800",
       "category": "time",
       "tags": [
         "time",
@@ -10687,6 +11677,7 @@
     },
     {
       "id": "stop-watch-add",
+      "num": "0801",
       "category": "time",
       "tags": [
         "time",
@@ -10701,6 +11692,7 @@
     },
     {
       "id": "stop-watch-cancel",
+      "num": "0802",
       "category": "time",
       "tags": [
         "time",
@@ -10715,6 +11707,7 @@
     },
     {
       "id": "stop-watch-check",
+      "num": "0803",
       "category": "time",
       "tags": [
         "time",
@@ -10729,6 +11722,7 @@
     },
     {
       "id": "stop-watch-pause",
+      "num": "0804",
       "category": "time",
       "tags": [
         "time",
@@ -10743,6 +11737,7 @@
     },
     {
       "id": "watch",
+      "num": "0805",
       "category": "time",
       "tags": [
         "time",
@@ -10755,6 +11750,7 @@
     },
     {
       "id": "cloud",
+      "num": "0806",
       "category": "weather",
       "tags": [
         "weather",
@@ -10768,6 +11764,7 @@
     },
     {
       "id": "cloud-alt",
+      "num": "0807",
       "category": "weather",
       "tags": [
         "weather",
@@ -10782,6 +11779,7 @@
     },
     {
       "id": "cloud-day",
+      "num": "0808",
       "category": "weather",
       "tags": [
         "weather",
@@ -10796,6 +11794,7 @@
     },
     {
       "id": "cloud-fog",
+      "num": "0809",
       "category": "weather",
       "tags": [
         "weather",
@@ -10810,6 +11809,7 @@
     },
     {
       "id": "cloud-fog-day",
+      "num": "0810",
       "category": "weather",
       "tags": [
         "weather",
@@ -10825,6 +11825,7 @@
     },
     {
       "id": "cloud-fog-night",
+      "num": "0811",
       "category": "weather",
       "tags": [
         "weather",
@@ -10840,6 +11841,7 @@
     },
     {
       "id": "cloud-hail",
+      "num": "0812",
       "category": "weather",
       "tags": [
         "weather",
@@ -10854,6 +11856,7 @@
     },
     {
       "id": "cloud-hail-day",
+      "num": "0813",
       "category": "weather",
       "tags": [
         "weather",
@@ -10869,6 +11872,7 @@
     },
     {
       "id": "cloud-hail-night",
+      "num": "0814",
       "category": "weather",
       "tags": [
         "weather",
@@ -10884,6 +11888,7 @@
     },
     {
       "id": "cloud-haze",
+      "num": "0815",
       "category": "weather",
       "tags": [
         "weather",
@@ -10898,6 +11903,7 @@
     },
     {
       "id": "cloud-haze-day",
+      "num": "0816",
       "category": "weather",
       "tags": [
         "weather",
@@ -10913,6 +11919,7 @@
     },
     {
       "id": "cloud-haze-night",
+      "num": "0817",
       "category": "weather",
       "tags": [
         "weather",
@@ -10928,6 +11935,7 @@
     },
     {
       "id": "cloud-night",
+      "num": "0818",
       "category": "weather",
       "tags": [
         "weather",
@@ -10942,6 +11950,7 @@
     },
     {
       "id": "cloud-rain",
+      "num": "0819",
       "category": "weather",
       "tags": [
         "weather",
@@ -10956,6 +11965,7 @@
     },
     {
       "id": "cloud-rain-day",
+      "num": "0820",
       "category": "weather",
       "tags": [
         "weather",
@@ -10971,6 +11981,7 @@
     },
     {
       "id": "cloud-rain-heavy",
+      "num": "0821",
       "category": "weather",
       "tags": [
         "weather",
@@ -10986,6 +11997,7 @@
     },
     {
       "id": "cloud-rain-heavy-day",
+      "num": "0822",
       "category": "weather",
       "tags": [
         "weather",
@@ -11002,6 +12014,7 @@
     },
     {
       "id": "cloud-rain-heavy-night",
+      "num": "0823",
       "category": "weather",
       "tags": [
         "weather",
@@ -11018,6 +12031,7 @@
     },
     {
       "id": "cloud-rain-medium",
+      "num": "0824",
       "category": "weather",
       "tags": [
         "weather",
@@ -11033,6 +12047,7 @@
     },
     {
       "id": "cloud-rain-medium-day",
+      "num": "0825",
       "category": "weather",
       "tags": [
         "weather",
@@ -11049,6 +12064,7 @@
     },
     {
       "id": "cloud-rain-medium-night",
+      "num": "0826",
       "category": "weather",
       "tags": [
         "weather",
@@ -11065,6 +12081,7 @@
     },
     {
       "id": "cloud-rain-night",
+      "num": "0827",
       "category": "weather",
       "tags": [
         "weather",
@@ -11080,6 +12097,7 @@
     },
     {
       "id": "cloud-rain-sleet",
+      "num": "0828",
       "category": "weather",
       "tags": [
         "weather",
@@ -11095,6 +12113,7 @@
     },
     {
       "id": "cloud-rain-sleet-day",
+      "num": "0829",
       "category": "weather",
       "tags": [
         "weather",
@@ -11111,6 +12130,7 @@
     },
     {
       "id": "cloud-rain-sleet-night",
+      "num": "0830",
       "category": "weather",
       "tags": [
         "weather",
@@ -11127,6 +12147,7 @@
     },
     {
       "id": "cloud-rain-thunder",
+      "num": "0831",
       "category": "weather",
       "tags": [
         "weather",
@@ -11142,6 +12163,7 @@
     },
     {
       "id": "cloud-rain-thunder-day",
+      "num": "0832",
       "category": "weather",
       "tags": [
         "weather",
@@ -11158,6 +12180,7 @@
     },
     {
       "id": "cloud-rain-thunder-night",
+      "num": "0833",
       "category": "weather",
       "tags": [
         "weather",
@@ -11174,6 +12197,7 @@
     },
     {
       "id": "cloud-snow",
+      "num": "0834",
       "category": "weather",
       "tags": [
         "weather",
@@ -11188,6 +12212,7 @@
     },
     {
       "id": "cloud-snow-day",
+      "num": "0835",
       "category": "weather",
       "tags": [
         "weather",
@@ -11203,6 +12228,7 @@
     },
     {
       "id": "cloud-snow-night",
+      "num": "0836",
       "category": "weather",
       "tags": [
         "weather",
@@ -11218,6 +12244,7 @@
     },
     {
       "id": "cloud-thunder",
+      "num": "0837",
       "category": "weather",
       "tags": [
         "weather",
@@ -11232,6 +12259,7 @@
     },
     {
       "id": "cloud-thunder-day",
+      "num": "0838",
       "category": "weather",
       "tags": [
         "weather",
@@ -11247,6 +12275,7 @@
     },
     {
       "id": "cloud-thunder-night",
+      "num": "0839",
       "category": "weather",
       "tags": [
         "weather",
@@ -11262,6 +12291,7 @@
     },
     {
       "id": "cloud-wind",
+      "num": "0840",
       "category": "weather",
       "tags": [
         "weather",
@@ -11276,6 +12306,7 @@
     },
     {
       "id": "cloud-wind-day",
+      "num": "0841",
       "category": "weather",
       "tags": [
         "weather",
@@ -11291,6 +12322,7 @@
     },
     {
       "id": "cloud-wind-night",
+      "num": "0842",
       "category": "weather",
       "tags": [
         "weather",
@@ -11306,6 +12338,7 @@
     },
     {
       "id": "day-night",
+      "num": "0843",
       "category": "weather",
       "tags": [
         "weather",
@@ -11320,6 +12353,7 @@
     },
     {
       "id": "day-night-alt",
+      "num": "0844",
       "category": "weather",
       "tags": [
         "weather",
@@ -11335,6 +12369,7 @@
     },
     {
       "id": "flood",
+      "num": "0845",
       "category": "weather",
       "tags": [
         "weather",
@@ -11348,6 +12383,7 @@
     },
     {
       "id": "half",
+      "num": "0846",
       "category": "weather",
       "tags": [
         "weather",
@@ -11361,6 +12397,7 @@
     },
     {
       "id": "lightning",
+      "num": "0847",
       "category": "weather",
       "tags": [
         "weather",
@@ -11374,6 +12411,7 @@
     },
     {
       "id": "lightning-alt",
+      "num": "0848",
       "category": "weather",
       "tags": [
         "weather",
@@ -11388,6 +12426,7 @@
     },
     {
       "id": "moon",
+      "num": "0849",
       "category": "weather",
       "tags": [
         "weather",
@@ -11401,6 +12440,7 @@
     },
     {
       "id": "moon-rise",
+      "num": "0850",
       "category": "weather",
       "tags": [
         "weather",
@@ -11415,6 +12455,7 @@
     },
     {
       "id": "moon-sea",
+      "num": "0851",
       "category": "weather",
       "tags": [
         "weather",
@@ -11429,6 +12470,7 @@
     },
     {
       "id": "moon-set",
+      "num": "0852",
       "category": "weather",
       "tags": [
         "weather",
@@ -11443,6 +12485,7 @@
     },
     {
       "id": "moon-star",
+      "num": "0853",
       "category": "weather",
       "tags": [
         "weather",
@@ -11457,6 +12500,7 @@
     },
     {
       "id": "rain-drop",
+      "num": "0854",
       "category": "weather",
       "tags": [
         "weather",
@@ -11471,6 +12515,7 @@
     },
     {
       "id": "rain-ruler",
+      "num": "0855",
       "category": "weather",
       "tags": [
         "weather",
@@ -11485,6 +12530,7 @@
     },
     {
       "id": "rainbow",
+      "num": "0856",
       "category": "weather",
       "tags": [
         "weather",
@@ -11498,6 +12544,7 @@
     },
     {
       "id": "snow",
+      "num": "0857",
       "category": "weather",
       "tags": [
         "weather",
@@ -11511,6 +12558,7 @@
     },
     {
       "id": "snow-alt",
+      "num": "0858",
       "category": "weather",
       "tags": [
         "weather",
@@ -11525,6 +12573,7 @@
     },
     {
       "id": "snow-alt-2",
+      "num": "0859",
       "category": "weather",
       "tags": [
         "weather",
@@ -11540,6 +12589,7 @@
     },
     {
       "id": "snow-alt-3",
+      "num": "0860",
       "category": "weather",
       "tags": [
         "weather",
@@ -11555,6 +12605,7 @@
     },
     {
       "id": "snow-ruler",
+      "num": "0861",
       "category": "weather",
       "tags": [
         "weather",
@@ -11569,6 +12620,7 @@
     },
     {
       "id": "sun",
+      "num": "0862",
       "category": "weather",
       "tags": [
         "weather",
@@ -11582,6 +12634,7 @@
     },
     {
       "id": "sun-sea",
+      "num": "0863",
       "category": "weather",
       "tags": [
         "weather",
@@ -11596,6 +12649,7 @@
     },
     {
       "id": "sun-uv-ruler",
+      "num": "0864",
       "category": "weather",
       "tags": [
         "weather",
@@ -11611,6 +12665,7 @@
     },
     {
       "id": "sunrise",
+      "num": "0865",
       "category": "weather",
       "tags": [
         "weather",
@@ -11624,6 +12679,7 @@
     },
     {
       "id": "sunset",
+      "num": "0866",
       "category": "weather",
       "tags": [
         "weather",
@@ -11637,6 +12693,7 @@
     },
     {
       "id": "temperature",
+      "num": "0867",
       "category": "weather",
       "tags": [
         "weather",
@@ -11650,6 +12707,7 @@
     },
     {
       "id": "temperature-celsius",
+      "num": "0868",
       "category": "weather",
       "tags": [
         "weather",
@@ -11664,6 +12722,7 @@
     },
     {
       "id": "temperature-decrease",
+      "num": "0869",
       "category": "weather",
       "tags": [
         "weather",
@@ -11678,6 +12737,7 @@
     },
     {
       "id": "temperature-fahrenheit",
+      "num": "0870",
       "category": "weather",
       "tags": [
         "weather",
@@ -11692,6 +12752,7 @@
     },
     {
       "id": "temperature-high",
+      "num": "0871",
       "category": "weather",
       "tags": [
         "weather",
@@ -11706,6 +12767,7 @@
     },
     {
       "id": "temperature-high-warning",
+      "num": "0872",
       "category": "weather",
       "tags": [
         "weather",
@@ -11721,6 +12783,7 @@
     },
     {
       "id": "temperature-increase",
+      "num": "0873",
       "category": "weather",
       "tags": [
         "weather",
@@ -11735,6 +12798,7 @@
     },
     {
       "id": "temperature-ruler",
+      "num": "0874",
       "category": "weather",
       "tags": [
         "weather",
@@ -11749,6 +12813,7 @@
     },
     {
       "id": "tornado",
+      "num": "0875",
       "category": "weather",
       "tags": [
         "weather",
@@ -11762,6 +12827,7 @@
     },
     {
       "id": "typhoon",
+      "num": "0876",
       "category": "weather",
       "tags": [
         "weather",
@@ -11775,6 +12841,7 @@
     },
     {
       "id": "typhoon-alt",
+      "num": "0877",
       "category": "weather",
       "tags": [
         "weather",
@@ -11789,6 +12856,7 @@
     },
     {
       "id": "umbrella",
+      "num": "0878",
       "category": "weather",
       "tags": [
         "weather",
@@ -11802,6 +12870,7 @@
     },
     {
       "id": "weather-temperature-low",
+      "num": "0879",
       "category": "weather",
       "tags": [
         "weather",
@@ -11816,6 +12885,7 @@
     },
     {
       "id": "weather-temperature-low-snow",
+      "num": "0880",
       "category": "weather",
       "tags": [
         "weather",
@@ -11831,6 +12901,7 @@
     },
     {
       "id": "weather-temperature-low-warning",
+      "num": "0881",
       "category": "weather",
       "tags": [
         "weather",
@@ -11846,6 +12917,7 @@
     },
     {
       "id": "wind",
+      "num": "0882",
       "category": "weather",
       "tags": [
         "weather",
@@ -11859,6 +12931,7 @@
     },
     {
       "id": "wind-sand-sandstorm",
+      "num": "0883",
       "category": "weather",
       "tags": [
         "weather",
@@ -11874,6 +12947,7 @@
     },
     {
       "id": "wind-strong",
+      "num": "0884",
       "category": "weather",
       "tags": [
         "weather",
@@ -11888,6 +12962,7 @@
     },
     {
       "id": "wind-vane",
+      "num": "0885",
       "category": "weather",
       "tags": [
         "weather",

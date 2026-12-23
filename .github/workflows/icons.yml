@@ -41,12 +41,12 @@ jobs:
 
       - name: Commit if something changed
         run: |
-          if git diff --quiet -- index.json README.md; then
+          if git diff --quiet -- index.json ids.json README.md; then
             echo "Nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.json README.md
-          git commit -m "chore: update index.json and icon count"
+          git add index.json ids.json README.md
+          git commit -m "chore: update index.json, IDs and icon count"
           git push
