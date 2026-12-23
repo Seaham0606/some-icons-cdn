@@ -883,5 +883,15 @@
   "weather/wind": "0882",
   "weather/wind-sand-sandstorm": "0883",
   "weather/wind-strong": "0884",
-  "weather/wind-vane": "0885"
+  "weather/wind-vane": "0885",
+  "arrow/arrow-left-in": "0886",
+  "arrow/arrow-left-out": "0887",
+  "arrow/arrow-redo-alt-4": "0888",
+  "arrow/arrow-redo-bottom": "0889",
+  "arrow/arrow-redo-large-bottom": "0890",
+  "arrow/arrow-repeat-large-reverse": "0891",
+  "arrow/arrow-repeat-reverse": "0892",
+  "arrow/arrow-undo-alt-4": "0893",
+  "arrow/arrow-undo-bottom": "0894",
+  "arrow/arrow-undo-large-bottom": "0895"
 }

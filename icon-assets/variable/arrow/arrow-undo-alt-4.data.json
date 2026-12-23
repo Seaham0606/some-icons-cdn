@@ -1,0 +1,104 @@
+{
+  "version": 6,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7 5.5L7 3L3 7L7 11L7 8.5C11 8 12.9955 11.9911 13 12C13 5.5 7.01 5.5 7 5.5Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "corners": [
+    {
+      "curved": true,
+      "x": 7,
+      "y": 5.5,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "radius": 0,
+      "round": 0
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "arms": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": -0.707,
+          "y": 0.707
+        }
+      ],
+      "radius": 0,
+      "round": 0.5
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "arms": [
+        {
+          "x": 0.707,
+          "y": -0.707
+        },
+        {
+          "x": 0.707,
+          "y": 0.707
+        }
+      ],
+      "radius": 0
+    },
+    {
+      "x": 7,
+      "y": 11,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": -0.707
+        },
+        {
+          "x": 0,
+          "y": -1
+        }
+      ],
+      "radius": 0,
+      "round": 0.5
+    },
+    {
+      "curved": true,
+      "x": 7,
+      "y": 8.5,
+      "arms": [
+        {
+          "x": 0.992,
+          "y": -0.124
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "radius": 0,
+      "round": 0
+    },
+    {
+      "curved": true,
+      "x": 13,
+      "y": 12,
+      "arms": [
+        {
+          "x": -0.447,
+          "y": -0.894
+        },
+        {
+          "x": 0,
+          "y": -1
+        }
+      ],
+      "radius": 0,
+      "round": 0.25
+    }
+  ]
+}

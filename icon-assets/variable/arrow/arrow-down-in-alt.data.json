@@ -1,0 +1,54 @@
+{
+  "version": 6,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10 8L3 8\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M8 10L10 8L8 6\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M8 13L13 13L13 3L8 3\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "corners": [
+    {
+      "shared": true,
+      "x": 10,
+      "y": 8,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": -0.707
+        },
+        {
+          "x": -0.707,
+          "y": 0.707
+        }
+      ],
+      "radius": 0
+    },
+    {
+      "x": 13,
+      "y": 13,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "radius": 1,
+      "round": 2
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "arms": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "radius": 1,
+      "round": 2
+    }
+  ]
+}

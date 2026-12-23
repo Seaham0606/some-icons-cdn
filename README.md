@@ -61,7 +61,7 @@ reused. When you rename or move an icon, rename its key there to keep its number
 ## Variable Icons
 
 Stroke-only drawings go in `icon-assets/variable/<category>/<name>.svg`. Put the Icon Tool's
-`<name>.round.json` beside one to let the website change its roundness.
+`<name>.data.json` beside one to let the website change its roundness.
 
 ## Icon Design Guidelines
 
@@ -174,4 +174,4 @@ Designed and maintained by Sihan.
 
 Current progress:
 
-1725/2000 icons
+1850/2000 icons

@@ -76,8 +76,8 @@ for (const abs of svgFilesAbs) {
 
   icon.files[style] = rel;
 
-  // Corner radii exported by the Icon Tool sit beside the variable drawing: <name>.round.json
-  const round = rel.replace(/\.svg$/i, ".round.json");
+  // Corner radii saved by the Icon Tool sit beside the variable drawing: <name>.data.json
+  const round = rel.replace(/\.svg$/i, ".data.json");
   if (style === "variable" && fs.existsSync(path.join(ROOT, round))) icon.files.round = round;
 }
 
