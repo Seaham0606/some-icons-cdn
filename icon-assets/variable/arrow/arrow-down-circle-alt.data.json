@@ -1,0 +1,115 @@
+{
+  "version": 6,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 8C2 11.3137 4.6863 14 8 14C11.3137 14 14 11.3137 14 8C14 4.6863 11.3137 2 8 2C4.6863 2 2 4.6863 2 8Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M4 8L8 12L12 8L9.5 8L9.5 4.5L6.5 4.5L6.5 8Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "corners": [
+    {
+      "x": 4,
+      "y": 8,
+      "arms": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0.707,
+          "y": 0.707
+        }
+      ],
+      "radius": 0,
+      "round": 0.5
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": -0.707
+        },
+        {
+          "x": 0.707,
+          "y": -0.707
+        }
+      ],
+      "radius": 0
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": 0.707
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "radius": 0,
+      "round": 0.5
+    },
+    {
+      "x": 9.5,
+      "y": 8,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "radius": 0,
+      "round": 0
+    },
+    {
+      "x": 9.5,
+      "y": 4.5,
+      "arms": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "radius": 0
+    },
+    {
+      "x": 6.5,
+      "y": 4.5,
+      "arms": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "radius": 0
+    },
+    {
+      "x": 6.5,
+      "y": 8,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "radius": 0,
+      "round": 0
+    }
+  ]
+}
