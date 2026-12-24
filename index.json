@@ -255,6 +255,7 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-end.svg",
         "variable": "icon-assets/variable/arrow/arrow-down-end.svg",
+        "round": "icon-assets/variable/arrow/arrow-down-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-end.svg"
       }
     },
@@ -611,6 +612,7 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-end.svg",
         "variable": "icon-assets/variable/arrow/arrow-left-end.svg",
+        "round": "icon-assets/variable/arrow/arrow-left-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-left-end.svg"
       }
     },
@@ -1051,6 +1053,7 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-end.svg",
         "variable": "icon-assets/variable/arrow/arrow-right-end.svg",
+        "round": "icon-assets/variable/arrow/arrow-right-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-right-end.svg"
       }
     },
@@ -1662,6 +1665,7 @@
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-end.svg",
         "variable": "icon-assets/variable/arrow/arrow-up-end.svg",
+        "round": "icon-assets/variable/arrow/arrow-up-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-end.svg"
       }
     },
