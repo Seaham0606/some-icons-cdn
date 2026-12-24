@@ -44,5 +44,6 @@
         "y": 7.5
       }
     }
-  ]
+  ],
+  "ignoreGaps": true
 }

@@ -52,14 +52,22 @@ for (const abs of svgFilesAbs) {
 
   // Expect: icon-assets/<style>/<category>/<file>.svg
   const style = parts[1] || "outline";
-  const category = parts[2] || "misc";
+  // Variable drawings are one level deeper: icon-assets/variable/<outline|filled>/<category>/<file>.svg
+  const isVariable = style === "variable";
+  const category = (isVariable ? parts[3] : parts[2]) || "misc";
   const file = parts[parts.length - 1];
 
   const id = normalizeId(file);
 
   // Only record known styles, ignore any unexpected folder names.
-  // "variable" (stroke only) is recorded as a file but is not one of the listed styles.
-  if (!KNOWN_STYLES.includes(style) && style !== "variable") continue;
+  // Variable drawings are recorded as files but are not listed styles. "variable" and "round" are
+  // the outline ones; the filled ones are "variableFilled" and "roundFilled".
+  if (!KNOWN_STYLES.includes(style) && !isVariable) continue;
+  const filled = isVariable && parts[2] === "filled";
+  if (isVariable && !filled && parts[2] !== "outline") {
+    console.warn(`Skipped, not in variable/outline or variable/filled: ${rel}`);
+    continue;
+  }
 
   stylesSet.add(style);
 
@@ -74,11 +82,11 @@ for (const abs of svgFilesAbs) {
     iconsMap.set(key, icon);
   }
 
-  icon.files[style] = rel;
+  icon.files[filled ? "variableFilled" : style] = rel;
 
   // Corner radii saved by the Icon Tool sit beside the variable drawing: <name>.data.json
   const round = rel.replace(/\.svg$/i, ".data.json");
-  if (style === "variable" && fs.existsSync(path.join(ROOT, round))) icon.files.round = round;
+  if (isVariable && fs.existsSync(path.join(ROOT, round))) icon.files[filled ? "roundFilled" : "round"] = round;
 }
 
 // Post-pass: if an icon only has one mono style, mirror it to the other mono style.

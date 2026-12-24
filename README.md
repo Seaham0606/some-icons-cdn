@@ -60,7 +60,8 @@ reused. When you rename or move an icon, rename its key there to keep its number
 
 ## Variable Icons
 
-Stroke-only drawings go in `icon-assets/variable/<category>/<name>.svg`. Put the Icon Tool's
+Stroke-only drawings go in `icon-assets/variable/outline/<category>/<name>.svg`. Filled drawings go in
+`icon-assets/variable/filled/<category>/<name>.svg`, where white marks what is cut out. Put the Icon Tool's
 `<name>.data.json` beside one to let the website change its roundness.
 
 ## Icon Design Guidelines

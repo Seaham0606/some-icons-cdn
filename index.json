@@ -21,7 +21,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-left-down-right.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-diagonal-up-left-down-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right.svg"
       }
     },
@@ -41,8 +41,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-diagonal-up-left-down-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-left-down-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-diagonal-up-left-down-right-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-diagonal-up-left-down-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-diagonal-up-left-down-right-alt.data.json"
       }
     },
     {
@@ -59,7 +59,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left.svg",
-        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-right-down-left.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-diagonal-up-right-down-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left.svg"
       }
     },
@@ -79,8 +79,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-diagonal-up-right-down-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-diagonal-up-right-down-left-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-diagonal-up-right-down-left-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-diagonal-up-right-down-left-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-diagonal-up-right-down-left-alt.data.json"
       }
     },
     {
@@ -95,7 +95,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-double-left-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-double-left-right.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-double-left-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-double-left-right.svg"
       }
     },
@@ -111,7 +111,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-double-up-down.svg",
-        "variable": "icon-assets/variable/arrow/arrow-double-up-down.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-double-up-down.svg",
         "filled": "icon-assets/outline/arrow/arrow-double-up-down.svg"
       }
     },
@@ -125,7 +125,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down.svg",
         "filled": "icon-assets/outline/arrow/arrow-down.svg"
       }
     },
@@ -141,8 +141,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-alt.data.json"
       }
     },
     {
@@ -156,7 +156,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-chevron.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-chevron.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-chevron.svg"
       }
     },
@@ -173,8 +173,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-chevron-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-chevron-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-chevron-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-chevron-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-chevron-alt.data.json"
       }
     },
     {
@@ -189,7 +189,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-chevron-double.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-chevron-double.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-chevron-double.svg"
       }
     },
@@ -207,8 +207,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-chevron-double-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-chevron-double-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-chevron-double-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-chevron-double-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-chevron-double-alt.data.json"
       }
     },
     {
@@ -223,7 +223,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-circle.svg"
       }
     },
     {
@@ -239,8 +239,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-circle-alt.data.json"
       }
     },
     {
@@ -254,8 +254,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-end.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-end.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-end.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-end.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-end.svg"
       }
     },
@@ -270,8 +270,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-in.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-in.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-in.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-in.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-in.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-in.svg"
       }
     },
@@ -287,8 +287,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-in-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-in-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-in-alt.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-in-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-in-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-in-alt.svg"
       }
     },
@@ -303,7 +303,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-left.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-left.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-left.svg"
       }
     },
@@ -320,8 +320,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-left-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-left-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-left-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-left-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-left-alt.data.json"
       }
     },
     {
@@ -337,7 +337,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-left-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-left-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-left-circle.svg"
       }
     },
     {
@@ -354,8 +354,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-left-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-left-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-left-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-left-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-left-circle-alt.data.json"
       }
     },
     {
@@ -370,8 +370,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-left-in.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-left-in.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-left-in.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-left-in.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-left-in.data.json",
         "filled": "icon-assets/outline/arrow/arrow-down-left-in.svg"
       }
     },
@@ -386,7 +386,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-right.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-right.svg"
       }
     },
@@ -403,8 +403,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-right-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-right-alt.data.json"
       }
     },
     {
@@ -420,7 +420,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-right-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-right-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-right-circle.svg"
       }
     },
     {
@@ -437,8 +437,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-right-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-right-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-right-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-right-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-right-circle-alt.data.json"
       }
     },
     {
@@ -452,7 +452,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-down-start.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-start.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-down-start.svg"
       }
     },
@@ -468,8 +468,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-triangle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-down-triangle.svg",
-        "round": "icon-assets/variable/arrow/arrow-down-triangle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-triangle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-triangle.data.json"
       }
     },
     {
@@ -482,7 +482,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-left.svg"
       }
     },
@@ -498,8 +498,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-alt.data.json"
       }
     },
     {
@@ -513,7 +513,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-chevron.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-chevron.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-chevron.svg"
       }
     },
@@ -530,8 +530,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-chevron-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-chevron-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-chevron-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-chevron-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-chevron-alt.data.json"
       }
     },
     {
@@ -546,7 +546,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-chevron-double.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-chevron-double.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-chevron-double.svg"
       }
     },
@@ -564,8 +564,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-chevron-double-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-chevron-double-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-chevron-double-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-chevron-double-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-chevron-double-alt.data.json"
       }
     },
     {
@@ -580,7 +580,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-circle.svg"
       }
     },
     {
@@ -596,8 +596,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-circle-alt.data.json"
       }
     },
     {
@@ -611,8 +611,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-end.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-end.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-end.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-end.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-left-end.svg"
       }
     },
@@ -627,8 +627,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-in.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-in.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-in.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-in.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-in.data.json",
         "filled": "icon-assets/outline/arrow/arrow-left-in.svg"
       }
     },
@@ -643,8 +643,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-out.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-out.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-out.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-out.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-out.data.json",
         "filled": "icon-assets/outline/arrow/arrow-left-out.svg"
       }
     },
@@ -659,7 +659,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-right.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-right.svg"
       }
     },
@@ -676,8 +676,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-right-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-right-alt.data.json"
       }
     },
     {
@@ -691,7 +691,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-left-start.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-start.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-left-start.svg"
       }
     },
@@ -707,8 +707,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-triangle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-left-triangle.svg",
-        "round": "icon-assets/variable/arrow/arrow-left-triangle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-triangle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-triangle.data.json"
       }
     },
     {
@@ -722,8 +722,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-recycle.svg",
         "outline": "icon-assets/outline/arrow/arrow-recycle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-recycle.svg",
-        "round": "icon-assets/variable/arrow/arrow-recycle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-recycle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-recycle.data.json"
       }
     },
     {
@@ -736,7 +736,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo.svg"
       }
     },
@@ -752,8 +752,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-redo-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-redo-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-redo-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-redo-alt.data.json"
       }
     },
     {
@@ -768,8 +768,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-2.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-alt-2.svg",
-        "round": "icon-assets/variable/arrow/arrow-redo-alt-2.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-alt-2.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-redo-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-redo-alt-2.svg"
       }
     },
@@ -785,8 +785,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-3.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-alt-3.svg",
-        "round": "icon-assets/variable/arrow/arrow-redo-alt-3.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-alt-3.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-redo-alt-3.data.json",
         "filled": "icon-assets/outline/arrow/arrow-redo-alt-3.svg"
       }
     },
@@ -802,8 +802,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-4.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-alt-4.svg",
-        "round": "icon-assets/variable/arrow/arrow-redo-alt-4.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-alt-4.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-redo-alt-4.data.json",
         "filled": "icon-assets/outline/arrow/arrow-redo-alt-4.svg"
       }
     },
@@ -818,7 +818,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-bottom.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-bottom.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-bottom.svg"
       }
     },
@@ -833,7 +833,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-large.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-large.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-large.svg"
       }
     },
@@ -849,7 +849,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-redo-large-bottom.svg",
-        "variable": "icon-assets/variable/arrow/arrow-redo-large-bottom.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-redo-large-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-redo-large-bottom.svg"
       }
     },
@@ -863,7 +863,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat.svg",
-        "variable": "icon-assets/variable/arrow/arrow-repeat.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-repeat.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat.svg"
       }
     },
@@ -878,7 +878,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-large.svg",
-        "variable": "icon-assets/variable/arrow/arrow-repeat-large.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-repeat-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-large.svg"
       }
     },
@@ -894,7 +894,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-large-reverse.svg",
-        "variable": "icon-assets/variable/arrow/arrow-repeat-large-reverse.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-repeat-large-reverse.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-large-reverse.svg"
       }
     },
@@ -909,7 +909,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-repeat-reverse.svg",
-        "variable": "icon-assets/variable/arrow/arrow-repeat-reverse.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-repeat-reverse.svg",
         "filled": "icon-assets/outline/arrow/arrow-repeat-reverse.svg"
       }
     },
@@ -923,7 +923,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-right.svg"
       }
     },
@@ -939,8 +939,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-right-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-alt.data.json"
       }
     },
     {
@@ -954,7 +954,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-chevron.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-chevron.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-chevron.svg"
       }
     },
@@ -971,8 +971,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-chevron-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-chevron-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-right-chevron-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-chevron-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-chevron-alt.data.json"
       }
     },
     {
@@ -987,7 +987,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-chevron-double.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-chevron-double.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-chevron-double.svg"
       }
     },
@@ -1005,8 +1005,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-chevron-double-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-chevron-double-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-right-chevron-double-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-chevron-double-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-chevron-double-alt.data.json"
       }
     },
     {
@@ -1021,7 +1021,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-circle.svg"
       }
     },
     {
@@ -1037,8 +1037,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-right-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-circle-alt.data.json"
       }
     },
     {
@@ -1052,8 +1052,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-end.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-end.svg",
-        "round": "icon-assets/variable/arrow/arrow-right-end.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-end.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-right-end.svg"
       }
     },
@@ -1068,7 +1068,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-right-start.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-start.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-right-start.svg"
       }
     },
@@ -1084,8 +1084,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-triangle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-right-triangle.svg",
-        "round": "icon-assets/variable/arrow/arrow-right-triangle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-triangle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-triangle.data.json"
       }
     },
     {
@@ -1101,8 +1101,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-left.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-left.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-left.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-left.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-left.data.json"
       }
     },
     {
@@ -1118,8 +1118,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-left-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-left-alt.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-left-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-left-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-left-alt.svg"
       }
     },
@@ -1137,8 +1137,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left-alt-2.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-left-alt-2.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-left-alt-2.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-left-alt-2.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-left-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-left-alt-2.svg"
       }
     },
@@ -1156,8 +1156,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-left-circle.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-left-circle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-left-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-left-circle.data.json"
       }
     },
     {
@@ -1173,8 +1173,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-right.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-right.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-right.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-right.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-right.data.json"
       }
     },
     {
@@ -1190,8 +1190,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-right-alt.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-right-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-right-alt.svg"
       }
     },
@@ -1209,8 +1209,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right-alt-2.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-right-alt-2.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-right-alt-2.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-right-alt-2.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-right-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-down-right-alt-2.svg"
       }
     },
@@ -1228,8 +1228,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-down-right-circle.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-down-right-circle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-right-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-down-right-circle.data.json"
       }
     },
     {
@@ -1244,8 +1244,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-left.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-left.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-left.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-left.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-left.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-left.data.json"
       }
     },
     {
@@ -1260,8 +1260,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-left-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-left-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-left-alt.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-left-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-left-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-left-alt.svg"
       }
     },
@@ -1278,8 +1278,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-left-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-left-circle.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-left-circle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-left-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-left-circle.data.json"
       }
     },
     {
@@ -1294,8 +1294,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-left-up.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-left-up.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-left-up.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-left-up.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-left-up.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-left-up.svg"
       }
     },
@@ -1311,8 +1311,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-right.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-right.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-right.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-right.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-right.data.json"
       }
     },
     {
@@ -1327,8 +1327,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-right-alt.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-right-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-right-alt.svg"
       }
     },
@@ -1345,8 +1345,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-right-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-right-circle.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-right-circle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-right-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-right-circle.data.json"
       }
     },
     {
@@ -1361,8 +1361,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-turn-right-up.svg",
-        "variable": "icon-assets/variable/arrow/arrow-turn-right-up.svg",
-        "round": "icon-assets/variable/arrow/arrow-turn-right-up.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-turn-right-up.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-turn-right-up.data.json",
         "filled": "icon-assets/outline/arrow/arrow-turn-right-up.svg"
       }
     },
@@ -1376,7 +1376,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo.svg"
       }
     },
@@ -1392,8 +1392,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-undo-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-undo-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-undo-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-undo-alt.data.json"
       }
     },
     {
@@ -1408,8 +1408,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-2.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-alt-2.svg",
-        "round": "icon-assets/variable/arrow/arrow-undo-alt-2.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-alt-2.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-undo-alt-2.data.json",
         "filled": "icon-assets/outline/arrow/arrow-undo-alt-2.svg"
       }
     },
@@ -1425,8 +1425,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-3.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-alt-3.svg",
-        "round": "icon-assets/variable/arrow/arrow-undo-alt-3.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-alt-3.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-undo-alt-3.data.json",
         "filled": "icon-assets/outline/arrow/arrow-undo-alt-3.svg"
       }
     },
@@ -1442,8 +1442,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-4.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-alt-4.svg",
-        "round": "icon-assets/variable/arrow/arrow-undo-alt-4.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-alt-4.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-undo-alt-4.data.json",
         "filled": "icon-assets/outline/arrow/arrow-undo-alt-4.svg"
       }
     },
@@ -1458,7 +1458,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-bottom.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-bottom.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-bottom.svg"
       }
     },
@@ -1473,7 +1473,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-large.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-large.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-large.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-large.svg"
       }
     },
@@ -1489,7 +1489,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-undo-large-bottom.svg",
-        "variable": "icon-assets/variable/arrow/arrow-undo-large-bottom.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-undo-large-bottom.svg",
         "filled": "icon-assets/outline/arrow/arrow-undo-large-bottom.svg"
       }
     },
@@ -1503,7 +1503,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up.svg",
         "filled": "icon-assets/outline/arrow/arrow-up.svg"
       }
     },
@@ -1519,8 +1519,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-alt.data.json"
       }
     },
     {
@@ -1534,7 +1534,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-chevron.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-chevron.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-chevron.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-chevron.svg"
       }
     },
@@ -1551,8 +1551,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-chevron-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-chevron-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-chevron-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-chevron-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-chevron-alt.data.json"
       }
     },
     {
@@ -1567,7 +1567,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-chevron-double.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-chevron-double.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-chevron-double.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-chevron-double.svg"
       }
     },
@@ -1585,8 +1585,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-chevron-double-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-chevron-double-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-chevron-double-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-chevron-double-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-chevron-double-alt.data.json"
       }
     },
     {
@@ -1601,7 +1601,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-circle.svg"
       }
     },
     {
@@ -1617,8 +1617,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-circle-alt.data.json"
       }
     },
     {
@@ -1632,7 +1632,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-down.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-down.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-down.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-down.svg"
       }
     },
@@ -1649,8 +1649,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-down-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-down-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-down-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-down-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-down-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-down-alt.data.json"
       }
     },
     {
@@ -1664,8 +1664,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-end.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-end.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-end.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-end.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-end.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-end.svg"
       }
     },
@@ -1680,7 +1680,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-left.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-left.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-left.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-left.svg"
       }
     },
@@ -1697,8 +1697,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-left-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-left-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-left-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-left-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-left-alt.data.json"
       }
     },
     {
@@ -1714,7 +1714,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-left-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-left-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-left-circle.svg"
       }
     },
     {
@@ -1731,8 +1731,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-left-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-left-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-left-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-left-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-left-circle-alt.data.json"
       }
     },
     {
@@ -1746,8 +1746,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-out.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-out.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-out.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-out.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-out.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-out.svg"
       }
     },
@@ -1763,8 +1763,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-out-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-out-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-out-alt.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-out-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-out-alt.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-out-alt.svg"
       }
     },
@@ -1779,7 +1779,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-right.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-right.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-right.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-right.svg"
       }
     },
@@ -1796,8 +1796,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-right-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-right-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-right-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-right-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-right-alt.data.json"
       }
     },
     {
@@ -1813,7 +1813,7 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-right-circle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-right-circle.svg"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-right-circle.svg"
       }
     },
     {
@@ -1830,8 +1830,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-right-circle-alt.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-right-circle-alt.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-right-circle-alt.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-right-circle-alt.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-right-circle-alt.data.json"
       }
     },
     {
@@ -1846,8 +1846,8 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-right-out.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-right-out.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-right-out.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-right-out.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-right-out.data.json",
         "filled": "icon-assets/outline/arrow/arrow-up-right-out.svg"
       }
     },
@@ -1862,7 +1862,7 @@
       ],
       "files": {
         "outline": "icon-assets/outline/arrow/arrow-up-start.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-start.svg",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-start.svg",
         "filled": "icon-assets/outline/arrow/arrow-up-start.svg"
       }
     },
@@ -1878,8 +1878,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-triangle.svg",
-        "variable": "icon-assets/variable/arrow/arrow-up-triangle.svg",
-        "round": "icon-assets/variable/arrow/arrow-up-triangle.data.json"
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-triangle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-triangle.data.json"
       }
     },
     {
