@@ -1,9 +1,9 @@
 {
   "version": 6,
-  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10.5 8L13.5 12L10.5 12L7.5 8L10.5 4L13.5 4Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M5.5 8L8.5 12L5.5 12L2.5 8L5.5 4L8.5 4Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.5 4L6.5 8L9.5 12\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M13.5 12L5.5 12L2.5 8L5.5 4L13.5 4L10.5 8Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
-      "x": 10.5,
+      "x": 6.5,
       "y": 8,
       "arms": [
         {
@@ -19,100 +19,6 @@
     },
     {
       "x": 13.5,
-      "y": 12,
-      "arms": [
-        {
-          "x": -0.6,
-          "y": -0.8
-        },
-        {
-          "x": -1,
-          "y": 0
-        }
-      ],
-      "radius": 0,
-      "round": 0.5
-    },
-    {
-      "x": 10.5,
-      "y": 12,
-      "arms": [
-        {
-          "x": -0.6,
-          "y": -0.8
-        },
-        {
-          "x": 1,
-          "y": 0
-        }
-      ],
-      "radius": 0,
-      "round": 1.25
-    },
-    {
-      "x": 7.5,
-      "y": 8,
-      "arms": [
-        {
-          "x": 0.6,
-          "y": -0.8
-        },
-        {
-          "x": 0.6,
-          "y": 0.8
-        }
-      ],
-      "radius": 0
-    },
-    {
-      "x": 10.5,
-      "y": 4,
-      "arms": [
-        {
-          "x": 1,
-          "y": 0
-        },
-        {
-          "x": -0.6,
-          "y": 0.8
-        }
-      ],
-      "radius": 0,
-      "round": 1.25
-    },
-    {
-      "x": 13.5,
-      "y": 4,
-      "arms": [
-        {
-          "x": -0.6,
-          "y": 0.8
-        },
-        {
-          "x": -1,
-          "y": 0
-        }
-      ],
-      "radius": 0,
-      "round": 0.5
-    },
-    {
-      "x": 5.5,
-      "y": 8,
-      "arms": [
-        {
-          "x": 0.6,
-          "y": -0.8
-        },
-        {
-          "x": 0.6,
-          "y": 0.8
-        }
-      ],
-      "radius": 0
-    },
-    {
-      "x": 8.5,
       "y": 12,
       "arms": [
         {
@@ -175,7 +81,7 @@
       "round": 1.25
     },
     {
-      "x": 8.5,
+      "x": 13.5,
       "y": 4,
       "arms": [
         {
@@ -189,56 +95,21 @@
       ],
       "radius": 0,
       "round": 0.5
-    }
-  ],
-  "heavy": [
-    {
-      "x": 8.5,
-      "y": 4,
-      "to": {
-        "x": 8,
-        "y": 4
-      }
     },
     {
-      "x": 5.5,
+      "x": 10.5,
       "y": 8,
-      "to": {
-        "x": 5,
-        "y": 8
-      }
-    },
-    {
-      "x": 8.5,
-      "y": 12,
-      "to": {
-        "x": 8,
-        "y": 12
-      }
-    },
-    {
-      "x": 5.5,
-      "y": 12,
-      "to": {
-        "x": 5,
-        "y": 12
-      }
-    },
-    {
-      "x": 2.5,
-      "y": 8,
-      "to": {
-        "x": 2,
-        "y": 8
-      }
-    },
-    {
-      "x": 5.5,
-      "y": 4,
-      "to": {
-        "x": 5,
-        "y": 4
-      }
+      "arms": [
+        {
+          "x": 0.6,
+          "y": -0.8
+        },
+        {
+          "x": 0.6,
+          "y": 0.8
+        }
+      ],
+      "radius": 0
     }
   ]
 }

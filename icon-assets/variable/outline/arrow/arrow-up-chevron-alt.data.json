@@ -1,40 +1,9 @@
 {
   "version": 6,
-  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11 11L8 8L5 11L5 7L8 4L11 7Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 11L4 7L8 4L12 7L12 11L8 8Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
-      "x": 11,
-      "y": 11,
-      "arms": [
-        {
-          "x": -0.707,
-          "y": -0.707
-        },
-        {
-          "x": 0,
-          "y": -1
-        }
-      ],
-      "radius": 0,
-      "round": 0.5
-    },
-    {
-      "x": 8,
-      "y": 8,
-      "arms": [
-        {
-          "x": 0.707,
-          "y": 0.707
-        },
-        {
-          "x": -0.707,
-          "y": 0.707
-        }
-      ],
-      "radius": 0
-    },
-    {
-      "x": 5,
+      "x": 4,
       "y": 11,
       "arms": [
         {
@@ -42,20 +11,20 @@
           "y": -1
         },
         {
-          "x": 0.707,
-          "y": -0.707
+          "x": 0.8,
+          "y": -0.6
         }
       ],
       "radius": 0,
       "round": 0.5
     },
     {
-      "x": 5,
+      "x": 4,
       "y": 7,
       "arms": [
         {
-          "x": 0.707,
-          "y": -0.707
+          "x": 0.8,
+          "y": -0.6
         },
         {
           "x": 0,
@@ -70,23 +39,23 @@
       "y": 4,
       "arms": [
         {
-          "x": 0.707,
-          "y": 0.707
+          "x": 0.8,
+          "y": 0.6
         },
         {
-          "x": -0.707,
-          "y": 0.707
+          "x": -0.8,
+          "y": 0.6
         }
       ],
       "radius": 0
     },
     {
-      "x": 11,
+      "x": 12,
       "y": 7,
       "arms": [
         {
-          "x": -0.707,
-          "y": -0.707
+          "x": -0.8,
+          "y": -0.6
         },
         {
           "x": 0,
@@ -95,6 +64,37 @@
       ],
       "radius": 0,
       "round": 1.25
+    },
+    {
+      "x": 12,
+      "y": 11,
+      "arms": [
+        {
+          "x": -0.8,
+          "y": -0.6
+        },
+        {
+          "x": 0,
+          "y": -1
+        }
+      ],
+      "radius": 0,
+      "round": 0.5
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "arms": [
+        {
+          "x": 0.8,
+          "y": 0.6
+        },
+        {
+          "x": -0.8,
+          "y": 0.6
+        }
+      ],
+      "radius": 0
     }
   ]
 }
