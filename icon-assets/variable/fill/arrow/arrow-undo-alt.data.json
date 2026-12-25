@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 11L9 11L7 9C7.0067 8.9926 9.6544 6.0933 14 9C13.9951 8.9913 10.2976 2.3707 5 7L3 5Z\" fill=\"currentColor\"/>\n</svg>\n",
+  "version": 8,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 11L9 11L7 9C7.0071 8.9929 9.5 6.5 14 9C13.9951 8.9913 10.2976 2.3707 5 7L3 5Z\" fill=\"currentColor\"/>\n</svg>\n",
   "corners": [
     {
       "x": 3,
@@ -15,8 +15,8 @@
           "y": 0
         }
       ],
-      "crisp": 0.5,
       "radius": 0.5,
+      "byHand": true,
       "round": 1
     },
     {
@@ -32,8 +32,8 @@
           "y": 0
         }
       ],
-      "crisp": 0.25,
       "radius": 0.25,
+      "byHand": true,
       "round": 0.5
     },
     {
@@ -42,15 +42,14 @@
       "y": 9,
       "arms": [
         {
-          "x": 0.674,
-          "y": -0.738
+          "x": 0.707,
+          "y": -0.707
         },
         {
           "x": 0.707,
           "y": 0.707
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0,
       "roundByHand": true
@@ -61,16 +60,16 @@
       "y": 9,
       "arms": [
         {
-          "x": -0.831,
-          "y": -0.556
+          "x": -0.874,
+          "y": -0.486
         },
         {
           "x": -0.488,
           "y": -0.873
         }
       ],
-      "crisp": 0.25,
       "radius": 0.25,
+      "byHand": true,
       "round": 0.5
     },
     {
@@ -87,7 +86,6 @@
           "y": -0.658
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0,
       "roundByHand": true
@@ -105,8 +103,8 @@
           "y": 1
         }
       ],
-      "crisp": 0.25,
       "radius": 0.25,
+      "byHand": true,
       "round": 0.5
     }
   ]

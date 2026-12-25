@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7.048 6.1238L4.9267 4L12 4L12 11.0736L9.8765 8.9522L6.3409 12.4877L3.5125 9.6593Z\" fill=\"currentColor\"/>\n</svg>\n",
   "corners": [
     {
@@ -15,7 +15,6 @@
           "y": 0.707
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0,
       "roundByHand": true
@@ -33,8 +32,8 @@
           "y": 0.708
         }
       ],
-      "crisp": 0.25,
       "radius": 0.25,
+      "byHand": true,
       "round": 0.5
     },
     {
@@ -50,8 +49,8 @@
           "y": 0
         }
       ],
-      "crisp": 0.5,
       "radius": 0.5,
+      "byHand": true,
       "round": 1
     },
     {
@@ -67,8 +66,8 @@
           "y": -1
         }
       ],
-      "crisp": 0.25,
       "radius": 0.25,
+      "byHand": true,
       "round": 0.5
     },
     {
@@ -84,7 +83,6 @@
           "y": 0.707
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0,
       "roundByHand": true
@@ -102,8 +100,8 @@
           "y": -0.707
         }
       ],
-      "crisp": 0.5,
       "radius": 0.5,
+      "byHand": true,
       "round": 1
     },
     {
@@ -119,8 +117,8 @@
           "y": 0.707
         }
       ],
-      "crisp": 0.5,
       "radius": 0.5,
+      "byHand": true,
       "round": 1
     }
   ]

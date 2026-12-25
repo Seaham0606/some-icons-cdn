@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 11L7 11L9 9C8.9945 8.9917 7 6 2 9C2.0049 8.9913 5.7024 2.3707 11 7L13 5Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "version": 8,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 11L7 11L9 9C8.9929 8.9929 6.5 6.5 2 9C2.0049 8.9913 5.7024 2.3707 11 7L13 5Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
       "x": 13,
@@ -15,7 +15,6 @@
           "y": 0
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 1
     },
@@ -32,7 +31,6 @@
           "y": 0
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0.5,
       "roundByHand": true
@@ -43,15 +41,14 @@
       "y": 9,
       "arms": [
         {
-          "x": -0.552,
-          "y": -0.834
+          "x": -0.707,
+          "y": -0.707
         },
         {
           "x": -0.707,
           "y": 0.707
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0,
       "roundByHand": true
@@ -66,11 +63,10 @@
           "y": -0.871
         },
         {
-          "x": 0.857,
-          "y": -0.514
+          "x": 0.874,
+          "y": -0.486
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0.25,
       "roundByHand": true
@@ -89,7 +85,6 @@
           "y": -0.707
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0,
       "roundByHand": true
@@ -107,7 +102,6 @@
           "y": 0.707
         }
       ],
-      "crisp": 0,
       "radius": 0,
       "round": 0.5,
       "roundByHand": true

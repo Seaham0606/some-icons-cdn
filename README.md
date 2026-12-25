@@ -79,7 +79,7 @@ An icon with only one of Line and Fill lists that file under both keys.
 - **Grid**: 16 × 16
 - **Variable drawings**: Use strokes (not expanded shapes)
 - **Stroke weight**: Consistent across the set
-- **Line caps and joins**: Rounded
+- **Line caps and joins**: variable drawings are drawn sharp (flat ends, miter joins); rounded versions use round ones
 - **Optical padding**: Applied consistently
 
 Icons are designed to scale cleanly via code. Pixel-perfect size variants may be added later if needed.
