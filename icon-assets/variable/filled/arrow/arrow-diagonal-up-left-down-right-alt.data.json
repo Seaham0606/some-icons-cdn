@@ -1,0 +1,191 @@
+{
+  "version": 7,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8.7172 3L6.9293 4.7879L11.2121 9.0707L13 7.2828L13 13L7.2828 13L9.0707 11.2121L4.7879 6.9293L3 8.7172L3 3Z\" fill=\"currentColor\"/>\n</svg>\n",
+  "corners": [
+    {
+      "x": 8.7172,
+      "y": 3,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": 0.707
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "byHand": true,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 6.9293,
+      "y": 4.7879,
+      "arms": [
+        {
+          "x": 0.707,
+          "y": -0.707
+        },
+        {
+          "x": 0.707,
+          "y": 0.707
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 0,
+      "roundByHand": true
+    },
+    {
+      "x": 11.2121,
+      "y": 9.0707,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": -0.707
+        },
+        {
+          "x": 0.707,
+          "y": -0.707
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 0,
+      "roundByHand": true
+    },
+    {
+      "x": 13,
+      "y": 7.2828,
+      "arms": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": -0.707,
+          "y": 0.707
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "byHand": true,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 13,
+      "y": 13,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "crisp": 0.5,
+      "radius": 0.5,
+      "byHand": true,
+      "round": 1
+    },
+    {
+      "x": 7.2828,
+      "y": 13,
+      "arms": [
+        {
+          "x": 0.707,
+          "y": -0.707
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "byHand": true,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 9.0707,
+      "y": 11.2121,
+      "arms": [
+        {
+          "x": -0.707,
+          "y": -0.707
+        },
+        {
+          "x": -0.707,
+          "y": 0.707
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 0,
+      "roundByHand": true
+    },
+    {
+      "x": 4.7879,
+      "y": 6.9293,
+      "arms": [
+        {
+          "x": 0.707,
+          "y": 0.707
+        },
+        {
+          "x": -0.707,
+          "y": 0.707
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 0,
+      "roundByHand": true
+    },
+    {
+      "x": 3,
+      "y": 8.7172,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": 0.707,
+          "y": -0.707
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "byHand": true,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "arms": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "crisp": 0.5,
+      "radius": 0.5,
+      "byHand": true,
+      "round": 1.25,
+      "roundByHand": true
+    }
+  ]
+}

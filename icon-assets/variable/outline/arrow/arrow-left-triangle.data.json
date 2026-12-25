@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10 5L10 11L6 8Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
@@ -15,8 +15,10 @@
           "y": 0.6
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 10,
@@ -31,8 +33,10 @@
           "y": -1
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 6,
@@ -47,8 +51,10 @@
           "y": 0.6
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     }
   ]
 }

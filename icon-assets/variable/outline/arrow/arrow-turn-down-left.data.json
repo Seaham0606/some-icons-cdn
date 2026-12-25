@@ -1,10 +1,10 @@
 {
-  "version": 6,
-  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 10L14 3L10 3L10 6L7 6L7 3L2 8L7 13L7 10Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+  "version": 7,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 11L7 11L7 14L2 9L7 4L7 7L9 7L9 3L13 3Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
-      "x": 14,
-      "y": 10,
+      "x": 13,
+      "y": 11,
       "arms": [
         {
           "x": 0,
@@ -15,26 +15,15 @@
           "y": 0
         }
       ],
-      "radius": 4
+      "crisp": 0,
+      "radius": 4,
+      "byHand": true,
+      "round": 4,
+      "roundByHand": true
     },
     {
-      "x": 14,
-      "y": 3,
-      "arms": [
-        {
-          "x": 0,
-          "y": 1
-        },
-        {
-          "x": -1,
-          "y": 0
-        }
-      ],
-      "radius": 0
-    },
-    {
-      "x": 10,
-      "y": 3,
+      "x": 7,
+      "y": 11,
       "arms": [
         {
           "x": 1,
@@ -45,59 +34,32 @@
           "y": 1
         }
       ],
-      "radius": 0
-    },
-    {
-      "x": 10,
-      "y": 6,
-      "arms": [
-        {
-          "x": 0,
-          "y": -1
-        },
-        {
-          "x": -1,
-          "y": 0
-        }
-      ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.25
+      "round": 0,
+      "roundByHand": true
     },
     {
       "x": 7,
-      "y": 6,
+      "y": 14,
       "arms": [
-        {
-          "x": 0,
-          "y": -1
-        },
-        {
-          "x": 1,
-          "y": 0
-        }
-      ],
-      "radius": 0,
-      "round": 0
-    },
-    {
-      "x": 7,
-      "y": 3,
-      "arms": [
-        {
-          "x": 0,
-          "y": 1
-        },
         {
           "x": -0.707,
-          "y": 0.707
+          "y": -0.707
+        },
+        {
+          "x": 0,
+          "y": -1
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 2,
-      "y": 8,
+      "y": 9,
       "arms": [
         {
           "x": 0.707,
@@ -108,27 +70,67 @@
           "y": 0.707
         }
       ],
-      "radius": 0
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     },
     {
       "x": 7,
-      "y": 13,
+      "y": 4,
       "arms": [
         {
-          "x": -0.707,
-          "y": -0.707
+          "x": 0,
+          "y": 1
         },
+        {
+          "x": -0.707,
+          "y": 0.707
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "arms": [
         {
           "x": 0,
           "y": -1
+        },
+        {
+          "x": 1,
+          "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0,
+      "roundByHand": true
     },
     {
-      "x": 7,
-      "y": 10,
+      "x": 9,
+      "y": 7,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 0.25,
+      "roundByHand": true
+    },
+    {
+      "x": 9,
+      "y": 3,
       "arms": [
         {
           "x": 1,
@@ -139,8 +141,26 @@
           "y": 1
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0
+      "round": 1
+    },
+    {
+      "x": 13,
+      "y": 3,
+      "arms": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     }
   ]
 }

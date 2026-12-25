@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10 6.5L6 6.5L6 4L2 8L6 12L6 9.5L10 9.5L10 12L14 8L10 4Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
@@ -15,8 +15,10 @@
           "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0
+      "round": 0,
+      "roundByHand": true
     },
     {
       "x": 6,
@@ -31,8 +33,10 @@
           "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0
+      "round": 0,
+      "roundByHand": true
     },
     {
       "x": 6,
@@ -47,8 +51,10 @@
           "y": 0.707
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 2,
@@ -63,7 +69,9 @@
           "y": 0.707
         }
       ],
-      "radius": 0
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     },
     {
       "x": 6,
@@ -78,8 +86,10 @@
           "y": -1
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 6,
@@ -94,8 +104,10 @@
           "y": 1
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0
+      "round": 0,
+      "roundByHand": true
     },
     {
       "x": 10,
@@ -110,8 +122,10 @@
           "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0
+      "round": 0,
+      "roundByHand": true
     },
     {
       "x": 10,
@@ -126,8 +140,10 @@
           "y": -0.707
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 14,
@@ -142,7 +158,9 @@
           "y": 0.707
         }
       ],
-      "radius": 0
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     },
     {
       "x": 10,
@@ -157,8 +175,10 @@
           "y": 1
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     }
   ]
 }

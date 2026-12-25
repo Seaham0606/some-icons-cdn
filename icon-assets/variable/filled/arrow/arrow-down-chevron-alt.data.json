@@ -1,0 +1,118 @@
+{
+  "version": 7,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 5L4 9L8 12L12 9L12 5L8 8Z\" fill=\"currentColor\"/>\n</svg>\n",
+  "corners": [
+    {
+      "x": 4,
+      "y": 5,
+      "arms": [
+        {
+          "x": 0.8,
+          "y": 0.6
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "byHand": true,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": 0.8,
+          "y": 0.6
+        }
+      ],
+      "crisp": 0.75,
+      "radius": 0.75,
+      "byHand": true,
+      "round": 1.25,
+      "roundByHand": true
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "arms": [
+        {
+          "x": -0.8,
+          "y": -0.6
+        },
+        {
+          "x": 0.8,
+          "y": -0.6
+        }
+      ],
+      "crisp": 0.5,
+      "radius": 1,
+      "byHand": true,
+      "round": 1
+    },
+    {
+      "x": 12,
+      "y": 9,
+      "arms": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": -0.8,
+          "y": 0.6
+        }
+      ],
+      "crisp": 0.75,
+      "radius": 0.75,
+      "byHand": true,
+      "round": 1.25,
+      "roundByHand": true
+    },
+    {
+      "x": 12,
+      "y": 5,
+      "arms": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": -0.8,
+          "y": 0.6
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "byHand": true,
+      "round": 0.5,
+      "roundByHand": true
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "arms": [
+        {
+          "x": -0.8,
+          "y": -0.6
+        },
+        {
+          "x": 0.8,
+          "y": -0.6
+        }
+      ],
+      "crisp": 0.5,
+      "radius": 0.5,
+      "byHand": true,
+      "round": 1
+    }
+  ]
+}

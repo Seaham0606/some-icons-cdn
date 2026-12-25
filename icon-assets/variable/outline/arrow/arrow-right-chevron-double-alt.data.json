@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.5 4L9.5 8L6.5 12\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M2.5 12L10.5 12L13.5 8L10.5 4L2.5 4L5.5 8Z\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
   "corners": [
     {
@@ -15,7 +15,9 @@
           "y": 0.8
         }
       ],
-      "radius": 0
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     },
     {
       "x": 2.5,
@@ -30,8 +32,10 @@
           "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 10.5,
@@ -46,8 +50,10 @@
           "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 1.25
+      "round": 1.25,
+      "roundByHand": true
     },
     {
       "x": 13.5,
@@ -62,7 +68,9 @@
           "y": 0.8
         }
       ],
-      "radius": 0
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     },
     {
       "x": 10.5,
@@ -77,8 +85,10 @@
           "y": 0
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 1.25
+      "round": 1.25,
+      "roundByHand": true
     },
     {
       "x": 2.5,
@@ -93,8 +103,10 @@
           "y": 0.8
         }
       ],
+      "crisp": 0,
       "radius": 0,
-      "round": 0.5
+      "round": 0.5,
+      "roundByHand": true
     },
     {
       "x": 5.5,
@@ -109,7 +121,9 @@
           "y": 0.8
         }
       ],
-      "radius": 0
+      "crisp": 0,
+      "radius": 0,
+      "round": 1
     }
   ]
 }

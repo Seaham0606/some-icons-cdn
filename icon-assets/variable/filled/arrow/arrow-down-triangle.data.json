@@ -1,0 +1,58 @@
+{
+  "version": 7,
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5 6L11 6L8 10Z\" fill=\"currentColor\"/>\n</svg>\n",
+  "corners": [
+    {
+      "x": 5,
+      "y": 6,
+      "arms": [
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0.6,
+          "y": 0.8
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "round": 0.5
+    },
+    {
+      "x": 11,
+      "y": 6,
+      "arms": [
+        {
+          "x": -0.6,
+          "y": 0.8
+        },
+        {
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "round": 0.5
+    },
+    {
+      "x": 8,
+      "y": 10,
+      "arms": [
+        {
+          "x": -0.6,
+          "y": -0.8
+        },
+        {
+          "x": 0.6,
+          "y": -0.8
+        }
+      ],
+      "crisp": 0.25,
+      "radius": 0.25,
+      "round": 0.75,
+      "roundByHand": true
+    }
+  ]
+}
