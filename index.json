@@ -41,6 +41,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-diagonal-up-left-down-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-left-down-right-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-diagonal-up-left-down-right-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-diagonal-up-left-down-right-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-diagonal-up-left-down-right-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-diagonal-up-left-down-right-alt.data.json"
       }
@@ -79,6 +81,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-diagonal-up-right-down-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-diagonal-up-right-down-left-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-diagonal-up-right-down-left-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-diagonal-up-right-down-left-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-diagonal-up-right-down-left-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-diagonal-up-right-down-left-alt.data.json"
       }
@@ -141,6 +145,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-alt.data.json"
       }
@@ -173,6 +179,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-chevron-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-chevron-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-chevron-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-chevron-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-chevron-alt.data.json"
       }
@@ -207,6 +215,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-chevron-double-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-chevron-double-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-chevron-double-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-chevron-double-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-chevron-double-alt.data.json"
       }
@@ -223,7 +233,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-down-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-circle.data.json"
       }
     },
     {
@@ -239,6 +252,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-circle-alt.data.json"
       }
@@ -320,6 +335,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-left-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-left-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-left-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-left-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-left-alt.data.json"
       }
@@ -337,7 +354,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-left-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-down-left-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-left-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-left-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-left-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-left-circle.data.json"
       }
     },
     {
@@ -354,6 +374,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-left-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-left-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-left-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-left-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-left-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-left-circle-alt.data.json"
       }
@@ -403,6 +425,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-right-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-right-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-right-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-right-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-right-alt.data.json"
       }
@@ -420,7 +444,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-right-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-down-right-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-right-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-right-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-down-right-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-down-right-circle.data.json"
       }
     },
     {
@@ -437,6 +464,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-right-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-right-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-right-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-right-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-right-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-right-circle-alt.data.json"
       }
@@ -468,6 +497,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-down-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-down-triangle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-down-triangle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-down-triangle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-down-triangle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-down-triangle.data.json"
       }
@@ -498,6 +529,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-left-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-left-alt.data.json"
       }
@@ -530,6 +563,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-chevron-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-chevron-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-chevron-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-left-chevron-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-left-chevron-alt.data.json"
       }
@@ -564,6 +599,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-chevron-double-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-chevron-double-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-chevron-double-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-left-chevron-double-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-left-chevron-double-alt.data.json"
       }
@@ -580,7 +617,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-left-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-left-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-left-circle.data.json"
       }
     },
     {
@@ -596,6 +636,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-left-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-left-circle-alt.data.json"
       }
@@ -676,6 +718,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-right-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-right-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-right-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-left-right-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-left-right-alt.data.json"
       }
@@ -707,6 +751,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-left-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-left-triangle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-left-triangle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-left-triangle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-left-triangle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-left-triangle.data.json"
       }
@@ -722,6 +768,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-recycle.svg",
         "outline": "icon-assets/outline/arrow/arrow-recycle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-recycle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-recycle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-recycle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-recycle.data.json"
       }
@@ -752,6 +800,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-redo-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-redo-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-redo-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-redo-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-redo-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-redo-alt.data.json"
       }
@@ -801,10 +851,12 @@
         "4"
       ],
       "files": {
+        "filled": "icon-assets/filled/arrow/arrow-redo-alt-4.svg",
         "outline": "icon-assets/outline/arrow/arrow-redo-alt-4.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-redo-alt-4.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-redo-alt-4.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-redo-alt-4.svg",
-        "round": "icon-assets/variable/outline/arrow/arrow-redo-alt-4.data.json",
-        "filled": "icon-assets/outline/arrow/arrow-redo-alt-4.svg"
+        "round": "icon-assets/variable/outline/arrow/arrow-redo-alt-4.data.json"
       }
     },
     {
@@ -939,6 +991,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-right-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-right-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-right-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-right-alt.data.json"
       }
@@ -971,6 +1025,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-chevron-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-right-chevron-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-right-chevron-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-right-chevron-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-right-chevron-alt.data.json"
       }
@@ -1005,6 +1061,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-chevron-double-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-right-chevron-double-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-right-chevron-double-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-right-chevron-double-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-right-chevron-double-alt.data.json"
       }
@@ -1021,7 +1079,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-right-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-right-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-right-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-right-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-right-circle.data.json"
       }
     },
     {
@@ -1037,6 +1098,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-right-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-right-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-right-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-right-circle-alt.data.json"
       }
@@ -1084,6 +1147,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-right-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-right-triangle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-right-triangle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-right-triangle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-right-triangle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-right-triangle.data.json"
       }
@@ -1101,6 +1166,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-left.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-left.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-left.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-left.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-down-left.data.json"
       }
@@ -1156,6 +1223,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-left-circle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-left-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-left-circle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-left-circle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-down-left-circle.data.json"
       }
@@ -1173,6 +1242,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-right.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-right.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-right.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-right.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-down-right.data.json"
       }
@@ -1228,6 +1299,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-down-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-down-right-circle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-right-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-down-right-circle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-down-right-circle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-down-right-circle.data.json"
       }
@@ -1244,6 +1317,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-left.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-left.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-left.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-left.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-left.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-left.data.json"
       }
@@ -1278,6 +1353,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-left-circle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-left-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-left-circle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-left-circle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-left-circle.data.json"
       }
@@ -1311,6 +1388,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-right.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-right.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-right.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-right.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-right.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-right.data.json"
       }
@@ -1345,6 +1424,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-turn-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-turn-right-circle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-turn-right-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-turn-right-circle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-turn-right-circle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-turn-right-circle.data.json"
       }
@@ -1392,6 +1473,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-undo-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-undo-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-undo-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-undo-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-undo-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-undo-alt.data.json"
       }
@@ -1441,10 +1524,12 @@
         "4"
       ],
       "files": {
+        "filled": "icon-assets/filled/arrow/arrow-undo-alt-4.svg",
         "outline": "icon-assets/outline/arrow/arrow-undo-alt-4.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-undo-alt-4.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-undo-alt-4.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-undo-alt-4.svg",
-        "round": "icon-assets/variable/outline/arrow/arrow-undo-alt-4.data.json",
-        "filled": "icon-assets/outline/arrow/arrow-undo-alt-4.svg"
+        "round": "icon-assets/variable/outline/arrow/arrow-undo-alt-4.data.json"
       }
     },
     {
@@ -1519,6 +1604,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-alt.data.json"
       }
@@ -1551,6 +1638,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-chevron-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-chevron-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-chevron-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-chevron-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-chevron-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-chevron-alt.data.json"
       }
@@ -1585,6 +1674,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-chevron-double-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-chevron-double-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-chevron-double-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-chevron-double-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-chevron-double-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-chevron-double-alt.data.json"
       }
@@ -1601,7 +1692,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-up-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-circle.data.json"
       }
     },
     {
@@ -1617,6 +1711,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-circle-alt.data.json"
       }
@@ -1649,6 +1745,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-down-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-down-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-down-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-down-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-down-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-down-alt.data.json"
       }
@@ -1697,6 +1795,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-left-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-left-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-left-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-left-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-left-alt.data.json"
       }
@@ -1714,7 +1814,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-left-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-up-left-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-left-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-left-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-left-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-left-circle.data.json"
       }
     },
     {
@@ -1731,6 +1834,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-left-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-left-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-left-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-left-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-left-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-left-circle-alt.data.json"
       }
@@ -1796,6 +1901,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-right-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-right-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-right-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-right-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-right-alt.data.json"
       }
@@ -1813,7 +1920,10 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-circle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-right-circle.svg",
-        "variable": "icon-assets/variable/outline/arrow/arrow-up-right-circle.svg"
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-right-circle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-right-circle.data.json",
+        "variable": "icon-assets/variable/outline/arrow/arrow-up-right-circle.svg",
+        "round": "icon-assets/variable/outline/arrow/arrow-up-right-circle.data.json"
       }
     },
     {
@@ -1830,6 +1940,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-right-circle-alt.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-right-circle-alt.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-right-circle-alt.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-right-circle-alt.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-right-circle-alt.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-right-circle-alt.data.json"
       }
@@ -1878,6 +1990,8 @@
       "files": {
         "filled": "icon-assets/filled/arrow/arrow-up-triangle.svg",
         "outline": "icon-assets/outline/arrow/arrow-up-triangle.svg",
+        "variableFilled": "icon-assets/variable/filled/arrow/arrow-up-triangle.svg",
+        "roundFilled": "icon-assets/variable/filled/arrow/arrow-up-triangle.data.json",
         "variable": "icon-assets/variable/outline/arrow/arrow-up-triangle.svg",
         "round": "icon-assets/variable/outline/arrow/arrow-up-triangle.data.json"
       }

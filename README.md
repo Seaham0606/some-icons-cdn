@@ -175,4 +175,4 @@ Designed and maintained by Sihan.
 
 Current progress:
 
-1850/2000 icons
+1905/2000 icons
