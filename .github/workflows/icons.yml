@@ -36,6 +36,9 @@ jobs:
       - name: Generate index.json
         run: npm run generate:index
 
+      - name: Check style and file names
+        run: npm run check:names
+
       - name: Update the icon count in the README
         run: npm run update:readme-progress
 

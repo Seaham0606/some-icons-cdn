@@ -6,7 +6,7 @@ This project is focused on clarity, consistency, and scalability, making it suit
 
 ## Features
 
-- **Outline and filled styles** — Icons designed on a consistent grid
+- **Five styles** — Line, Fill, Variable/Line, Variable/Fill and Color, on a consistent grid
 - **Default size** — 16 × 16 pixels
 - **Semantic naming** — Simple, predictable names (e.g., `weather-cloud`, `weather-cloud-alt`)
 - **Figma plugin** — Insert icons directly into your canvas
@@ -51,23 +51,33 @@ To point at one file, add a suffix; the bare number is the variable drawing.
 | ID | File |
 | --- | --- |
 | `0001` | variable (stroke) |
-| `0001-o` | outline (the stroke expanded) |
-| `0001-f` | filled |
-| `0001-c` | color |
+| `0001-l` | Line (the stroke expanded) |
+| `0001-f` | Fill |
+| `0001-c` | Color |
 
 `ids.json` records every number handed out, so numbers never shift or get
 reused. When you rename or move an icon, rename its key there to keep its number.
 
-## Variable Icons
+## Styles
 
-Stroke-only drawings go in `icon-assets/variable/outline/<category>/<name>.svg`. Filled drawings go in
-`icon-assets/variable/filled/<category>/<name>.svg`, where white marks what is cut out. Put the Icon Tool's
-`<name>.data.json` beside one to let the website change its roundness.
+Figma is the source of truth. The folders, the `index.json` keys and the Figma frames use the same names.
+
+| Style | Folder under `icon-assets/` | `index.json` key | Corner data key |
+| --- | --- | --- | --- |
+| Line | `line/` | `line` | |
+| Fill | `fill/` | `fill` | |
+| Variable/Line | `variable/line/` | `variableLine` | `roundLine` |
+| Variable/Fill | `variable/fill/` | `variableFill` | `roundFill` |
+| Color | `color/` | `color` | |
+
+Variable drawings keep live strokes. In a Variable/Fill drawing, white marks what is cut out. Put the
+Icon Tool's `<name>.data.json` beside a variable drawing to let the website change its roundness.
+An icon with only one of Line and Fill lists that file under both keys.
 
 ## Icon Design Guidelines
 
 - **Grid**: 16 × 16
-- **Outline icons**: Use strokes (not outlined shapes)
+- **Variable drawings**: Use strokes (not expanded shapes)
 - **Stroke weight**: Consistent across the set
 - **Line caps and joins**: Rounded
 - **Optical padding**: Applied consistently
@@ -80,30 +90,18 @@ Icons are designed to scale cleanly via code. Pixel-perfect size variants may be
 packages/
   icons-react/          # @someicons/icons-react (see packages/icons-react/README.md)
 icon-assets/
-  filled/
-    arrow/
-    communication/
-    content/
-    device/
-    general/
-    media/
-    symbol/
-    weather/
-  outline/
-    arrow/
-    communication/
-    content/
-    device/
-    general/
-    media/
-    symbol/
-    weather/
+  line/<category>/
+  fill/<category>/
+  color/<category>/
+  variable/
+    line/<category>/
+    fill/<category>/
 index.json
 ```
 
 - `icon-assets/` contains all SVG files organized by style and category
 - `index.json` contains icon metadata and paths
-- SVGs are served directly from GitHub raw URLs
+- SVGs are served from `https://some-icons-cdn.vercel.app/`
 - Versioning is handled via tagged releases
 
 ## Icon Categories
@@ -137,24 +135,16 @@ import { Cloud } from "@someicons/icons-react";
 
 Build scripts and full API (props, subpath imports, regenerating from SVGs) live in [`packages/icons-react/README.md`](packages/icons-react/README.md). From the repo root you can run `npm run build:react:all` to regenerate icons and build the package.
 
-### Raw SVGs (GitHub)
-
-Icons are also served as static files from GitHub for tools, plugins, or non-React stacks.
-
-**Base URL (replace `main` with a tag for pinned versions):**
+### Raw SVGs
 
 ```
-https://raw.githubusercontent.com/Seaham0606/some-icons-cdn/main/icon-assets/
+https://some-icons-cdn.vercel.app/index.json
+https://some-icons-cdn.vercel.app/icon-assets/line/weather/cloud.svg
+https://some-icons-cdn.vercel.app/icon-assets/fill/weather/cloud.svg
 ```
 
-**Examples:**
-
-```
-https://raw.githubusercontent.com/Seaham0606/some-icons-cdn/main/icon-assets/outline/weather/weather-cloud.svg
-https://raw.githubusercontent.com/Seaham0606/some-icons-cdn/main/icon-assets/filled/weather/weather-cloud.svg
-```
-
-For a release, swap `main` for the tag name in the path. Icons can be fetched on demand, which keeps integrations lightweight.
+Read paths from `index.json`. To pin a version, use a Git tag on
+`https://raw.githubusercontent.com/Seaham0606/some-icons-cdn/<tag>/icon-assets/`.
 
 ## Roadmap
 

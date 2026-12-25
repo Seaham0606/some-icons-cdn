@@ -7,6 +7,7 @@
   ],
   "scripts": {
     "check:icons": "node scripts/check-svgs.mjs icon-assets",
+    "check:names": "node scripts/check-names.mjs",
     "generate:index": "node scripts/generate-index.js",
     "update:readme-progress": "node scripts/update-readme-progress.js",
     "generate:react": "node scripts/generate-react-icons.mjs && node scripts/generate-react-exports.mjs",

@@ -2,6 +2,9 @@
 
 React componentsfor the Some Icons set. Each icon is a `forwardRef` `<svg>` generated from the repository’s SVG sources under `icon-assets/`.
 
+Line components are named after the icon (`Cloud`); Fill components end in `Fill` (`CloudFill`).
+Upgrading from 0.2: rename every `…Filled` import to `…Fill`. The old names are gone.
+
 ## Install
 
 ```bash
@@ -55,7 +58,7 @@ Types are published with the package (`dist/**/*.d.ts`).
 
 ## Source of truth
 
-Icons are defined only under **`icon-assets/`** at the repo root (`outline/` and `filled/`). This package does not ship or edit those SVGs; it only consumes them at build time.
+Icons are defined only under **`icon-assets/`** at the repo root (`line/` and `fill/`). This package does not ship or edit those SVGs; it only consumes them at build time.
 
 ## Generate
 

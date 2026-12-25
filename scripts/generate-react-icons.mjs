@@ -4,7 +4,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const ICON_ROOT = path.join(ROOT, "icon-assets");
 const OUT_DIR = path.join(ROOT, "packages/icons-react/src/icons");
-const STYLES = ["outline", "filled"];
+const STYLES = ["line", "fill"];
 
 function walk(dirAbs) {
   const out = [];
@@ -32,7 +32,7 @@ function toSafeComponentName(name) {
 }
 
 function styleSuffix(style) {
-  return style === "filled" ? "Filled" : "";
+  return style === "fill" ? "Fill" : "";
 }
 
 function defaultNameFor(style, stemPascal) {

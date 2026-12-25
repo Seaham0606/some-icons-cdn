@@ -34,6 +34,9 @@ jobs:
       - name: Check icon colours
         run: npm run check:icons
 
+      - name: Check style and file names
+        run: npm run check:names
+
       - name: Build
         run: npm run build:react:all
 

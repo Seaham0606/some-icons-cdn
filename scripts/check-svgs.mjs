@@ -18,8 +18,8 @@ for (const file of walk(ROOT)) {
   // masks and clip paths use colour to mean something else
   const svg = fs.readFileSync(file, "utf8").replace(/<(defs|clipPath|mask)\b[\s\S]*?<\/\1>/g, "");
   if (!/<svg\b[^>]*\sfill\s*=/.test(svg)) problems.push(`${file}: <svg> has no fill, so it would draw black`);
-  // a filled variable drawing is kept as exported: black is the shape, white what is cut out of it
-  const cuts = /(^|\/)variable\/filled\//.test(file.split(path.sep).join("/"));
+  // a variable fill drawing is kept as exported: black is the shape, white what is cut out of it
+  const cuts = /(^|\/)variable\/fill\//.test(file.split(path.sep).join("/"));
   for (const [, name, value] of svg.matchAll(/[\s;"'](fill|stroke)\s*(?:=\s*["']|:\s*)([^"';]+)/g))
     if (!ALLOWED.test(value.trim()) && !(cuts && /^(white|black|#fff(fff)?|#000(000)?)$/i.test(value.trim()))) problems.push(`${file}: ${name} is ${value.trim()}, expected currentColor`);
 }
