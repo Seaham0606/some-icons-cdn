@@ -1,9 +1,9 @@
 {
   "version": 7,
-  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10 5L3 5L3 13L7 13L7 9L10 9L10 11L14 7L10 3Z\" fill=\"currentColor\"/>\n</svg>\n",
+  "svg": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9 5L3 5L3 13L7 13L7 9L9 9L9 12L14 7L9 2Z\" fill=\"currentColor\"/>\n</svg>\n",
   "corners": [
     {
-      "x": 10,
+      "x": 9,
       "y": 5,
       "arms": [
         {
@@ -35,7 +35,8 @@
       ],
       "crisp": 4,
       "radius": 4,
-      "round": 4
+      "round": 4,
+      "roundByHand": true
     },
     {
       "x": 3,
@@ -90,7 +91,7 @@
       "roundByHand": true
     },
     {
-      "x": 10,
+      "x": 9,
       "y": 9,
       "arms": [
         {
@@ -108,8 +109,8 @@
       "roundByHand": true
     },
     {
-      "x": 10,
-      "y": 11,
+      "x": 9,
+      "y": 12,
       "arms": [
         {
           "x": 0,
@@ -142,8 +143,8 @@
       "round": 1
     },
     {
-      "x": 10,
-      "y": 3,
+      "x": 9,
+      "y": 2,
       "arms": [
         {
           "x": 0.707,
