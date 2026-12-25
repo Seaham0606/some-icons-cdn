@@ -22,6 +22,7 @@
       "files": {
         "line": "icon-assets/line/arrow/arrow-diagonal-up-left-down-right.svg",
         "variableLine": "icon-assets/variable/line/arrow/arrow-diagonal-up-left-down-right.svg",
+        "roundLine": "icon-assets/variable/line/arrow/arrow-diagonal-up-left-down-right.data.json",
         "fill": "icon-assets/line/arrow/arrow-diagonal-up-left-down-right.svg"
       }
     },
